@@ -19,3 +19,5 @@
 - [ ] Strengthen learning about the terminal environment and terminal-based development: give students regular, short practice in the shell (moving around the file system, files and permissions, pipes and redirection, environment variables and PATH) and with the everyday tools of terminal-based work (a terminal editor such as nano or vim, git from the command line, running and testing programs, build scripts or make, man pages and --help), and show how these fit together in a development workflow, through a worked tutorial or LiaScript activity with checks for understanding. (added 2026-12-06)
 - [ ] Use my LiaScript renderer (http://www.billmongan.com/LiaScript/, the BillJr99/LiaScript fork) instead of the stock https://liascript.github.io/course/ renderer for every deck link. (added 2026-12-07)
 - [ ] Consider migrating the course from Java to Rust or Python. (added 2026-12-08)
+
+- [ ] Consolidate the syllabus policies on attendance, late assignments, and generative AI. Revise them so students can more easily follow them, including by scheduling when assignments open and close. Update Ursinus Canvas and the related scripts to match.
