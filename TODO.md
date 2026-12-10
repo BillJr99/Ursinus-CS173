@@ -21,3 +21,5 @@
 - [ ] Consider migrating the course from Java to Rust or Python. (added 2026-12-08)
 
 - [ ] Consolidate the syllabus policies on attendance, late assignments, and generative AI. Revise them so students can more easily follow them, including by scheduling when assignments open and close. Update Ursinus Canvas and the related scripts to match.
+
+- [ ] Assignments: add a first-draft due date before each final due date. Grade the first draft all-or-nothing on submission, with heavy written feedback. Grade the final draft partly on how well the student incorporated that feedback and reflected on it, including a short reflection on the changes.
