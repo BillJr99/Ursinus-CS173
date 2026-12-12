@@ -14,5 +14,5 @@ For background information, please see [http://www.billmongan.com/posts/2020/02/
 Reference: [https://classroom.github.com/help/student-experience-replit](https://classroom.github.com/help/student-experience-replit)
 
 To upgrade your accounts as a K-12 or other approved school entity:
-* [https://repl.it/k12-form](https://repl.it/k12-form)
+* https://repl.it/k12-form (link no longer available)
 * [https://education.github.com/benefits](https://education.github.com/benefits)

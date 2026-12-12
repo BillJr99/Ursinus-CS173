@@ -29,7 +29,7 @@ Here are a few notes to help you:
 * It is fine to use the default location for NetBeans and the JDK.
 * Please contact me if you have any difficulty installing or running NetBeans.
 
-**NOTE:** You may also use [Eclipse](https://www.eclipse.org/downloads/packages/release/kepler/sr1/eclipse-ide-java-developers), [IntelliJ Idea](https://www.jetbrains.com/idea/download/), or the terminal (`javac` and `java`) if you are more comfortable with them, but the default option is Netbeans, and we will be working through examples in class and in labs with Netbeans.  Also, there is a [combined download of Java and NetBeans](https://www.oracle.com/technetwork/java/javase/downloads/jdk-netbeans-jsp-3413139-esa.html) in a single installer.  You are welcome to use this, but it is an older version of the software, so things might look a little different from the examples in class.
+**NOTE:** You may also use [Eclipse](https://www.eclipse.org/downloads/packages/release/kepler/sr1/eclipse-ide-java-developers), [IntelliJ Idea](https://www.jetbrains.com/idea/download/), or the terminal (`javac` and `java`) if you are more comfortable with them, but the default option is Netbeans, and we will be working through examples in class and in labs with Netbeans.  Also, there is a [combined download of Java and NetBeans](https://web.archive.org/web/20210805222524/https://www.oracle.com/technetwork/java/javase/downloads/jdk-netbeans-jsp-3413139-esa.html) in a single installer.  You are welcome to use this, but it is an older version of the software, so things might look a little different from the examples in class.
 
 # Instructions for Creating NetBeans Projects 
 <a name="newproject"></a>
@@ -80,4 +80,4 @@ If you want to export your whole project to a zip, go to `File->Export Project->
 Save your file with a `.zip` extension (that is, `MyProject.zip`).  You can click `Browse` on the export dialog to choose a location like your Desktop.
 
 # Apporto
-The NetBeans IDE software is also installed on Apporto, which can be reached from the cloud.  Here are [instructions](https://www.ursinus.edu/live/files/3550-apporto-instructionspdf) on how to access the software through Apporto.
+The NetBeans IDE software is also installed on Apporto, which can be reached from the cloud.  Here are [instructions](https://web.archive.org/web/20231210104200/https://www.ursinus.edu/live/files/3550-apporto-instructionspdf) on how to access the software through Apporto.

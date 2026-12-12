@@ -19,7 +19,7 @@ hard work to go to waste!
 
 Below are some rules to help keep you on the rails as you design (they
 have been adapted from [Professor
-Schilling](https://www.ursinus.edu/live/profiles/133-ann-marie-v-schilling) and from [Professor Tralie](https://www.ctralie.com/)).
+Schilling](https://web.archive.org/web/20220815213157/https://www.ursinus.edu/live/profiles/133-ann-marie-v-schilling) and from [Professor Tralie](https://www.ctralie.com/)).
 On many assignments, a portion of the grade will depend on adhering to these
 rules.
 
@@ -204,7 +204,7 @@ type out the definition of the method and then type `/**` followed by
 `ENTER`, it will automatically generate a correctly formatted comment,
 which you can fill in with details. Below is an example (courtesy of
 [Professor
-Schilling](https://www.ursinus.edu/live/profiles/133-ann-marie-v-schilling))
+Schilling](https://web.archive.org/web/20220815213157/https://www.ursinus.edu/live/profiles/133-ann-marie-v-schilling))
 of what it should look like:
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[

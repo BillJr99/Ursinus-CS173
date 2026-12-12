@@ -83,9 +83,9 @@ info:
       title: Introduction to Java
       
   additional_practice:
-    - link: https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s10-Shaq
+    - link: https://web.archive.org/web/20240914072457/https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s10-Shaq
       title: Shaq
-    - link: https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s15-printlnSlashes
+    - link: https://web.archive.org/web/20240914125855/https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s15-printlnSlashes
       title: Printing Slashes
 
 tags:

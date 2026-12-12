@@ -29,7 +29,7 @@ info:
     - model: |
         Quick Sort views the problem of sorting as a recursive one: sorting a large list is the same as sorting two smaller lists.  The problem gets smaller at each step as long as we learn the correct sorted position of one item at every step (just like with Selection Sort and Insertion Sort).    
         <br>
-        <img src="https://www.geeksforgeeks.org/wp-content/uploads/gq/2014/01/QuickSort2.png" alt="Quicksort Diagram from geeksforgeeks">
+        <img src="https://web.archive.org/web/20171123161344/http://www.geeksforgeeks.org/wp-content/uploads/gq/2014/01/QuickSort2.png" alt="Quicksort Diagram from geeksforgeeks">
       title: Efficient Sorting with Recursion - <code>Quicksort</code>
       questions:
         - The array is broken into two sub-problems at each step.  What do you notice about the elements in the left sub-problem and the elements in the right sub-problem?  How are they being &quot;partitioned&quot; into the two sub-arrays?

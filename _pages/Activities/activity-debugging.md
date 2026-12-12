@@ -62,7 +62,7 @@ info:
     - rtitle: "NetBeans Debugging Tutorial"
       rlink: "../NetBeans/Debugging"  
     - rtitle: "Debugging in NetBeans"
-      rlink: "http://www.cs.columbia.edu/~cmurphy/summer2008/1007/netbeans/7_debugging.html"
+      rlink: "https://web.archive.org/web/20220124171958/http://www.cs.columbia.edu/~cmurphy/summer2008/1007/netbeans/7_debugging.html"
         
 tags:
   - debugging  

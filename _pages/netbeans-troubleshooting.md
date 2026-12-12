@@ -41,7 +41,7 @@ import static org.junit.Assert.*;
 ```
 
 # Apporto
-The NetBeans IDE software is also installed on Apporto, which can be reached from the cloud.  Here are [instructions](https://www.ursinus.edu/live/files/3550-apporto-instructionspdf) on how to access the software through Apporto.
+The NetBeans IDE software is also installed on Apporto, which can be reached from the cloud.  Here are [instructions](https://web.archive.org/web/20231210104200/https://www.ursinus.edu/live/files/3550-apporto-instructionspdf) on how to access the software through Apporto.
 
 # Microsoft Teams Permissions
 

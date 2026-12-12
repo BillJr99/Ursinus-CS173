@@ -73,7 +73,7 @@ To learn what functionality our new jar file has provided us, see the [Javadoc](
 [^1]: [http://math.hws.edu/eck/cs124/f17/lab8/lab8-files/midi/SimpleSynth.java](http://math.hws.edu/eck/cs124/f17/lab8/lab8-files/midi/SimpleSynth.java)
 [^2]: [https://www.inspiredacoustics.com/en/MIDI_note_numbers_and_center_frequencies](https://www.inspiredacoustics.com/en/MIDI_note_numbers_and_center_frequencies)
 [^3]: [https://www.geeksforgeeks.org/java-midi/](https://www.geeksforgeeks.org/java-midi/)
-[^4]: [http://www.cs.albany.edu/~sdc/CSI201/Spr12/201Stuff/bookClassesJavaFiles/MidiPlayer.java](http://www.cs.albany.edu/~sdc/CSI201/Spr12/201Stuff/bookClassesJavaFiles/MidiPlayer.java)
+[^4]: http://www.cs.albany.edu/~sdc/CSI201/Spr12/201Stuff/bookClassesJavaFiles/MidiPlayer.java (link no longer available)
 [^5]: [https://stackoverflow.com/questions/2064066/does-java-have-built-in-libraries-for-audio-synthesis/2065693#2065693](https://stackoverflow.com/questions/2064066/does-java-have-built-in-libraries-for-audio-synthesis/2065693#2065693)
 [^6]: [https://stackoverflow.com/questions/22467633/java-midi-player-program](https://stackoverflow.com/questions/22467633/java-midi-player-program)
 

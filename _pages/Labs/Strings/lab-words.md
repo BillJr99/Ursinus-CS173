@@ -60,7 +60,7 @@ tags:
   
 ---
 
-In this lab, you will manipulate `String`s by playing a game we will call "Words with Classmates" based on the [Wordle](https://www.powerlanguage.co.uk/wordle/) game.  
+In this lab, you will manipulate `String`s by playing a game we will call "Words with Classmates" based on the [Wordle](https://web.archive.org/web/20220610050539/https://www.powerlanguage.co.uk/wordle/) game.  
 
 ## Part 1: The Program
 
