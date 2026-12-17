@@ -154,7 +154,7 @@ Open `_config.yml` and change these keys:
 | `url` | Your GitHub Pages host | `https://<you>.github.io` |
 | `baseurl` | A slash and your repository name | `"/<your-repo>"` |
 | `raw_pages_url` | The raw address of your `_pages` folder on `gh-pages` | `"https://raw.githubusercontent.com/<you>/<your-repo>/gh-pages/_pages/"` |
-| `lia_viewer_url` | The LiaScript viewer that renders the slide decks | leave as is, or use `"https://liascript.github.io/course/?"` |
+| `lia_viewer_url` | The LiaScript viewer that renders the slide decks | leave as is (it points at the course LiaScript renderer, `https://www.billmongan.com/LiaScript/?`) |
 
 Leave `plugins`, `theme`, `include`, and `relative_links` alone.
 

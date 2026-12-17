@@ -7,13 +7,8 @@
 
 - [ ] Consider proficiency-based grading standards (for example, standards- or specifications-based grading) that reward on-time submissions and consistent, sustained effort across the term. (added 2026-10-29)
 
-- [ ] Expire assignments automatically when the late penalty would bring the score to zero or on the last class day, whichever comes first: update the code/ scripts (Canvas deploy, syllabus tooling) and the course skills that set due and lock dates, and install the updated skills wherever they are used.
 - [ ] Consider making the number of on-time submissions and attendance graded Gradebook elements (for example, Canvas assignment groups or columns that count toward the final grade), and update the syllabus grading section and the code/ scripts that build the Gradebook to match.
 
-- [ ] Have teams establish themselves up front, and write a script that forms those groups. (added 2026-11-29)
-- [ ] Canvas availability windows (Ursinus Boilerplate Code's Canvas deploy and any other assignment-creating scripts): unlock each assignment on its syllabus hand-out date instead of the term start, and lock it N days after its due date, where N = ceil(100 / late penalty percent per day) from the syllabus (10% per day gives 10 days). Inline updates and syncs move unlock_at and lock_at whenever the hand-out or due date changes.
-- [ ] Strengthen learning about the terminal environment and terminal-based development: give students regular, short practice in the shell (moving around the file system, files and permissions, pipes and redirection, environment variables and PATH) and with the everyday tools of terminal-based work (a terminal editor such as nano or vim, git from the command line, running and testing programs, build scripts or make, man pages and --help), and show how these fit together in a development workflow, through a worked tutorial or LiaScript activity with checks for understanding. (added 2026-12-06)
-- [ ] Use my LiaScript renderer (http://www.billmongan.com/LiaScript/, the BillJr99/LiaScript fork) instead of the stock https://liascript.github.io/course/ renderer for every deck link. (added 2026-12-07)
 - [ ] Consider migrating the course from Java to Rust or Python. (added 2026-12-08)
 
 - [ ] Assignments: add a first-draft due date before each final due date. Grade the first draft all-or-nothing on submission, with heavy written feedback. Grade the final draft partly on how well the student incorporated that feedback and reflected on it, including a short reflection on the changes.

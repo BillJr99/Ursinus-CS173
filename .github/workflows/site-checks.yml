@@ -41,6 +41,11 @@ jobs:
       - name: Audit pages
         run: python3 .github/scripts/audit_pages.py
 
+      # STYLE.md rules (Ursinus-Boilerplate-Layouts). --warn-only until this course's pages are
+      # converted; remove the flag when the check is clean.
+      - name: Check page format
+        run: python3 code/course/format_check.py --warn-only
+
       - name: Check the schedule still parses
         run: |
           python3 - <<'PY'
@@ -104,3 +109,7 @@ jobs:
             exit 1
           fi
           echo "No Jekyll warnings in this site's own pages."
+
+      # Static accessibility check of the built site; --warn-only until the course pages pass.
+      - name: Check accessibility of the built site
+        run: python3 code/course/a11y_check.py --site _site --warn-only
