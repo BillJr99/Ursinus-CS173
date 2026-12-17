@@ -1,176 +1,158 @@
 ---
 layout: assignment
 permalink: /Labs/ArrayAveraging
-title: "CS173: Intro to Computer Science - Array Averaging"
-
+title: "CS173: Intro to Computer Science - Averaging Lists of Grades"
 
 info:
   coursenum: CS173
   points: 100
+  purpose: "To use lists and functions so that a calculation works for any number of values."
   goals:
-    - To use arrays to store collections of values
+    - To store collections of values in lists
+    - To write functions that take lists
+    - To compute equal and weighted averages
   rubric:
-    - weight: 8
-      description: "Grade values stored in arrays by syllabus component"
-      preemerging: "No grade values are stored, or they are stored in separate unrelated variables"
-      beginning: "Grades are in arrays for only one component, or the components do not match the syllabus grade breakdown"
-      progressing: "Grades are in arrays for each component, but one component from the syllabus grade breakdown is missing or mislabeled"
-      proficient: "Each syllabus component (for example, labs and assignments) has its own pre-initialized double[] of grades, matching the syllabus grade breakdown"
-    - weight: 14
-      description: "Function computeEqualAverage accepts a double[] and returns the equal-weighted average"
-      preemerging: "The function is missing or does not compile"
-      beginning: "The function exists but does not take a double[] or does not return a double, or returns a wrong value on simple input such as {90, 100, 80}"
-      progressing: "The function returns the right average on the sample arrays but depends on the array having exactly three items"
-      proficient: "The function takes a double[], returns a double, and gives 90.0 for {90, 100, 80} and the right average for arrays of any length"
     - weight: 10
-      description: "Averages collected in an array of course averages"
-      preemerging: "The equal averages are not collected in an array"
-      beginning: "The averages are printed or stored in separate variables, not in an array"
-      progressing: "The averages array is filled by calls to computeEqualAverage but is sized or indexed incorrectly for one entry"
-      proficient: "A double[] for the course averages is created with one slot per component, and each slot holds the result of a call to computeEqualAverage"
-    - weight: 14
-      description: "Function computeWeightedAverage accepts the averages array and a weights array"
-      preemerging: "The function is missing or does not compile"
-      beginning: "The function exists but takes the wrong parameters, or ignores the weights"
-      progressing: "The function multiplies each average by its weight and sums them, with a minor error (for example, mismatched indexes or weights not as fractions)"
-      proficient: "The function takes the averages array and the weights array, returns the sum of weight times average as a double, and gives the right value on a hand-checked example"
+      description: compute_equal_average
+      preemerging: No function
+      beginning: Sums, but does not divide
+      progressing: Averages, but an empty list crashes
+      proficient: Returns the sum divided by the length, and 0.0 for an empty list
     - weight: 10
-      description: "Weights array and final grade printed"
-      preemerging: "No weights array is used and no final grade is printed"
-      beginning: "A final grade is printed but the weights do not follow the syllabus grading table"
-      progressing: "The final grade is printed with weights from the syllabus, but the weights do not sum to 100 percent or the output is unlabeled"
-      proficient: "The weights array uses the syllabus grading weights (summing to 1.0), and the program prints a clearly labeled final grade"
-    - weight: 9
-      description: "Works for any number of grades"
-      preemerging: "The program only works on one hard-coded input"
-      beginning: "The code uses a fixed count (such as dividing by 3) that breaks when a grade is added"
-      progressing: "Loops use the array length for the averages but one place still uses a fixed count"
-      proficient: "No fixed counts remain: every loop and divisor uses the array length, so adding or removing a grade still gives the right answer"
+      description: compute_weighted_average
+      preemerging: No function
+      beginning: Multiplies, but does not add
+      progressing: Adds, with weights and averages mixed up
+      proficient: Returns the sum of each average times its weight, by looping over positions
     - weight: 10
-      description: "Program tested with several inputs"
-      preemerging: "No evidence of testing"
-      beginning: "The program was run once, and the README does not describe testing"
-      progressing: "The README describes tests with two inputs but does not say what was expected"
-      proficient: "The README describes several different inputs (including different array lengths), the expected answer for each and the result you saw"
-    - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted 6 or more days after the due date (after the 10 day window closed), or never submitted"
-      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)"
-      progressing: "Submitted 1 to 2 days after the due date (10 to 20 percent late penalty)"
-      proficient: "Submitted on or before the due date and time"
-    - weight: 3
-      description: "Submission logistics"
-      preemerging: "The submission is in the wrong place or format (for example, a project folder, a screenshot, or a link instead of an exported ZIP) and cannot be opened"
-      beginning: "The submission is in the right place but is not the exported project ZIP, or more than one conflicting submission was made"
-      progressing: "The exported project ZIP was submitted once in the right place, with one minor issue (for example, it was exported before the README was saved, or the ZIP has a different name than the project)"
-      proficient: "One exported project ZIP was submitted in the right place, it opens without errors, and it contains the saved README"
-    - weight: 4
-      description: "All required files included"
-      preemerging: "Two or more required files are missing (for example, no README and no source file)"
-      beginning: "One required file is missing, or a file is present but empty or does not open; expected: the exported project ZIP, the .java source file(s) and the saved README"
-      progressing: "Every required file is present and opens, but one is incomplete (for example, a README that stops partway); expected: the exported project ZIP, the .java source file(s) and the saved README"
-      proficient: "Every required file is present, complete and opens; expected: the exported project ZIP, the .java source file(s) and the saved README"
-    - weight: 3
-      description: "Nothing extraneous"
-      preemerging: "The ZIP is mostly extra material (build output, compiled files, or several old copies of the project)"
-      beginning: "The ZIP contains a large amount of extra material (for example, a build or dist folder, or several copies of the project)"
-      progressing: "The ZIP contains one or two stray items (for example, a compiled .class file, IDE settings folder, or OS file such as .DS_Store)"
-      proficient: "The ZIP contains only the project source, the assignment files and the README, with no build output, compiled files, IDE or OS junk, or duplicate copies"
-    - weight: 3
-      description: "Organization and formatting"
-      preemerging: "Code is not indented or spaced consistently, and the project layout is hard to follow"
-      beginning: "Indentation or spacing is inconsistent in several places, or the code is not in a logical order"
-      progressing: "Indentation and spacing are consistent with a few isolated slips, and the project layout is logical"
-      proficient: "Indentation and spacing are consistent throughout, blocks are in a logical order, and the project layout is clear"
-    - weight: 3
-      description: "Naming"
-      preemerging: "Names mostly ignore what the assignment specifies, and other names are single letters or give no clue to their purpose"
-      beginning: "Some required names are wrong or missing (the function names computeEqualAverage and computeWeightedAverage), or the other names follow no consistent convention"
-      progressing: "Required names are exact, and other names are clear and mostly consistent, with a few unclear or inconsistent ones"
-      proficient: "Every required name is exact (the function names computeEqualAverage and computeWeightedAverage), and all other names are meaningful and follow one reasonable convention of your choosing, applied consistently, including the names of the files you submit"
+      description: Grades in Lists
+      preemerging: One variable per grade
+      beginning: Some categories are lists
+      progressing: Most are lists, with one hard-coded
+      proficient: Each syllabus category is a list, and no averaging code is repeated
+    - weight: 10
+      description: Syllabus Weights
+      preemerging: No weights
+      beginning: Weights are in the middle of the code
+      progressing: Weights are in a list, but do not match the syllabus
+      proficient: Weights match the syllabus table, sit in one list near the top, and add up to 1
+    - weight: 10
+      description: Any Number of Grades
+      preemerging: Needs a fixed count
+      beginning: Works for the sample counts only
+      progressing: Works for most counts
+      proficient: Adding or removing a grade changes nothing else in the code
+    - weight: 10
+      description: Output
+      preemerging: Nothing is printed
+      beginning: Only the final number
+      progressing: Averages and final, without labels
+      proficient: Each category average and the final grade are printed with labels and two decimal places
+    - weight: 10
+      description: Tests
+      preemerging: No tests
+      beginning: One test
+      progressing: Tests with no edge cases
+      proficient: Tests for the equal average (including empty), the weighted average, and a whole-course example worked by hand
     - weight: 5
-      description: "Documentation"
-      preemerging: "There is no README and no comments or Javadoc"
-      beginning: "A README or comments are present but thin: the README does not say how to run the program, or comments only restate the code"
-      progressing: "The README and comments cover most of what is needed, with one gap (for example, a function without a Javadoc comment, or no instructions for running)"
-      proficient: "The README describes what you did, how you did it and how to run the program, and every function has a Javadoc comment with its parameters and return value"
+      description: Submitted On Time
+      preemerging: The work was submitted after the deliverable closed
+      beginning: The work was submitted more than a few days late
+      progressing: The work was submitted late, within the grace period
+      proficient: The work was pushed and submitted by the due date, with the commit time before the deadline
+    - weight: 5
+      description: "Submission Logistics: All Files Included"
+      preemerging: Several required files are missing, so the work cannot be run or graded
+      beginning: One or two required files are missing, and the grader had to ask for them
+      progressing: All required files are present, with a minor omission (such as the README or a test file)
+      proficient: Every file the instructions list is in the repository, and the repository address was submitted as directed
+    - weight: 5
+      description: "Submission Logistics: Nothing Extraneous"
+      preemerging: The repository holds build output, editor files, secrets, or copied code that is not yours
+      beginning: Build output or stray files (such as target/, __pycache__/, or .DS_Store) are committed
+      progressing: One unneeded file is present
+      proficient: Only the requested files are committed, and build output and editor files are ignored by .gitignore
+    - weight: 5
+      description: Documentation
+      preemerging: There is no README and no comments
+      beginning: The README or the comments are present but do not describe the work
+      progressing: The README describes the work and answers most questions, and comments are present but mostly restate the code
+      proficient: The README describes what was done and how to run it and answers every question, and comments explain non-obvious steps and every function has a doc comment
+    - weight: 5
+      description: Organization and Naming
+      preemerging: Files and folders are named so that their purpose cannot be told
+      beginning: Names are inconsistent, or files are in the wrong folders
+      progressing: Names are clear, with a few that depart from the conventions in the instructions
+      proficient: Files, folders, functions and variables are named as the instructions direct and by Python conventions, and the repository is easy to navigate
+    - weight: 5
+      description: Code Style
+      preemerging: The code is not formatted and departs significantly from the style guide
+      beginning: The code is only partly formatted
+      progressing: The code is formatted with ruff, with minor departures
+      proficient: The code is formatted with ruff, has no compiler or linter warnings, and follows the course style guide
   readings:
-    - rtitle: "Functions Activity"
-      rlink: "../Activities/Functions"  
-    - rtitle: "Conditionals Activity"
-      rlink: "../Activities/Conditionals"  
-    - rtitle: "Arrays Activity"
-      rlink: "../Activities/Arrays"        
+    - rtitle: "Lists and Dictionaries Walk-Through (LiaScript)"
+      rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-lists.md"
+  questions:
+    - "What would you have had to rewrite if you had used one variable per grade?"
 
 tags:
+  - lists
   - functions
-  - conditionals
-  - arrays
-  
+  - python
+
 ---
 
-In this lab, you will develop and use arrays to simplify your computation over collections of data, so that you do not need to know how many data elements you are working with in order to develop a generalized algorithm.  
+## Purpose
 
-Consider the [grading table of our course syllabus](../#grading).  It lists grading weights for each component of the course (for example, programming assignments).  To compute your course grade, you would first average all your programming assignment grades together, and all the other grade component averages.  To compute the assignment average <span>\\(\mu_{x}\\)</span>, take the sum of each of your <span>\\(n\\)</span> assignment scores <span>\\(x_{i}\\)</span>, and divide by the number of assignments, as follows:
+In this lab, you will use lists and functions so that a calculation works for any number of values. You will compute your course grade from the syllabus weights.
 
-<br><span>\\(\mu_{x} = \frac{\sum\limits_{i=1}{n} x_{i}}{n}\\)</span><br>
+Read the [Lists and Dictionaries walk-through](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-lists.md) first. The help fades as you go: the first function is given, the second has a signature, and the program is goal-only.
 
-Then, those averages are averaged - but not equally.  The weighted average is computed by multiplying each of your component averages by a weight <span>\\(w_{i}\\)</span>, given by the syllabus (for example, a 50% weight would be computed as 0.5 for that corresponding <span>\\(w_{i}\\)</span>):
+## Background
 
-<br><span>\\(\mu_{x} = \sum\limits_{i=1}{n} w_{i} \times x_{i}\\)</span><br>
+The [grading table of our syllabus](../#grading) gives a weight to each part of the course. To find your grade, average each part (for example, your programming assignments), then take a weighted average of those averages. The average of $n$ scores is their sum divided by $n$. The weighted average multiplies each part's average by its weight (a 50% weight is 0.5), and adds the results. An equal-weight average is the same, with every weight equal to $1/n$.
 
-This is actually the same as the standard equally-weighted average, where <span>\\(w_{i}\\)</span> is <span>\\(\frac{1}{n}\\)</span>, giving equal weight to all the components.
+## What to Do
 
-Create a program that assigns variable values to labs, assignments, etc., according to the syllabus grade breakdown.  Compute your average lab grade, average assignment grade, etc., using equal weighted averaging.
+In your `cs173-labs` repository, make `arrays/grades` with `grades.py` and `test_grades.py`.
 
-Then, take those computed averages, and compute a **weighted average** of them, using the weights in the syllabus.  Print out your final grade.
+### Step 1: The equal average (given in full)
 
-It is nice to be able to compute these averages without having to do so by hand, but you probably noticed how tedious is was to copy and paste, or re-write, your averaging code over and over again!  We can use functions to reduce this workload.
-
-## Part 1: Equal Averages
-Write a function `computeEqualAverage` that returns a `double`, and accepts an array of `double` for your individual grades.  Modify your program so that you replace your equal-weight averaging with calls to this function.  Pass your individual grades as an array parameter to this function.
-
-Each time you return an equal average (for example, the equal average of your lab grades, the equal average of your assignment grades, and so on), insert those into an array called `courseAverages` that you will pass to `computeWeightedAverage` later.  You can create an array of a certain size like this in your `main()` function, and each of these will hold the result of one of your calls to `computeEqualAverage`:
-
-`double[] averages = new double[4];`
-
-where you know up-front that you will store 4 averages (for example, assignments, labs, projects, and attendance).  You have to specify how many elements you are storing up-front for now (we will improve upon this again later!).
-
-Each time you call `computeEqualAverage`, store the result in one of these elements (for example, `averages[0] = computeEqualAverage(grades);` where `grades` is a `double[]`, an array of `double` values representing your collection of individual grades: `double[] grades`).
-
-You can create a pre-initialized array of grades like this:
-
-```java
-double[] assignmentGrades = {90, 100, 80};
-double[] labGrades = {95, 100, 85};
+```python
+def compute_equal_average(grades):
+    """Return the average of a list of grades, or 0.0 if the list is empty."""
+    if len(grades) == 0:
+        return 0.0
+    return sum(grades) / len(grades)
 ```
 
-You can pass each of these to calls to `computeEqualAverage`, and assign the result to each index of `averages`, for example:
+Type it in, and write its tests first: a normal list, and an empty list.
 
-```java
-averages[0] = computeEqualAverage(assignmentGrades);
-// ... and so on
+### Step 2: The weighted average (signature given)
+
+```python
+def compute_weighted_average(averages, weights):
+    """Return the sum of each average times its weight, where the weights add up to 1."""
 ```
 
-## Part 2: Weighted Averages
-Now, write a function `computeWeightedAverage` that also returns a `double`, and accepts an array of `double` for your course averages, and an additional array of `double` to represent the weights.  Call this function passing the average array and a weights array as parameters.
+Loop over the positions of `averages`, and add `averages[i] * weights[i]` to a running total. Test `[90, 100]` with `[0.6, 0.4]`, which gives 94 (compare with `pytest.approx`).
+
+### Step 3: Your grade (goal only)
+
+Write a program that makes a list of grades for each part of the syllabus, finds each average with `compute_equal_average`, and combines them with `compute_weighted_average` and the syllabus weights. Print each average and the final grade, with labels. Then add a grade to one list, and check that nothing else has to change. **What would you have had to rewrite if you had used one variable per grade?**
 
 ## What to Turn In
 
-1. One exported NetBeans project ZIP (this page does not set a name, so name it clearly and use the same convention for every file you submit). Upload it once on the Canvas submission page for this lab.
-2. Inside the ZIP: your `.java` source file or files (with `computeEqualAverage` and `computeWeightedAverage`).
-3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
-4. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
-5. If you worked with a buddy, each of you submits your own ZIP, and your README names your buddy. Your submissions must still be substantially your own.
+Push your work to your `cs173-labs` repository and submit its address. It must contain `arrays/grades/grades.py`, `test_grades.py`, and `README.md` with the answer to the bolded question and your program's output. No `.venv/` or `__pycache__/`.
 
-## Finishing Touches and Writeup 
+## How It Is Graded
 
-Don't forget to test your program with several different inputs to help verify that things work the way you expect!  Think in terms of trying to break your program; if it's really hard to "trick" your program into getting the wrong answer, you've probably done a good job making your code robust.  
+The rubric lists each function, your use of lists, and your tests, and the submission practices for every lab: on time, all files, nothing extraneous, documented, named, and organized.
 
-Also, check the [Style Guide](../Style-Guide) to make sure that you've written high quality code; make sure your code is "readable," well indented, uses good variable names, and includes good comments throughout the program.
+## Self-Check
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  **In your README, answer any bolded questions presented on this page.**  In addition, write a few paragraphs describing what you did, how you did it, and how to use your program.  If your program requires the user to type something in, describe that here.  If you wrote functions to help solve your problem, what are they, and what do they do?  Imagine that you are giving your program to another student in the class, and you want to explain to them how to use it.  What would you tell them?  Imagine also that another student had given you the functions that you wrote for your program: what would you have wished that you knew about how to call those functions?
-
-### Exporting your Project for Submission
-
-Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  **Be sure to save your README file before exporting the project, so that your work is included in the submission!**
+- [ ] `pytest` passes, and `ruff check .` reports nothing.
+- [ ] The weights add up to 1 and match the syllabus.
+- [ ] Adding a grade to a list changes only that list.
+- [ ] `git status` is clean.
