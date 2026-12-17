@@ -671,6 +671,7 @@ schedule:
 - week: "10"
   date: "0"
   title: "From Rust to Python: Coding Style and the Code Review"
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-bridge.md"
   readings:
   - rtitle: "PEP 8: Style Guide for Python Code"
     rlink: "https://peps.python.org/pep-0008/"
