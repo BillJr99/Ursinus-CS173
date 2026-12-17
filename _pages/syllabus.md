@@ -499,7 +499,7 @@ schedule:
 - week: "6"
   date: "0"
   title: "Strings"
-  link: "Activities/Strings"  
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-strings.md"
   readings:
   - rtitle: "The Rust Book: Storing UTF-8 Encoded Text with Strings"
     rlink: "https://doc.rust-lang.org/book/ch08-02-strings.html"
@@ -568,7 +568,7 @@ schedule:
 - week: "8"
   date: "0"
   title: "Iteration"  
-  link: "Activities/Iteration/While"  
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-iteration.md"
   readings:
   - rtitle: "The Rust Book: Repetition with Loops"
     rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
@@ -596,7 +596,7 @@ schedule:
 - week: "8"
   date: "2"
   title: "Applications of Iteration: Introduction to Cryptography"
-  link: "Activities/MiniCrypto" 
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-iteration.md"
   deliverables:
   - dtitle: "Lab: Testing in a Container Due"
     dlink: "Labs/DockerTesting"
@@ -609,7 +609,7 @@ schedule:
 - week: "8"
   date: "3"
   title: "Iteration with the for Loop"
-  link: "Activities/Iteration/For"
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-iteration.md"
   readings:
   - rtitle: "The Rust Book: Looping Through a Collection with for"
     rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html#looping-through-a-collection-with-for"
@@ -621,7 +621,7 @@ schedule:
 - week: "9"
   date: "0"
   title: "Iteration, Randomness, and the while loop" 
-  link: "Activities/Iteration/While" 
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-iteration.md"
   readings:
   - rtitle: "The Rust Book: Conditional Loops with while"
     rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html#conditional-loops-with-while"
@@ -654,7 +654,7 @@ schedule:
 - week: "9"
   date: "2"
   title: "Iteration with the loop Keyword"
-  link: "Activities/Iteration/Do"
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-iteration.md"
   deliverables:
   - dtitle: "Exercise: Problets - Loops - do-while loop tracing"
     dlink: "Modules/Problets/Exercise"  
