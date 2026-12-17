@@ -223,6 +223,8 @@ schedule:
     rlink: "NetBeans"
   - rtitle: "Installing NetBeans"
     rlink: "Modules/NetBeans/Module"     
+  - rtitle: "Working in the Terminal (LiaScript activity)"
+    rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-Exercises/main/Terminal/liascript-terminal.md"
   deliverables:
   - dtitle: "Programming Assignment: Warmup Handed Out"    
     dlink: "Assignments/Warmup"
