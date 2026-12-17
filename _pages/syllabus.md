@@ -81,9 +81,9 @@ info:
       fstarttime: "9:00 AM"
       fendtime: "12:00 PM"
       froom: "PFA 012"        
-  flexible_submission_policy: "In the absence of <a href=\"#accommodations\">accommodations</a> arranged in advance with the instructor or college, all assignments are due at 10:59PM Eastern Time on the date(s) stated on the schedule.  Assignments will be accepted without prior permission following this time with a points deduction of 4% per day if submitted before 10:59 PM Eastern Time on the day submitted.  Each student will receive a total of 10 &quot;slack days&quot; for the semester with which to waive these grade reductions; for example, one assignment may be submitted 10 days late, or two assignments may be submitted 5 days late, with no grade reduction.  Should an exemption to this policy be requested and granted, a 5% per day reduction will be applied.  Extra credit will not be awarded for assignments submitted under the flexible submission policy.  Students with accommodations will receive additional &quot;slack days&quot; as specified within the accommodations letter; however, some deliverables cannot be subject to accommodations due to the time-sensitive nature of the assignment (for example, group assignments, presentations, and course surveys).  Students who add the class late shall receive additional slack days equal to the number of days between the start of classes and the first date that approval is given or that class is attended (whichever occurs first).  Under no circumstances (including accommodations) can late work be accepted after the final class meeting, nor during final exams week, nor after the exam." 
-  late_penalty_per_period: 4
+  late_penalty_per_period: 10
   late_penalty_period: "day"
+  deliverable_lock_days: 10
   miscpolicies:
     - title: "Attendance Policy"
       body: "It is anticipated that all classes in Spring 2022 will take place in-person. Remote teaching will only be allowed in extenuating and short-term circumstances. Students who are unable to attend class due to quarantine, isolation, or Covid-like symptoms in advance of test results should contact their instructors to make up work they have missed. Ursinus students are expected to attend class regularly and may receive penalties, including failing grades, for excessive non-health related absences. The Office of Academic Affairs, the Office of Student Affairs, and the Wellness Center do not provide excused absences from class.  Students experiencing significant health problems or other issues that may prevent them from performing adequately in their academic work and/or attending class for a number of days should notify the Institute for Student Success (Stephanie Stefanik, sstefanik@ursinus.edu; 610-409-3472), which can assist students with faculty notifications. Students who wish to discuss reasonable accommodations can contact Dr. Dee Singley (dsingley@ursinus.edu)."
@@ -171,17 +171,19 @@ goals:
 
 grade_breakdown:
 - category: "Programming Assignments"
-  weight: "35%"
+  weight: "31.5%"
 - category: "Labs"
-  weight: "25%"
+  weight: "22.5%"
 - category: "Pre-Lab Exercises"
-  weight: "20%"
+  weight: "18%"
 - category: "Quizzes"
-  weight: "5%"  
+  weight: "4.5%"
 - category: "Engagement"
-  weight: "5%"
+  weight: "4.5%"
 - category: "Final Project"
-  weight: "10%"  
+  weight: "9%"
+- category: "On-Time Submissions"
+  weight: "10%"
 
 letter_grades:
 - letter: "A+"

@@ -188,8 +188,11 @@ YAML front matter. Change it from top to bottom.
   `"TBD"` rather than deleting it.
 - `ical`: the calendar file name, for example `files/CS101.ics`.
 - Links you do not use (such as a help room or class notebook) can be removed.
-- The policy text (`flexible_submission_policy`, `attendance`, and the late
-  penalty fields) is yours to rewrite.
+- The late work, attendance and generative AI policies come from the shared
+  syllabus layout. Set the numbers it uses with `late_penalty_per_period`,
+  `late_penalty_period` and `deliverable_lock_days` (days after the due date
+  that an assignment closes; without it, assignments close on the last class
+  day).
 
 **Term and holidays (`university:`)**
 
