@@ -63,10 +63,10 @@ info:
       proficient: "Submitted by the due date (late work loses 10% per day, closes after 10 days, and nothing is accepted in finals week)"
     - weight: 5
       description: "Submission logistics"
-      preemerging: "Submitted in the wrong place, or the reflection is missing from the submission page"
-      beginning: "Submitted in the right place, but with one required part in the wrong place (for example the reflection as a separate file)"
-      progressing: "Submitted once on the submission page, with one small problem such as group members not listed"
-      proficient: "Writeup submitted once on the submission page, the reflection as a comment on that page, and every group member listed"
+      preemerging: "You submitted in the wrong place, or your reflection is missing from the submission page"
+      beginning: "You submitted in the right place, but one required part is in the wrong place (for example, your reflection is a separate file)"
+      progressing: "You submitted once on the submission page, with one small problem such as group members not listed"
+      proficient: "You submitted the writeup once on the submission page, posted your reflection as a comment on that page, and listed every group member"
     - weight: 5
       description: "Documentation and sources"
       preemerging: "The case is not named and no sources are cited"
@@ -87,10 +87,10 @@ info:
       proficient: "Only the writeup is submitted, with no copies of the case PDF, drafts or unrelated files"
     - weight: 4
       description: "Organization"
-      preemerging: "The writeup has no clear sections and is hard to follow"
-      beginning: "Sections exist but are out of order"
-      progressing: "Sections follow the assignment order, with some unclear spots"
-      proficient: "Clear headings for the summary, answers, responsibilities, and moderating questions in a logical order, in plain, correct writing"
+      preemerging: "Your writeup has no clear sections and is hard to follow"
+      beginning: "Your sections exist but are out of order"
+      progressing: "Your sections follow the assignment order, with some unclear spots"
+      proficient: "Your writeup has clear headings for the summary, answers, responsibilities, and moderating questions in a logical order, in plain, correct writing"
     - weight: 3
       description: "Naming"
       preemerging: "The file or document has no name or case title"

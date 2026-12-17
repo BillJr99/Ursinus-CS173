@@ -62,34 +62,34 @@ info:
       proficient: The work was pushed and submitted by the due date, with the commit time before the deadline
     - weight: 5
       description: "Submission Logistics: All Files Included"
-      preemerging: Several required files are missing, so the work cannot be run or graded
-      beginning: One or two required files are missing, and the grader had to ask for them
-      progressing: All required files are present, with a minor omission (such as the README or a test file)
-      proficient: Every file the instructions list is in the repository, and the repository address was submitted as directed
+      preemerging: "Several required files are missing, so your work cannot be run or graded"
+      beginning: "One or two required files are missing, and you had to be asked for them"
+      progressing: "You included every required file but one minor item (such as the README or a test file)"
+      proficient: "Every file the instructions list is in your repository, and you submitted the repository address as directed"
     - weight: 5
       description: "Submission Logistics: Nothing Extraneous"
-      preemerging: The repository holds build output, editor files, secrets, or copied code that is not yours
-      beginning: Build output or stray files (such as target/, __pycache__/, or .DS_Store) are committed
-      progressing: One unneeded file is present
-      proficient: Only the requested files are committed, and build output and editor files are ignored by .gitignore
+      preemerging: "Your repository holds build output, editor files, secrets, or copied code that is not yours"
+      beginning: "You committed build output or stray files (such as target/, __pycache__/, or .DS_Store)"
+      progressing: "You included one unneeded file"
+      proficient: "You committed only the requested files, and .gitignore keeps build output and editor files out"
     - weight: 5
       description: Documentation
-      preemerging: There is no README and no comments
-      beginning: The README or the comments are present but do not describe the work
-      progressing: The README describes the work and answers most questions, and comments are present but mostly restate the code
-      proficient: The README describes what was done and how to run it and answers every question, and comments explain non-obvious steps and every function has a doc comment
+      preemerging: "You included no README and no comments"
+      beginning: "Your README or comments exist but do not describe your work"
+      progressing: "Your README describes your work and answers most questions, and your comments mostly restate the code"
+      proficient: "Your README describes what you did and how to run it and answers every question, your comments explain the non-obvious steps, and every function has a doc comment"
     - weight: 5
       description: Organization and Naming
       preemerging: "Files and folders are named so that their purpose cannot be told"
       beginning: "Names are inconsistent, or files are in the wrong folders"
-      progressing: "Names are clear, with a few that depart from the convention used elsewhere in your project or from names the instructions give"
-      proficient: "Files, folders, functions and variables use the names the instructions give, and any other names are clear and follow one reasonable convention of your choosing (Rust conventions are a good choice but are not required), and the repository is easy to navigate"
+      progressing: "Most of your names are descriptive, and a few depart from your own convention or from names the instructions give"
+      proficient: "Your files, folders, functions and variables use the names the instructions give, and your other names are descriptive and follow one reasonable convention of your choosing (Rust conventions are a good choice but are not required), and your repository is easy to navigate"
     - weight: 5
       description: Code Style
-      preemerging: The code is not formatted and departs significantly from the style guide
-      beginning: The code is only partly formatted
-      progressing: The code is formatted with cargo fmt, with minor departures
-      proficient: The code is formatted with cargo fmt, has no compiler or linter warnings, and follows the course style guide
+      preemerging: "Your code is not formatted and departs significantly from the style guide"
+      beginning: "Your code is only partly formatted"
+      progressing: "Your code is formatted with cargo fmt, except in one or two places"
+      proficient: "Your code is formatted with cargo fmt, has no compiler or linter warnings, and follows the course style guide"
   readings:
     - rtitle: "Functions Walk-Through (LiaScript)"
       rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-functions.md"

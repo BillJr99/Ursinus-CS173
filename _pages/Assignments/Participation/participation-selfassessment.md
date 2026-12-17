@@ -70,10 +70,10 @@ info:
       proficient: "Submitted by the due date (late work loses 10% per day, closes after 10 days, and nothing is accepted in finals week)"
     - weight: 6
       description: "Submission logistics"
-      preemerging: "Submitted in the wrong place or in a file that does not open"
-      beginning: "Submitted in the right place, but more than once or in the wrong file type"
-      progressing: "Submitted once through the written submission, with one small problem"
-      proficient: "Submitted once, through the written submission for this check, as a file or text that opens"
+      preemerging: "You submitted in the wrong place, or your file does not open"
+      beginning: "You submitted in the right place, but more than once or with the wrong file type"
+      progressing: "You submitted once through the written submission, with one small problem"
+      proficient: "You submitted once, through the written submission for this check, as a file or text that opens"
     - weight: 8
       description: "Organization, length and completeness"
       preemerging: "The response is brief or unorganized and misses most of the prompt"
