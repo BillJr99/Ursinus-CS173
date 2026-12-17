@@ -194,3 +194,17 @@ mod tests {
 ```
 
 Write a function `celsius_to_fahrenheit(celsius: f64) -> f64` of your own, with a doc comment and two tests (one at 0 and one at 100 degrees), and commit it.
+
+
+# Self-Check
+
+Try these without running anything, then run them to check.
+
+What does a function return if its last line has a semicolon, as in `x + 1;`?
+
+[( )] `x + 1`
+[(X)] Nothing useful: the unit value `()`, and the compiler complains if you promised a number
+
+In `fn area(w: f64, h: f64) -> f64`, which parts are the parameters, and which is the return type?
+
+Write a test for a function `double(n: i32) -> i32` with a normal, a zero, and a negative input.

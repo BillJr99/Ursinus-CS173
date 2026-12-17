@@ -245,3 +245,29 @@ fn main() {
 ```
 
 (`&mut seed` lets the function change your `seed` variable; copy the pattern for now.) Run it, and you will get exactly this number every time, because the seed is always 42. Change the seed, and the answer changes. What number of heads would you expect? Does 495 look reasonable? Run it with 10 flips, and then 1,000,000, and see how the *fraction* of heads changes. You will use this to estimate pi in the Monte Carlo lab.
+
+
+# Self-Check
+
+Try these without running anything, then run them to check.
+
+How many times does `for i in 1..4` run its block?
+
+[( )] 4
+[(X)] 3
+[( )] 5
+
+What is `total` after this loop?
+
+```rust
+let mut total = 0;
+for n in 1..=4 {
+    total += n;
+}
+```
+
+[( )] 6
+[(X)] 10
+[( )] 24
+
+Why does `while count > 0` loop forever if you forget to change `count` inside it?

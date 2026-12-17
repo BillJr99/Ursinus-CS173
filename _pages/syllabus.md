@@ -298,10 +298,6 @@ schedule:
     dlink: "Labs/Kepler"
     points: 100
     rubricpath: "_pages/Labs/Arithmetic/lab-kepler.md" 
-  - dtitle: "Exercise: Problets - Expressions - Arithmetic"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload"        
   readings:
   - rtitle: "Rust std: f64 methods"
     rlink: "https://doc.rust-lang.org/std/primitive.f64.html"
@@ -320,14 +316,6 @@ schedule:
   date: "3"
   title: "Number Systems and Encodings: RGB Color and ASCII Text"      
   link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-encodings.md"
-  deliverables:
-  - dtitle: "Exercise: Epplets - Sequence"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload"     
-  readings:
-  - rtitle: "Numerical Encodings"
-    rlink: "Modules/Encodings/Module"  
 - week: "3"
   date: "0"
   title: "Number Systems and Encodings: RGB Color and ASCII Text" 
@@ -349,10 +337,6 @@ schedule:
     dlink: "Labs/Debugging"
     points: 100 
     rubricpath: "_pages/Labs/Debugging/lab-debugging.md"
-  - dtitle: "Exercise: Introduction to Primitive Data Types and Expressions"
-    dlink: "Modules/Expressions/Module"  
-    points: 3  
-    submission_types: "onpaper" 
 - week: "3"
   date: "2"
   title: "Debugging"
@@ -370,11 +354,6 @@ schedule:
   readings:
   - rtitle: "The Rust Book: Control Flow"
     rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
-  deliverables:
-  - dtitle: "Exercise: Expressions Revisited"
-    dlink: "Modules/Expressions/Exercise2"    
-    points: 3   
-    submission_types: "onpaper"   
 - week: "4"
   date: "0"   
   title: "Conditionals"   
@@ -385,10 +364,6 @@ schedule:
   - rtitle: "The Rust Book: The match Control Flow Construct"
     rlink: "https://doc.rust-lang.org/book/ch06-02-match.html"
   deliverables:   
-  - dtitle: "Exercise: Boolean Expressions"
-    dlink: "Modules/Boolean/Exercise"
-    points: 3
-    submission_types: "onpaper"  
   - dtitle: "Lab: Debugging Due"    
     dlink: "Labs/Debugging"     
     points: 100   
@@ -401,10 +376,6 @@ schedule:
     dlink: "Labs/TellAStory/Conditionals"     
     points: 100   
     rubricpath: "_pages/Labs/Conditionals/lab-tellastory.md"   
-  - dtitle: "Exercise: Conditionals"
-    dlink: "Modules/Conditionals/Exercise"  
-    points: 3   
-    submission_types: "onpaper"
   readings:
   - rtitle: "The Rust Book: Programming a Guessing Game (reading input)"
     rlink: "https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html"
@@ -415,10 +386,6 @@ schedule:
   - rtitle: "De Morgan's Laws"
     rlink: "https://en.wikipedia.org/wiki/De_Morgan%27s_laws"
   deliverables:
-  - dtitle: "Exercise: Problets - Expressions - Logical"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload" 
   - dtitle: "Quiz: Variables and Data Types"
     dlink: false
     points: 40   
@@ -437,10 +404,6 @@ schedule:
     dlink: "Assignments/MIDI" 
     points: 100  
     rubricpath: "_pages/Assignments/Functions/asmt-midi.md"
-  - dtitle: "Exercise: Epoch Time Overflow"
-    dlink: "Modules/EpochTime/Exercise"
-    points: 3     
-    submission_types: "onpaper"    
 - week: "5"
   date: "0"
   title: "Functions"
@@ -448,10 +411,6 @@ schedule:
   - rtitle: "The Rust Book: Function Parameters"
     rlink: "https://doc.rust-lang.org/book/ch03-03-how-functions-work.html#parameters"
   deliverables:
-  - dtitle: "Exercise: Writing and Calling Functions"
-    dlink: "Modules/Functions/Module"  
-    points: 3   
-    submission_types: "onpaper"
   - dtitle: "Lab: Story Telling with Conditionals Due"    
     dlink: "Labs/TellAStory/Conditionals"     
     points: 100   
@@ -469,10 +428,6 @@ schedule:
     dlink: "Labs/AverageFunction" 
     points: 100
     rubricpath: "_pages/Labs/Functions/lab-averagingfunctions.md"
-  - dtitle: "Exercise: Problets - Expressions - Assignment"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload"     
   - dtitle: "Programming Assignment: Audio Synthesis with Functions First Draft Due"
     dlink: "Assignments/MIDI"
     points: 9
@@ -491,11 +446,6 @@ schedule:
   readings:
   - rtitle: "The Rust Book: How to Write Tests"
     rlink: "https://doc.rust-lang.org/book/ch11-01-how-to-write-tests.html"
-  deliverables:
-  - dtitle: "Exercise: Problets - Function - Function behavior"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload"     
 - week: "6"
   date: "0"
   title: "Strings"
@@ -524,10 +474,6 @@ schedule:
     dlink: "Labs/UnitTesting"  
     points: 100   
     rubricpath: "_pages/Labs/Testing/lab-unittesting.md" 
-  - dtitle: "Exercise: Problets - Selection - if/if-else tracing"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload"
 - week: "6"
   date: "2"
   title: "Strings"
@@ -539,10 +485,6 @@ schedule:
     dlink: false
     points: 40    
     qtizippath: "_pages/Quizzes/qti_conditionals.zip"  
-  - dtitle: "Exercise: Epplets - Selection - if/if-else puzzles"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload"  
   - dtitle: "Programming Assignment: Drawing Faces First Draft Due"
     dlink: "Assignments/Faces"
     points: 9
@@ -556,10 +498,6 @@ schedule:
     dlink: "Labs/DockerTesting"
     points: 100
     rubricpath: "_pages/Labs/Testing/lab-dockertesting.md"
-  - dtitle: "Exercise: Problets - Function - Debugging functions"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload"  
   - dtitle: "Participation: Participation Self Assessment First Check Due"
     dlink: "./Assignments/Participation/SelfAssessment"
     points: 10
@@ -613,11 +551,6 @@ schedule:
   readings:
   - rtitle: "The Rust Book: Looping Through a Collection with for"
     rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html#looping-through-a-collection-with-for"
-  deliverables:
-  - dtitle: "Exercise: Problets - Loops - for loop tracing"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload"  
 - week: "9"
   date: "0"
   title: "Iteration, Randomness, and the while loop" 
@@ -626,10 +559,6 @@ schedule:
   - rtitle: "The Rust Book: Conditional Loops with while"
     rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html#conditional-loops-with-while"
   deliverables:
-  - dtitle: "Exercise: Problets - Loops - while loop tracing"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload" 
   - dtitle: "Lab: Financial Aid Calculator Due"
     dlink: "Labs/FinancialAidCalculator"  
     points: 100   
@@ -647,27 +576,13 @@ schedule:
     dlink: "Labs/MonteCarloPi"  
     points: 100
     rubricpath: "_pages/Labs/Iteration/lab-montecarlopi.md"   
-  - dtitle: "Exercise: Iteration"
-    dlink: "Modules/Iteration/Exercise"    
-    points: 3  
-    submission_types: "onpaper"     
 - week: "9"
   date: "2"
   title: "Iteration with the loop Keyword"
   link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-iteration.md"
-  deliverables:
-  - dtitle: "Exercise: Problets - Loops - do-while loop tracing"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload"
 - week: "9"
   date: "3"
   title: "Iteration"   
-  deliverables:        
-  - dtitle: "Exercise: Strings"
-    dlink: "Modules/Strings/Exercise"
-    points: 3
-    submission_types: "onpaper"     
 - week: "10"
   date: "0"
   title: "From Rust to Python: Coding Style and the Code Review"
@@ -678,10 +593,6 @@ schedule:
   - rtitle: "Python Tutorial: An Informal Introduction"
     rlink: "https://docs.python.org/3/tutorial/introduction.html"
   deliverables:
-  - dtitle: "Exercise: Problets - Loops - Advanced loops"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload" 
   - dtitle: "Programming Assignment: Mini Crypto Due"
     dlink: "Assignments/MiniCrypto"      
     points: 100    
@@ -712,7 +623,7 @@ schedule:
   link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-strings.md"
   deliverables:
   - dtitle: "Exercise: Strings Revisited"
-    dlink: "Modules/Strings/Exercise2"
+    dlink: "Modules/Python/Slice/Exercise"
     points: 3 
     submission_types: "onpaper"    
   - dtitle: "Programming Assignment: DNA Mutations First Draft Due"
@@ -732,10 +643,6 @@ schedule:
   title: "Lists"
   link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-lists.md"
   deliverables:
-  - dtitle: "Exercise: Epplets - Loops - for loop puzzles"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload"  
   - dtitle: "Quiz: Iteration"
     dlink: false
     points: 40
@@ -760,10 +667,6 @@ schedule:
   date: "2"
   title: "Lists"
   deliverables:
-  - dtitle: "Exercise: Epplets - Loops - while loop puzzles"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload"    
   - dtitle: "Final Project: Project and Presentation Handed Out"
     dlink: "Projects/Final"    
     points: 100     
@@ -787,18 +690,10 @@ schedule:
     dlink: "Assignments/GuitarStringSynth"      
     points: 100         
     rubricpath: "_pages/Assignments/Arrays/asmt-guitarstringsynth.md"  
-  - dtitle: "Exercise: Arrays"
-    dlink: "Modules/Arrays/Module"     
-    points: 3
-    submission_types: "onpaper"    
 - week: "12"
   date: "0"
   title: "Dictionaries (Maps)"
   deliverables:
-  - dtitle: "Exercise: Problets - Array"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload"  
   - dtitle: "Participation: Participation Self Assessment Second Check Handed Out"
     dlink: "./Assignments/Participation/SelfAssessment"
     points: 10
@@ -833,10 +728,6 @@ schedule:
   title: "Lists Workshop"
   link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-lists.md"
   deliverables:
-  - dtitle: "Exercise: Epplets - Loops - do-while loop puzzles"
-    dlink: "Modules/Problets/Exercise"  
-    points: 3   
-    submission_types: "noupload" 
   - dtitle: "Programming Assignment: Guitar String Synthesis Due"
     dlink: "Assignments/GuitarStringSynth"      
     points: 100   
@@ -854,7 +745,7 @@ schedule:
     points: 100
     rubricpath: "_pages/Labs/Strings/lab-words.md" 
   - dtitle: "Exercise: Iteration Revisited"
-    dlink: "Modules/Iteration/Exercise2"
+    dlink: "Modules/Python/Iteration/Exercise"
     points: 3    
     submission_types: "onpaper"        
 - week: "13"
@@ -874,10 +765,6 @@ schedule:
   date: "3" 
   title: "Lists Workshop"
   deliverables:   
-  - dtitle: "Exercise: Four-in-a-Row"
-    dlink: "Modules/FourInARow/Exercise"  
-    points: 3
-    submission_types: "onpaper"  
   - dtitle: "Lab: Code Review Handed Out"
     dlink: "Labs/CodeReview"
     points: 100
@@ -925,10 +812,6 @@ schedule:
   - rtitle: "Python std: dataclasses"
     rlink: "https://docs.python.org/3/library/dataclasses.html"
   deliverables:
-    - dtitle: "Exercise: Insertion Sort"
-      dlink: "Modules/InsertionSort/Module"  
-      points: 3 
-      submission_types: "onpaper"      
     - dtitle: "Programming Assignment: Iris Dataset First Draft Due"
       dlink: "Assignments/Iris"
       points: 9
@@ -955,11 +838,6 @@ schedule:
   readings:
   - rtitle: "Python Tutorial: Defining Functions"
     rlink: "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
-  deliverables:
-  - dtitle: "Exercise: Recursion"
-    dlink: "Modules/Recursion/Module"
-    points: 3      
-    submission_types: "onpaper"  
 - week: "15"
   date: "1"
   title: "Final Project Group Workshop"

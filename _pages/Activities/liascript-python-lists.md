@@ -183,3 +183,25 @@ print(sorted(students, key=lambda s: s[1], reverse=True))
 - `sorted(items)` returns a new sorted list; `items.sort()` sorts in place.
 - `key=` says what to sort by. `lambda s: s[1]` is a tiny nameless function: "given `s`, give back `s[1]`".
 - Binary search needs a **sorted** list, and halves the search range each step, so a million items take about 20 steps. You will count the steps in the Searching and Sorting labs.
+
+
+# Self-Check
+
+Try these without running anything, then run them to check.
+
+What is `[10, 20, 30, 40][1:3]`?
+
+[( )] `[10, 20, 30]`
+[(X)] `[20, 30]`
+[( )] `[10, 20]`
+
+After `a = [1, 2]`, `b = a`, `b.append(3)`, what is `a`?
+
+[( )] `[1, 2]`
+[(X)] `[1, 2, 3]`
+
+How many steps does binary search need, at most, for a sorted list of 1,000 items?
+
+[( )] About 1,000
+[(X)] About 10
+[( )] About 500

@@ -203,3 +203,26 @@ step 8: 1
 You have not seen `while` or `if` yet, but you can read them. Which variable counts the steps? On paper, trace the variables `x` and `steps` after each line for the first three steps.
 
 Write, with no skeleton, a program that computes the number of weeks until you graduate, from a variable that holds the number of years remaining, and prints it with a label.
+
+
+# Self-Check
+
+Try these without running anything, then run them to check.
+
+What is `7 / 2` in Rust, with whole numbers?
+
+[( )] 3.5
+[(X)] 3
+[( )] 4
+
+What is `7.0 / 2.0`?
+
+[(X)] 3.5
+[( )] 3
+[( )] An error
+
+What is `10 % 4`?
+
+[( )] 2.5
+[(X)] 2
+[( )] 6

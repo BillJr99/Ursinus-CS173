@@ -249,3 +249,21 @@ a=false b=false same=true
 ## Do
 
 With no skeleton, write a program that reads a score from the user and prints a letter grade, with these cutoffs: 90 and up is an A, 80 and up is a B, 70 and up is a C, and anything else is an F. Test it with the boundaries (89, 90, 79, 80) and a value that is not a number. Commit your program.
+
+
+# Self-Check
+
+Try these without running anything, then run them to check.
+
+If `x` is 5, what does `x > 3 && x < 5` give?
+
+[( )] `true`
+[(X)] `false`
+
+If `score` is 85, which branch runs in `if score >= 90 { "A" } else if score >= 80 { "B" } else { "C" }`?
+
+[( )] A
+[(X)] B
+[( )] C
+
+Which test is easier to get wrong at the boundary: `score > 90` or `score >= 90`? Say why, and write a test for the value 90.
