@@ -80,7 +80,7 @@ info:
     - rtitle: "Arrays Activity"
       rlink: "../Activities/Arrays"      
     - rtitle: "Testing Activity"
-      rlink: "../Activities/Testing"
+      rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-testing.md"
   questions:
     - "Given a <code>String</code> &quot;<code>Computing</code>&quot;, what beginning and ending indices would you pass to <code>substring</code> to retrieve the letters &quot;<code>put</code>&quot;?"
     - "Suppose you have a <code>String</code> <code>x = </code>&quot;<code>CS</code>&quot; and a String <code>y = </code>&quot;<code>173</code>&quot;.  How would you create a <code>String z</code> that combines the two strings to be <code>CS 173</code> without re-typing <code>CS</code> or <code>173</code>?"

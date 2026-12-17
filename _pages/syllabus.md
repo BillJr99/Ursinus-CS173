@@ -483,7 +483,7 @@ schedule:
 - week: "5"
   date: "3"
   title: "Testing" 
-  link: "Activities/Testing"    
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-testing.md"
   readings:
   - rtitle: "The Rust Book: How to Write Tests"
     rlink: "https://doc.rust-lang.org/book/ch11-01-how-to-write-tests.html"
@@ -548,6 +548,10 @@ schedule:
   date: "3"
   title: "Strings"  
   deliverables:
+  - dtitle: "Lab: Testing in a Container Handed Out"
+    dlink: "Labs/DockerTesting"
+    points: 100
+    rubricpath: "_pages/Labs/Testing/lab-dockertesting.md"
   - dtitle: "Exercise: Problets - Function - Debugging functions"
     dlink: "Modules/Problets/Exercise"  
     points: 3   
@@ -589,6 +593,10 @@ schedule:
   title: "Applications of Iteration: Introduction to Cryptography"
   link: "Activities/MiniCrypto" 
   deliverables:
+  - dtitle: "Lab: Testing in a Container Due"
+    dlink: "Labs/DockerTesting"
+    points: 100
+    rubricpath: "_pages/Labs/Testing/lab-dockertesting.md"
   - dtitle: "Quiz: Functions and Testing"
     dlink: false
     points: 40    

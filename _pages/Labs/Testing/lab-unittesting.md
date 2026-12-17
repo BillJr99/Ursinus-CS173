@@ -7,9 +7,10 @@ title: "CS173: Intro to Computer Science - Unit Testing"
 info:
   coursenum: CS173
   points: 100
+  purpose: "To design unit tests that find bugs, and to run them with cargo test."
   goals:
     - To design unit tests appropriate to a program
-    - To implement unit tests in Java
+    - To implement unit tests in Rust with cargo test
     - To run test cases and interpret the report
     - To design unit tests for good code coverage and boundary input cases
   rubric:
@@ -26,23 +27,23 @@ info:
       progressing: Test cases that cover some, but not all, boundary cases and branches of the program are provided
       proficient: Test cases that cover all boundary cases and branches of the program are provided
     - weight: 10
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
+      description: Formatting
+      preemerging: Code is not formatted with cargo fmt, and spacing is generally inappropriate or inconsistent
+      beginning: Code is mostly formatted with cargo fmt, with a few isolated inconsistencies
+      progressing: Code is formatted with cargo fmt, with minor adjustments needed
+      proficient: Code is formatted with cargo fmt, and spacing is appropriate and consistent
     - weight: 10
       description: Code Quality
       preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
       beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
+      progressing: Code quality conforms to the Rust style and the standards in the course Style Guide to a great extent, with a few identified areas of improvement
+      proficient: Code quality substantially conforms to the Rust style and the standards in the course Style Guide
     - weight: 10
       description: Code Documentation
       preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
+      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, doc comments (///) are present for some functions
       progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
+      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, doc comments (///) are present for all functions
     - weight: 10
       description: Writeup and Submission
       preemerging: An incomplete submission is provided, or the README file submitted is blank
@@ -55,97 +56,99 @@ tags:
   
 ---
 
-In this lab, you will practice with the unit testing framework JUnit within the NetBeans IDE.
+## Purpose
 
-## Background: Unit Tests \[[^1]\]
+Coming up with test cases is an important part of software engineering that, when done properly, saves everyone a headache. A testing framework lets you write a whole battery of tests that run every time the code changes, so you do not have to type the inputs by hand again. In this lab, you will use Rust's built-in test framework, `cargo test`, to find bugs in code you did not write \[[^1]\].
 
-Coming up with proper test cases is an important part of software engineering that, when done properly, saves everyone a huge headache. Good software testing frameworks allow the programmer to write a whole battery of tests that get applied every time the code is changed so that they don't have to manually input all of the tests every time.  In NetBeans, we have access to one such test framework known as JUnit, which runs a battery of tests completely separately from the main function.  You can create a test suite [in NetBeans](https://netbeans.apache.org/tutorial/main/kb/docs/java/junit-intro/#Exercise_30) and write your tests there.  
+Read the [Testing walk-through](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-testing.md) first. It shows how to write a test and how to read a failure.
 
-## What to Do: Bug Hunt Challenge
+## What to Do
 
-Download the provided [NetBeans project](../files/lab-unittesting/UnitTestingSample.zip).  It contains several functions to perform various tasks.  Read the documentation for those functions carefully to understand what they are supposed to do.  Each function has a bug in it; you may be able to find each one by reading the code, but it is often easier to develop unit tests that expose particular code failures that you can fix.  For each function, identify test cases that might help you learn when the function would fail.  Write down your planned test case in your README and describe what you are looking to test (or what failure you are looking to expose) through that test.  Execute the unit tests, identify the bug(s), fix them, and re-run the tests until they pass.
+Download the [starter project](../files/lab-unittesting/UnitTestingSampleRust.zip), unzip it, and put the `unit_testing_sample` folder in your `cs173-labs` repository. It contains `src/lib.rs`, which holds four functions. Read the comment above each function carefully to understand what it is supposed to do. **Each function has a bug.** You may find some by reading the code, but it is often easier to write a test that exposes a case where the function gives the wrong answer. Then fix the function, and watch your test turn green. Run your tests from inside the project folder with:
 
-### Creating Unit Tests 
+```bash
+cargo test
+```
 
-Here is a guide on [creating unit tests in NetBeans using JUnit](../NetBeans/JUnit).  Follow it first to create a unit test class with functions to test your program.  You don't have to enter the code that you see there - that's for a test project that the tutorial walks through; instead, we'll give you test case code to use below right here on this lab page.
+This lab gives you less help as it goes: the first function is walked through in full, the second has blanks, and the last two are yours.
 
-When you create your unit test, you can remove the `fail` line so that the test doesn't automatically fail.  If your test fails and says "the test case is a prototype," you may have forgotten to do this!
+### 1. string_equals (walked through)
 
-Here is an example of two unit tests with the `fail` line removed, for your reference:
+`string_equals(a, b)` should return `true` if the text in `a` is the same as the text in `b`. Add this test module to the bottom of `src/lib.rs`:
 
-```java
-    @Test
-    public void testStringEquals() {
-        System.out.println("stringEquals");
-        String a = new String("Ursinus");
-        String b = new String("Not Ursinus");
-        boolean expResult = false; // this is the answer that we expect the function to return!
-        boolean result = UnitTestingSample.stringEquals(a, b);
-        assertEquals(expResult, result);
-        // TODO review the generated test code and remove the default call to fail.
-        //fail("The test case is a prototype."); // remove the fail line!
+```rust
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn string_equals_same_text() {
+        assert!(string_equals("Ursinus", "Ursinus"));
     }
-    
-    @Test
-    public void testFizzBuzz() {
-        System.out.println("fizzBuzz");
-        int n = 7;
-        String expResult = "7"; // if the number is not divisbile by 3, 5, or 15, it returns the number we provided as a String
-        String result = UnitTestingSample.fizzBuzz(n);
-        assertEquals(expResult, result);
-        // TODO review the generated test code and remove the default call to fail.
-        //fail("The test case is a prototype."); // remove the fail line!
+
+    #[test]
+    fn string_equals_different_text_same_length() {
+        assert!(!string_equals("abc", "abd"));
+    }
+}
+```
+
+Run `cargo test`. One test passes and one fails. Why does a function that only compares the lengths of the two strings pass the first test? **In your README, explain what the failing test told you about the bug.** Fix `string_equals`, and run the tests again.
+
+### 2. fizz_buzz (blanks)
+
+`fizz_buzz(n)` returns `"Fizz"` if `n` is divisible by 3, `"Buzz"` if it is divisible by 5, `"FizzBuzz"` if it is divisible by both, and the number as text otherwise. Add these to your `tests` module and fill in the blanks. Pick inputs for each case:
+
+```rust
+    #[test]
+    fn fizz_buzz_plain_number() {
+        assert_eq!(fizz_buzz(7), "7");
+    }
+
+    #[test]
+    fn fizz_buzz_three() {
+        assert_eq!(fizz_buzz(____), "Fizz");
+    }
+
+    #[test]
+    fn fizz_buzz_five() {
+        assert_eq!(fizz_buzz(____), "Buzz");
+    }
+
+    #[test]
+    fn fizz_buzz_both() {
+        assert_eq!(fizz_buzz(____), "____");
     }
 ```
 
-You can also delete the unit test for the `main()` function, if you like (you can delete the `testMain()` function and the `@Test@ marker above it).
+**Which test fails, and which input is it testing?** Fix the function.
 
-#### String Equality Test
+### 3. total_cost
 
-When writing your `String` equality test cases, you will find that the unit tests provide default code that includes your parameters and expected return value, like this:
+Write the tests yourself, with no skeleton. `total_cost(price, tax, taxable)` returns the price plus the tax if the item is taxable, and the price alone if it is not. Remember that you cannot compare decimal numbers with `assert_eq!` and expect them to match exactly: check that the difference is smaller than a tolerance, such as `(result - expected).abs() < 1e-9`. Write at least one test for a taxable item and one for an item that is not taxable. Fix the function.
 
-```java
-String a = "";
-String b = "";
-boolean expResult = false;
-```
+### 4. is_acute
 
-This is because the function you are testing takes two `String` variables as parameters (`a` and `b`), and returns a `boolean`.  You can modify these to be two `String` values of your own, and the expected answer.  For example:
-
-```java
-String a = new String("Ursinus");
-String b = new String("Ursinus");
-boolean expResult = true;
-```
-
-This test should pass, but it will fail the first time you run it, because the function we are testing contains a bug.  Note that, for `String` parameters, I suggest creating a `new String` like in the example above.  Do not use:
-
-```java
-// don't do this!
-String a = "Ursinus";
-String b = "Ursinus";
-boolean expResult = true;
-```
-
-... as this will merge the `String` variables `a` and `b` into a single location in memory (so the `==` operator will seem to pass these tests).
-
-#### Hint: Testing Floating Point Return Values
-
-If you are testing a function that returns a floating point value, you might not be able to check that value exactly due to rounding errors.  We don't want to fail our test because of that, since the returned value would be essentially correct.  The `assertEquals` function has an extra third parameter when the return value is a floating point.  That value is the tolerance.  You can put a number in there like `0.01` which will check that the returned value is "equal to" your test value, but within that tolerance.  This will help you avoid failing tests due to rounding errors.  In practice, very small values for the tolerance are fine, since these rounding errors are very small.
+Write the tests yourself. A triangle is acute if the sum of the squares of its two shorter sides is greater than the square of the longest side. It is only a valid triangle if the sum of the two shorter sides is greater than the longest side. Think about which inputs matter: an equilateral triangle, a right triangle such as 3, 4, 5 (which is **not** acute), an obtuse triangle, and a set of three lengths that cannot form a triangle at all. **Which of your tests is a boundary case, and why?** Fix the function.
 
 ## Extra Credit (10%): New Code Samples
-Do you have a code sample that you've written that you are willing to add to this lab project?  In your README, include the function that doesn't work correctly and a description of the bug, and we might share it (anonymously) in this lab for others to explore!
 
-## Finishing Touches and Writeup 
+Do you have a function that you wrote that has a bug that is hard to find? In your README, include the function and a description of the bug, and we might share it (anonymously) in this lab for others to explore.
 
-Don't forget to test your program with several different inputs to help verify that things work the way you expect!  Think in terms of trying to break your program; if it's really hard to "trick" your program into getting the wrong answer, you've probably done a good job making your code robust.  
+## What to Turn In
 
-Also, check the [Style Guide](../Style-Guide) to make sure that you've written high quality code; make sure your code is "readable," well indented, uses good variable names, and includes good comments throughout the program.
+Commit your work and push it to your `cs173-labs` repository. Your repository must contain the `unit_testing_sample` folder, with your tests and your fixed functions, and a `README.md` that answers every bolded question on this page and describes what you did. Use `cargo fmt` to format your code, and add `///` comments to your functions. Submit the address of your repository. **All of your tests must pass when your grader runs `cargo test`.**
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  **In your README, answer any bolded questions presented on this page.**  In addition, write a few paragraphs describing what you did, how you did it, and how to use your program.  If your program requires the user to type something in, describe that here.  If you wrote functions to help solve your problem, what are they, and what do they do?  Imagine that you are giving your program to another student in the class, and you want to explain to them how to use it.  What would you tell them?  Imagine also that another student had given you the functions that you wrote for your program: what would you have wished that you knew about how to call those functions?
+## How It Is Graded
 
-### Exporting your Project for Submission
+The rubric below counts the fixed functions, the quality of your test cases (including boundaries), your formatting and documentation, and your writeup.
 
-Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  **Be sure to save your README file before exporting the project, so that your work is included in the submission!**
+## Self-Check
 
-[^1]: Developed by [Prof. Chris Tralie](https://www.ctralie.com/) and [Prof. Ann Marie Schilling](https://web.archive.org/web/20220815213157/https://www.ursinus.edu/live/profiles/133-ann-marie-v-schilling)
+- [ ] `cargo test` reports every test passing.
+- [ ] Each function has at least two tests, and at least one is a boundary or edge case.
+- [ ] You wrote each test before you fixed the function it tests, and you saw it fail first.
+- [ ] `git status` is clean and `git log --oneline` shows commits for each function.
+- [ ] Your README answers every bolded question.
+
+[^1]: Developed by [Prof. Chris Tralie](https://www.ctralie.com/) and [Prof. Ann Marie Schilling](https://web.archive.org/web/20220815213157/https://www.ursinus.edu/live/profiles/133-ann-marie-v-schilling), and adapted from a Java version.
