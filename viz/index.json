@@ -1,7 +1,7 @@
 {
  "course": "cs173",
  "site": "https://billjr99.github.io/Ursinus-CS173",
- "built": "2026-12-17 21:58",
+ "built": "2026-12-17 22:09",
  "examples": [
   {
    "id": "cs173-activity-2darrays-1",
@@ -335,8 +335,7 @@
    "error": null,
    "steps": 7,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -349,8 +348,7 @@
    "error": null,
    "steps": 15,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -363,8 +361,7 @@
    "error": null,
    "steps": 15,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
