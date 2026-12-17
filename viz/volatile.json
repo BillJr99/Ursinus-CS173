@@ -1,10 +1,12 @@
 {
  "volatile": [
+  "cs173-activity-arraylist-1",
   "cs173-activity-conditionals-1",
   "cs173-activity-conditionals-2",
   "cs173-activity-conditionals2-2",
   "cs173-activity-datatypes-1",
   "cs173-activity-dynamicprogramming-1",
+  "cs173-activity-escapecharacters-1",
   "cs173-activity-fileio-1",
   "cs173-activity-functions2-1",
   "cs173-activity-iterationfor-4",
