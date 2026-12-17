@@ -3,170 +3,160 @@ layout: assignment
 permalink: /Labs/Words
 title: "CS173: Intro to Computer Science - Words with Classmates"
 
-
 info:
   coursenum: CS173
   points: 100
+  purpose: "To manipulate strings and files by building a word-guessing game, with tests."
   goals:
-    - "To manipulate <code>String</code> variables"
+    - To manipulate String variables
+    - To read a file one line at a time
+    - To write functions that return strings, and test them
   rubric:
-    - weight: 14
-      description: "Step 1: Choose a secret 5-letter word from the dictionary file"
-      preemerging: "No secret word is chosen, or the dictionary file is not read"
-      beginning: "A word is chosen but it is not read from the dictionary file, or words that are not 5 letters can be chosen"
-      progressing: "The dictionary file is read one line at a time and a 5-letter word is chosen, but the random selection or the fallback to a 5-letter word at the end of the file is missing"
-      proficient: "The dictionary file is read one line at a time, each exactly-5-letter word is selected with a random probability, a 5-letter word seen earlier is returned if none was selected, and the secret is converted to upper case"
-    - weight: 16
-      description: "Step 2: checkGuess compares a guess to the secret word"
-      preemerging: "checkGuess is missing or does not compile"
-      beginning: "checkGuess exists but shows the wrong marks for most letters, or ignores letter position"
-      progressing: "checkGuess is right for most inputs but gets one case wrong (for example, a repeated letter or a lower-case guess)"
-      proficient: "checkGuess takes the guess and secret Strings and returns a String with the correct letter in upper case for the right position, the letter in lower case for a letter elsewhere in the word, and * for a missing letter (guess SIREN against SAUCE gives S**e*)"
-    - weight: 5
-      description: "checkGuess result tells whether the player won"
-      preemerging: "No win result is produced"
-      beginning: "A win is reported but not computed from the guess"
-      progressing: "The win is computed, but it returns true for a near match or false for an exact match in one case"
-      proficient: "The win is true only when all 5 letters are in the correct position, and false otherwise"
+    - weight: 12
+      description: Choosing a Secret Word
+      preemerging: No secret word
+      beginning: A word is chosen, but not from the file
+      progressing: A word is read from the file, with words of the wrong length allowed
+      proficient: The file is read one line at a time, a random 5-letter word is chosen, it is made upper case, and the length and file name are parameters
+    - weight: 12
+      description: check_guess Marks
+      preemerging: check_guess does not exist
+      beginning: It marks letters, ignoring position
+      progressing: It is right for most inputs but misses one case
+      proficient: Right place is capital, wrong place is lower case, absent is *, so check_guess("SIREN", "SAUCE") is "S**e*"
     - weight: 10
-      description: "Step 3: main loop allows up to 5 guesses"
-      preemerging: "main does not loop or does not ask for guesses"
-      beginning: "main asks for one guess only, or loops forever"
-      progressing: "main loops for guesses and prints asterisks first, but does not stop at 5 guesses or does not exit early on a win"
-      proficient: "main prints five asterisks, lets the player guess up to 5 times, tells the player when they win, and exits the loop early on a win"
-    - weight: 6
-      description: "Game settings are variables or parameters"
-      preemerging: "The number of guesses, the word length and the selection probability are typed in several places as plain numbers"
-      beginning: "One of the three settings is a variable and the others are typed in place"
-      progressing: "Two of the three settings are variables or parameters"
-      proficient: "The number of guesses, the word length and the selection probability are each a variable or function parameter, so changing one value changes the whole program"
-    - weight: 16
-      description: "Part 2: JUnit tests for all non-main functions"
-      preemerging: "There are no unit tests, or tests were run only by printing in main"
-      beginning: "Trivial tests are in a unit test framework, for example one test for one function"
-      progressing: "Tests cover most functions and some boundary cases, but not all branches (for example, no test for a missing letter or a repeated letter)"
-      proficient: "Every non-main function has JUnit tests covering all boundary cases and branches (all correct, none correct, wrong position, repeated letters), and all tests pass"
+      description: Win Test
+      preemerging: No win is detected
+      beginning: A win is detected by an error-prone comparison
+      progressing: A win is detected, but the loop does not stop early
+      proficient: The game says when the guess equals the secret and stops early
+    - weight: 10
+      description: Game Loop in main
+      preemerging: No loop
+      beginning: A loop exists but the number of guesses is fixed in the middle of the code
+      progressing: The loop works, with one limit as a bare number
+      proficient: Up to 5 guesses (a variable), prints the marks after each, reveals the word on a loss, and the word length and guess count are variables
     - weight: 8
-      description: "README answers to the written questions"
-      preemerging: "The README has no answers to the bolded or listed questions"
-      beginning: "The README answers fewer than half of the questions, or the answers are one-word guesses; questions: which functions you will write and the order main calls them, and which String functions help"
-      progressing: "The README answers most of the questions with correct reasoning, but one is missing or incomplete; questions: which functions you will write and the order main calls them, and which String functions help"
-      proficient: "The README answers every question correctly in full sentences that show your reasoning; questions: which functions you will write and the order main calls them, and which String functions help"
-    - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted 6 or more days after the due date (after the 10 day window closed), or never submitted"
-      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)"
-      progressing: "Submitted 1 to 2 days after the due date (10 to 20 percent late penalty)"
-      proficient: "Submitted on or before the due date and time"
-    - weight: 3
-      description: "Submission logistics"
-      preemerging: "The submission is in the wrong place or format (for example, a project folder, a screenshot, or a link instead of an exported ZIP) and cannot be opened"
-      beginning: "The submission is in the right place but is not the exported project ZIP, or more than one conflicting submission was made"
-      progressing: "The exported project ZIP was submitted once in the right place, with one minor issue (for example, it was exported before the README was saved, or the ZIP has a different name than the project)"
-      proficient: "One exported project ZIP was submitted in the right place, it opens without errors, and it contains the saved README"
-    - weight: 4
-      description: "All required files included"
-      preemerging: "Two or more required files are missing (for example, no README and no source file)"
-      beginning: "One required file is missing, or a file is present but empty or does not open; expected: the exported project ZIP, the .java source and test files, the dictionary file as the lab directs, and the saved README"
-      progressing: "Every required file is present and opens, but one is incomplete (for example, a README that stops partway); expected: the exported project ZIP, the .java source and test files, the dictionary file as the lab directs, and the saved README"
-      proficient: "Every required file is present, complete and opens; expected: the exported project ZIP, the .java source and test files, the dictionary file as the lab directs, and the saved README"
-    - weight: 3
-      description: "Nothing extraneous"
-      preemerging: "The ZIP is mostly extra material (build output, compiled files, or several old copies of the project)"
-      beginning: "The ZIP contains a large amount of extra material (for example, a build or dist folder, or several copies of the project)"
-      progressing: "The ZIP contains one or two stray items (for example, a compiled .class file, IDE settings folder, or OS file such as .DS_Store)"
-      proficient: "The ZIP contains only the project source, the assignment files and the README, with no build output, compiled files, IDE or OS junk, or duplicate copies"
-    - weight: 3
-      description: "Organization and formatting"
-      preemerging: "Code is not indented or spaced consistently, and the project layout is hard to follow"
-      beginning: "Indentation or spacing is inconsistent in several places, or the code is not in a logical order"
-      progressing: "Indentation and spacing are consistent with a few isolated slips, and the project layout is logical"
-      proficient: "Indentation and spacing are consistent throughout, blocks are in a logical order, and the project layout is clear"
-    - weight: 3
-      description: "Naming"
-      preemerging: "Names mostly ignore what the assignment specifies, and other names are single letters or give no clue to their purpose"
-      beginning: "Some required names are wrong or missing (the function name checkGuess), or the other names follow no consistent convention"
-      progressing: "Required names are exact, and other names are clear and mostly consistent, with a few unclear or inconsistent ones"
-      proficient: "Every required name is exact (the function name checkGuess), and all other names are meaningful and follow one reasonable convention of your choosing, applied consistently, including the names of the files you submit"
+      description: Input Checking
+      preemerging: No checks
+      beginning: Wrong-length guesses crash the game
+      progressing: Wrong-length guesses are rejected, but an empty line crashes
+      proficient: Guesses of the wrong length, or with non-letters, are rejected with a message and do not use up a guess
+    - weight: 8
+      description: Unit Tests
+      preemerging: No tests
+      beginning: Tests for one case
+      progressing: Tests for several cases, with no edge cases
+      proficient: Tests for check_guess (all right, all wrong, mixed, repeated letters) and for the secret-word picker using a small file made in the test
+    - weight: 10
+      description: README
+      preemerging: No README
+      beginning: The README says what the program is
+      progressing: The README says how to run it, but not the questions
+      proficient: The README says how to run the game, where to put the word file, how to run the tests, and answers every bolded question
     - weight: 5
-      description: "Documentation"
-      preemerging: "There is no README and no comments or Javadoc"
-      beginning: "A README or comments are present but thin: the README does not say how to run the program, or comments only restate the code"
-      progressing: "The README and comments cover most of what is needed, with one gap (for example, a function without a Javadoc comment, or no instructions for running)"
-      proficient: "The README describes what you did, how you did it and how to run the program, and every function has a Javadoc comment with its parameters and return value"
+      description: Submitted On Time
+      preemerging: The work was submitted after the deliverable closed
+      beginning: The work was submitted more than a few days late
+      progressing: The work was submitted late, within the grace period
+      proficient: The work was pushed and submitted by the due date, with the commit time before the deadline
+    - weight: 5
+      description: "Submission Logistics: All Files Included"
+      preemerging: Several required files are missing, so the work cannot be run or graded
+      beginning: One or two required files are missing, and the grader had to ask for them
+      progressing: All required files are present, with a minor omission (such as the README or a test file)
+      proficient: Every file the instructions list is in the repository, and the repository address was submitted as directed
+    - weight: 5
+      description: "Submission Logistics: Nothing Extraneous"
+      preemerging: The repository holds build output, editor files, secrets, or copied code that is not yours
+      beginning: Build output or stray files (such as target/, __pycache__/, or .DS_Store) are committed
+      progressing: One unneeded file is present
+      proficient: Only the requested files are committed, and build output and editor files are ignored by .gitignore
+    - weight: 5
+      description: Documentation
+      preemerging: There is no README and no comments
+      beginning: The README or the comments are present but do not describe the work
+      progressing: The README describes the work and answers most questions, and comments are present but mostly restate the code
+      proficient: The README describes what was done and how to run it and answers every question, and comments explain non-obvious steps and every function has a doc comment
+    - weight: 5
+      description: Organization and Naming
+      preemerging: Files and folders are named so that their purpose cannot be told
+      beginning: Names are inconsistent, or files are in the wrong folders
+      progressing: Names are clear, with a few that depart from the conventions in the instructions
+      proficient: Files, folders, functions and variables are named as the instructions direct and by Python conventions, and the repository is easy to navigate
+    - weight: 5
+      description: Code Style
+      preemerging: The code is not formatted and departs significantly from the style guide
+      beginning: The code is only partly formatted
+      progressing: The code is formatted with ruff, with minor departures
+      proficient: The code is formatted with ruff, has no compiler or linter warnings, and follows the course style guide
   readings:
-    - rtitle: "File I/O Activity and Examples"
-      rlink: "../Activities/FileIO"   
-    - rtitle: "String Javadoc Reference"
-      rlink: "https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html"
+    - rtitle: "Python Strings Walk-Through (LiaScript)"
+      rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-strings.md"
+    - rtitle: "File I/O Walk-Through (LiaScript)"
+      rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-files.md"
   questions:
-    - "What functions do you need to write to solve this problem?  Before you begin, sketch them out first on paper or in a text file, and describe which functions you would call from <code>main</code> and in what order."
-    - "What <code>String</code> functions can you use to help you solve this problem more easily?"
-    
+    - "What does your function do for a guess with two of the same letter?"
+
 tags:
   - strings
-  
+  - python
+  - files
+
 ---
 
-In this lab, you will manipulate `String`s by playing a game we will call "Words with Classmates" based on the [Wordle](https://web.archive.org/web/20220610050539/https://www.powerlanguage.co.uk/wordle/) game.  
+## Purpose
 
-## Part 1: The Program
+In this lab, you will manipulate strings by building a game we will call "Words with Classmates", based on the [Wordle](https://web.archive.org/web/20220610050539/https://www.powerlanguage.co.uk/wordle/) game. You will read a file, loop over the characters of two strings, and test what you write.
 
-### Step 1: Choosing a Secret 5-Letter Word from a Dictionary
-We provide a [dictionary file](https://raw.githubusercontent.com/dwyl/english-words/master/words_alpha.txt) that you can download into your project and read into a series of `String` variables, one line at a time.  [Read the dictionary file](../Activities/FileIO), one line at a time, and, for each word, if it is exactly 5 letters in length, use a random number generator to flip a coin and randomly select it with some probability.  If you get to the end of the file and haven't returned a word yet, return any 5 letter word that you found.  Let's call this word your *secret word*.  You may wish to convert this `String` to an upper-case `String` to facilitate our comparisons later.
+Read the [Python Strings walk-through](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-strings.md) and the [File I/O walk-through](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-files.md) first. This lab gives less help as it goes: Step 1 is given in full, Step 2 gives a signature and an example, and Step 3 gives goals.
 
-#### Adding a File to your Project
+## What to Do
 
-When you save the dictionary file to your computer, you can go to NetBeans and choose the `File -> Open File` menu.  Choose the dictionary file.  If you then go to the `File -> Save As` menu, you can navigate to and double click on your project directory (this directory might be in your user home directory under a directory called `NetBeansProjects`).  After double clicking on your project directory, save your file under your project directory.  You can then open your file using the code below, and [read the file](../Activities/FileIO) as you normally would.
+In your `cs173-labs` repository, make a folder `strings/words`, with `words.py` and `test_words.py`. Download the [dictionary file](https://raw.githubusercontent.com/dwyl/english-words/master/words_alpha.txt) into the folder. Because it is large, add it to `.gitignore`, and say in your README where to download it.
 
-`File f = new File("words_alpha.txt");`
+### Step 1: Choose a secret word (given in full)
 
-### Step 2: Comparing a User-Entered Guess to the Secret Word
-Print out five asterisk ("\*") characters to the screen to represent that the word has not yet been solved.  Give the player an opportunity to type in a 5-letter word as their guess.  For each letter in your guess, if the corresponding letter in the secret word is the correct letter and in the correct position in the secret word, print that correct letter to the screen in upper-case.  If the letter is in the secret word but not in the correct position as given in the guess, print this letter in lower-case.  If the letter is not in the secret word at all, print an asterisk.
+```python
+import random
 
-Thus, if the secret word is `SAUCE`, and the user guesses `SIREN`, you would print `S**e*`, because the `S` in `SIREN` is in the correct position in the secret word `SAUCE`, but there is no `I`, `R`, or `N` in `SAUCE`, so asterisks would be printed in those positions, and the lower-case `e` gets printed in its position in the word `SIREN`, but in lower-case to indicate that it belongs somewhere else in the secret word.  
 
-Return `true` if the user has won the game by guessing all 5 letters in the correct position, and `false` otherwise.
+def pick_secret(path, length=5, seed=None):
+    """Return a random word of the given length from the file at path, upper-cased."""
+    rng = random.Random(seed)
+    with open(path) as f:
+        words = [w.strip().upper() for w in f if len(w.strip()) == length]
+    return rng.choice(words)
+```
 
-#### Hints about the Approach
-Consider writing a function `checkGuess` that accepts a `String` parameter representing your guess, and a `String` parameter representing the secret word.  For each character, if they match, you can append that uppercase character to your result `String`.  If they don't match, check if `secret.contains(guess.substring(i, i+1))`, which will tell you if the current guess letter exists within the secret word.  Since you have already checked whether they match in the current position, you now know that the character is osmewhere in the secret word, but not in the correct position!  Output a lowercase character here.  Otherwise, you can putput an asterisk to indicate that the current guess letter isn't in the secret word.
+Type it in and read it line by line. What does each part do? Passing a `seed` makes the choice repeatable for a test. Write a test that makes a small word file with `tmp_path` and checks that the word returned is in the file.
 
-### Step 3: Implementing the Program to Call these Functions
-In `main`, allow the user to guess up to 5 times, and let the user know if they've won the game by guessing all the letters (if they win prior to making 5 guesses, you can exit the loop and the program early!).  
+### Step 2: Compare a guess (signature and example)
 
-It is a good idea to make the number of guesses (and even the number of letters in the word) customizable in case you change your mind later.  Make sure that your parameter values (for example, 5 guesses, 5 letter words, and the probability of selecting a word from the dictionary file) are all variables or function parameters so that they can be customized easily.
+```python
+def check_guess(guess, secret):
+    """Return the guess with right-place letters in capitals, wrong-place in lower case, and * for absent."""
+```
 
-## Part 2: Unit Tests
+For each letter in the guess: if it is the correct letter in the correct position, add it in upper case. If it is in the secret word but in a different position, add it in lower case. Otherwise, add an asterisk. If the secret is `SAUCE`, and the guess is `SIREN`, the result is `S**e*`: the `S` is right, there is no `I`, `R`, or `N` in `SAUCE`, and the `E` is in the word but in the wrong place. **What does your function do for a guess with two of the same letter?** Write the test that shows it.
 
-Add appropriate unit tests for all non-main functions that you write, and ensure that they pass!
+### Step 3: The game (goal only)
 
-## Extra Credit (10%): Color Coding the Output
+Your goal: a `main` that picks a secret word, lets the player guess up to 5 times, prints the marks after each guess, says when they have won, and shows the secret word if they run out of guesses. The number of guesses and the length of the word must be variables or parameters, not numbers in the middle of your code. Reject a guess of the wrong length without using up a guess. Write the tests for every function other than `main`.
 
-Feel free to look up how to print in color - correct positions in green, incorrect positions in yellow, and missing letters in any color you'd like!
+Extra credit (10%): print the marks in color (green, yellow, and gray), by looking up ANSI escape codes.
 
 ## What to Turn In
 
-1. One exported NetBeans project ZIP (this page does not set a name, so name it clearly and use the same convention for every file you submit). Upload it once on the Canvas submission page for this lab.
-2. Inside the ZIP: your `.java` source file or files (with `checkGuess`) and the JUnit test file.
-3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
-4. The dictionary file `words_alpha.txt` is NOT included in the ZIP, because it is large. Your README says where to download it and where to save it in the project folder.
-5. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
-6. If you worked with a buddy, each of you submits your own ZIP, and your README names your buddy. Your submissions must still be substantially your own.
+Push your work to your `cs173-labs` repository and submit its address. It must contain `strings/words/words.py`, `strings/words/test_words.py`, `strings/words/README.md`, and `.gitignore` (with the dictionary file and `.venv/` in it). The dictionary file is not committed. If you worked with a partner, each of you submits your own repository, and your README names your partner.
 
-## Finishing Touches and Writeup 
+## How It Is Graded
 
-Don't forget to test your program with several different inputs to help verify that things work the way you expect!  Think in terms of trying to break your program; if it's really hard to "trick" your program into getting the wrong answer, you've probably done a good job making your code robust.  
+The rubric counts each step and your tests, and the submission practices that apply to every lab: on time, all files, nothing extraneous, documented, named, and organized.
 
-Also, check the [Style Guide](../Style-Guide) to make sure that you've written high quality code; make sure your code is "readable," well indented, uses good variable names, and includes good comments throughout the program.
+## Self-Check
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  **In your README, answer any bolded questions presented on this page.**  In addition, write a few paragraphs describing what you did, how you did it, and how to use your program.  If your program requires the user to type something in, describe that here.  If you wrote functions to help solve your problem, what are they, and what do they do?  Imagine that you are giving your program to another student in the class, and you want to explain to them how to use it.  What would you tell them?  Imagine also that another student had given you the functions that you wrote for your program: what would you have wished that you knew about how to call those functions?
-
-### Exporting your Project for Submission
-
-Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  **Be sure to save your README file before exporting the project, so that your work is included in the submission!**
-
-## For Fun: Choosing the Most Informative Wordle Guess
-
-Here is an interesting video from 3Blue1Brown describing the process by which one might select a Wordle guess that optimizes your chances of winning.  He talks about some background in Information Theory, which is a mechanism by which we can quantify how much information we get -- in other words, by how much we narrow down the possible answers given a guess.
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/v68zYyaEmEA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+- [ ] `pytest` passes, and `ruff check .` reports nothing.
+- [ ] `check_guess("SIREN", "SAUCE")` is `"S**e*"`.
+- [ ] The game can be won, lost, and given a bad guess.
+- [ ] The dictionary file is not in `git status`.

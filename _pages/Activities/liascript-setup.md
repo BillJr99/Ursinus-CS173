@@ -155,7 +155,7 @@ Follow these steps exactly:
 | `Esc` | Back to normal mode. |
 | `:wq` then Enter | Write (save) the file and quit. |
 
-That is the whole survival kit. If you get lost, press `Esc` a couple of times, then type `:q!` and Enter to quit without saving.
+These commands are enough to start. If you get lost, press `Esc` a couple of times, then type `:q!` and Enter to quit without saving.
 
 Open `notes.txt` again and try these in normal mode:
 

@@ -151,7 +151,7 @@ fn main() {
 The slope is 0
 ```
 
-The inputs are right. Both are whole numbers, so `1 / 3` is whole-number division, which is `0`. You saw this in the expressions walk-through. The fix is to convert to decimals first (`ydiff as f64 / xdiff as f64`). Remove the `dbg!` calls when you are done; they are for you, not for the finished program.
+The inputs are right. Both are whole numbers, so `1 / 3` is whole-number division, which is `0`. You saw this in the expressions walk-through. To fix it, convert to decimals first (`ydiff as f64 / xdiff as f64`). Remove the `dbg!` calls when you are done; they are for you, not for the finished program.
 
 # Part 4: Stopping the Program with a Debugger
 

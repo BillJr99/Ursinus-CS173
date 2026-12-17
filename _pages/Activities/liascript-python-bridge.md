@@ -94,7 +94,7 @@ print(0.1 + 0.2)
 
 - `/` always gives a decimal in Python. Use `//` for whole-number division, which is what `/` did in Rust for integers.
 - `**` is the power operator (Rust has `powi`).
-- An `int` in Python has *no limit*: `10 ** 30` works. There is no overflow, and no `u8` or `i32`. (The price is that arithmetic is slower.)
+- An `int` in Python has *no limit*: `10 ** 30` works. There is no overflow, and no `u8` or `i32`. Arithmetic on very large numbers is slower.
 - `float` is the same 64-bit decimal as Rust's `f64`, so `0.1 + 0.2` still is not exactly `0.3`.
 - Booleans are `True` and `False`, capitalized, and the logical operators are the words `and`, `or`, and `not`.
 
