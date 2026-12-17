@@ -11,36 +11,96 @@ info:
     - To use conditionals to solve problems enabling custom control flow
     - To read user input from the console
   rubric:
-    - weight: 60
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
+    - weight: 7
+      description: "Part 1: three-way Venn diagram drawn"
+      preemerging: "No Venn diagram is included"
+      beginning: "A diagram is described but has fewer than three sets"
+      progressing: "A three-set diagram is drawn but items are not placed in it"
+      proficient: "A three-way Venn diagram of your choice is included, with its three sets named and an item for each region"
     - weight: 10
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
-    - weight: 10
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
-    - weight: 10
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+      description: "Three boolean variables for the three main sets"
+      preemerging: "No boolean variables are used"
+      beginning: "One or two booleans are used"
+      progressing: "Three booleans are used but are not named for the sets"
+      proficient: "Three boolean variables, named for the three sets of your diagram, are set by if statements"
+    - weight: 14
+      description: "Print where the item fits in the Venn diagram"
+      preemerging: "Nothing is printed"
+      beginning: "The program prints a result, but the wrong region for several cases"
+      progressing: "The program prints the right region for most cases but misses one of the seven regions"
+      proficient: "If/else-if or nested if statements handle all seven regions, each printing where the person, place or thing fits"
+    - weight: 12
+      description: "Part 2: at least three opportunities to respond"
+      preemerging: "The story does not ask for input"
+      beginning: "The story asks for one input"
+      progressing: "The story asks twice, or asks three times but ignores one answer"
+      proficient: "The story reads a response from the user at least three times with Scanner, and each response changes the output"
+    - weight: 12
+      description: "At least one compound or nested decision"
+      preemerging: "Every decision uses a single condition"
+      beginning: "A cascading if is used but not combined with an earlier event"
+      progressing: "A compound or nested if is used, but it depends only on the latest answer"
+      proficient: "At least one decision uses &&, ||, a nested if or a cascading if on what the user just entered and on something that happened earlier"
+    - weight: 8
+      description: "Story remembers earlier responses"
+      preemerging: "Earlier answers are not saved"
+      beginning: "Answers are saved but never used again"
+      progressing: "A saved answer is used once but does not change the story"
+      proficient: "At least one variable holds an earlier response and is used in a later if statement"
+    - weight: 6
+      description: "String comparison with equals"
+      preemerging: "Strings are compared with == or not compared"
+      beginning: "equals is used for one comparison and == for others"
+      progressing: "equals is used everywhere, but case differences break one comparison"
+      proficient: "Every String comparison uses .equals, and answers are checked in the form the story asks for"
+    - weight: 6
+      description: "The story runs without errors"
+      preemerging: "The program does not run"
+      beginning: "The program crashes on some answers"
+      progressing: "The program runs for expected answers, but an unexpected answer gives no output"
+      proficient: "The program runs from start to finish for every branch, with an ending for each choice"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted 6 or more days after the due date (after the 10 day window closed), or never submitted"
+      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)"
+      progressing: "Submitted 1 to 2 days after the due date (10 to 20 percent late penalty)"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "The submission is in the wrong place or format (for example, a project folder, a screenshot, or a link instead of an exported ZIP) and cannot be opened"
+      beginning: "The submission is in the right place but is not the exported project ZIP, or more than one conflicting submission was made"
+      progressing: "The exported project ZIP was submitted once in the right place, with one minor issue (for example, it was exported before the README was saved, or the ZIP has a different name than the project)"
+      proficient: "One exported project ZIP was submitted in the right place, it opens without errors, and it contains the saved README"
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Two or more required files are missing (for example, no README and no source file)"
+      beginning: "One required file is missing, or a file is present but empty or does not open; expected: the exported project ZIP, the .java source file(s), the Venn diagram (image or document) and the saved README"
+      progressing: "Every required file is present and opens, but one is incomplete (for example, a README that stops partway); expected: the exported project ZIP, the .java source file(s), the Venn diagram (image or document) and the saved README"
+      proficient: "Every required file is present, complete and opens; expected: the exported project ZIP, the .java source file(s), the Venn diagram (image or document) and the saved README"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The ZIP is mostly extra material (build output, compiled files, or several old copies of the project)"
+      beginning: "The ZIP contains a large amount of extra material (for example, a build or dist folder, or several copies of the project)"
+      progressing: "The ZIP contains one or two stray items (for example, a compiled .class file, IDE settings folder, or OS file such as .DS_Store)"
+      proficient: "The ZIP contains only the project source, the assignment files and the README, with no build output, compiled files, IDE or OS junk, or duplicate copies"
+    - weight: 3
+      description: "Organization and formatting"
+      preemerging: "Code is not indented or spaced consistently, and the project layout is hard to follow"
+      beginning: "Indentation or spacing is inconsistent in several places, or the code is not in a logical order"
+      progressing: "Indentation and spacing are consistent with a few isolated slips, and the project layout is logical"
+      proficient: "Indentation and spacing are consistent throughout, blocks are in a logical order, and the project layout is clear"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Most names do not follow the course Style Guide (for example, single-letter variable names, or names that do not describe what they hold)"
+      beginning: "Several names break the Style Guide, or required names given on this page are not used; boolean variables are named for the Venn sets"
+      progressing: "Names follow the Style Guide and the required names from this page, with one or two exceptions"
+      proficient: "Every class, function and variable name follows the Style Guide (camelCase, descriptive), and every name this page requires is spelled exactly as given; boolean variables are named for the Venn sets"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "There is no README and no comments or Javadoc"
+      beginning: "A README or comments are present but thin: the README does not say how to run the program, or comments only restate the code"
+      progressing: "The README and comments cover most of what is needed, with one gap (for example, a function without a Javadoc comment, or no instructions for running)"
+      proficient: "The README describes what you did, how you did it and how to run the program, and every function has a Javadoc comment with its parameters and return value"
   readings:
     - rtitle: "Conditionals Activity"
       rlink: "../../Activities/Conditionals"

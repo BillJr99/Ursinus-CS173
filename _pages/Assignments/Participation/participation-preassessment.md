@@ -7,6 +7,61 @@ title: "CS173: Intro to Computer Science - Participation Pre Assessment"
 info:
   coursenum: CS173
   points: 10
+  rubric:
+    - weight: 15
+      description: "Ways you are most comfortable contributing"
+      preemerging: "The ways you contribute are not described"
+      beginning: "One way is named with no example"
+      progressing: "Two or more ways are described with a general example"
+      proficient: "Specific ways you are comfortable contributing (such as message boards, chat, answering questions or discussion) are described with an example of each"
+    - weight: 20
+      description: "At least two areas where you plan to emphasize your contributions"
+      preemerging: "No areas are named"
+      beginning: "One area is named, or two are named with no plan"
+      progressing: "Two areas are named, but one has no concrete plan for how you will contribute"
+      proficient: "Two or more areas are named, and each says what you will do in class to emphasize it"
+    - weight: 20
+      description: "One area to develop with the professor"
+      preemerging: "No area to develop is named"
+      beginning: "An area is named but not how you want to grow in it or how the professor can help"
+      progressing: "An area is named with how you want to grow, but with no next step to take with the professor"
+      proficient: "One area is named, with why it matters to you, how you want to grow, and what you will do with the professor"
+    - weight: 10
+      description: "Thoughtful, honest reflection"
+      preemerging: "Responses are one-line and generic"
+      beginning: "Responses are brief and mostly general"
+      progressing: "Responses are specific in most places"
+      proficient: "Responses are specific, honest and personal, so the professor can plan activities around your strengths and growth"
+    - weight: 12
+      description: "Completeness of response"
+      preemerging: "Most of the prompt is unanswered"
+      beginning: "About half of the prompt is answered"
+      progressing: "All parts are answered, with one thin"
+      proficient: "Every part of the prompt is answered; no grade or self-assessment is included, as the page says none is needed"
+    - weight: 10
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days late, or not submitted"
+      beginning: "Submitted 3 to 5 days late"
+      progressing: "Submitted 1 to 2 days late"
+      proficient: "Submitted by the due date (late work loses 10% per day, closes after 10 days, and nothing is accepted in finals week)"
+    - weight: 5
+      description: "Submission logistics"
+      preemerging: "Submitted in the wrong place or in a file that does not open"
+      beginning: "Submitted in the right place with the wrong file type or more than once"
+      progressing: "Submitted once through the written submission, with one small problem"
+      proficient: "Submitted once, through the written submission for this assignment, as a file or text that opens"
+    - weight: 4
+      description: "Organization and readability"
+      preemerging: "The response is one unbroken block with errors that block understanding"
+      beginning: "Ideas appear in no clear order"
+      progressing: "Ideas follow the order of the prompt, with some unclear sentences"
+      proficient: "Clear paragraphs follow the order of the prompt (comfort, areas to emphasize, area to develop) in plain, correct writing"
+    - weight: 4
+      description: "Naming"
+      preemerging: "No name, or a name that cannot be matched to you"
+      beginning: "A name is present but the file or title is generic"
+      progressing: "The file or title has your name, with no assignment name"
+      proficient: "The file or title includes your name and the assignment name"
   
 tags:
   - participation

@@ -17,45 +17,121 @@ info:
         one: "No plan yet."
         two: "A plan with gaps: some steps, but not how you will test them."
         three: "A clear plan: the steps, the data you need, and how you will check it works."
-      - description: "Working start"
-        one: "Little or no code runs yet."
-        two: "Part of the program runs, or it runs only on the simplest case."
-        three: "The core of the program runs on a simple case, and you can show it."
+      - description: "Per-pixel character mapping runs"
+        one: "No output yet."
+        two: "Characters print, but not from the nearest greyscale value."
+        three: "Each pixel prints the character with the nearest greyscale value."
+      - description: "Block averaging started"
+        one: "No block code yet."
+        two: "A block loop exists but it averages the wrong pixels or runs out of bounds."
+        three: "A block loop averages non-overlapping blocks with width and height as parameters, even if the edges are not done."
       - description: "Questions for feedback"
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted after the first-draft due date."
+        two: "Submitted within a day after the first-draft due date."
+        three: "Submitted by the first-draft due date."
+      - description: "Documentation, files and organization"
+        one: "No README or comments, and the work is not in the form the directions ask for."
+        two: "Some comments or a short README, or the files are present but disorganized."
+        three: "A short README and comments explain what runs so far, the files are in the exported project, and the code is indented and spaced consistently."
+      - description: "Naming"
+        one: "Names do not follow the assignment or are mostly single letters."
+        two: "Some required names are right and some variables are unclear."
+        three: "The ASCIIArt.java file and any methods written so far are named as the directions ask, and variables are meaningful."
   rubric:
-    - weight: 54
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
+    - weight: 10
+      description: "Computes each pixel individually: finds the index of the greyscale value nearest to the pixel and retrieves the matching character"
+      preemerging: "Pixels are not converted to characters, or the program does not compile or run"
+      beginning: "Characters print, but they do not come from the nearest value in GRAYSCALE_VALUES (for example the array index is used directly)"
+      progressing: "The nearest character is chosen for most pixels, with a wrong result on a few pixels such as pure black or pure white"
+      proficient: "Every pixel maps to the character whose GRAYSCALE_VALUES entry is nearest, checked on dark, middle and light pixels"
     - weight: 9
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
-    - weight: 9
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
-    - weight: 9
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 9
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+      description: "Finds the closest value in an array by tracking the smallest difference seen so far"
+      preemerging: "No search of the array is present, or the loop does not finish"
+      beginning: "A search runs, but it tracks the smallest value instead of the smallest difference, or it starts from a bad initial key"
+      progressing: "The smallest difference is tracked correctly, with a minor error such as ties or the last array element"
+      proficient: "The smallest difference is tracked from a large initial key, updated in the loop, and returns the right index for every grayscale value from 0 to 1"
+    - weight: 8
+      description: "Prints each row of text and a line break at the end of each row of blocks"
+      preemerging: "Nothing prints, or all characters print on a single line"
+      beginning: "Rows print, but line breaks are missing or in the wrong place so the picture is skewed"
+      progressing: "The picture prints in rows, with a stray extra line or a missing final break"
+      proficient: "One character per block prints across each row, with a line break after each row of blocks and none inside a row"
+    - weight: 8
+      description: "Block width and height are variables and function parameters, not hard coded"
+      preemerging: "Block size is fixed at one pixel and cannot be changed"
+      beginning: "The block size is a constant in the code, so changing it means editing several lines"
+      progressing: "Width and height are parameters, but one loop or helper still uses a hard coded number"
+      proficient: "Width and height are parameters used by every loop and helper, and 4 by 2, 8 by 4, and 2 by 1 blocks each produce a correct picture"
+    - weight: 10
+      description: "Averages the greyscale values of every non-overlapping rectangular block, then picks the closest character"
+      preemerging: "No averaging is done, or the average is computed over the whole image"
+      beginning: "Averages are computed, but blocks overlap, skip pixels, or the block is not twice as tall as it is wide in the sample calls"
+      progressing: "Blocks are averaged correctly on the sample images, with one small error such as a wrong divisor"
+      proficient: "Each non-overlapping block is averaged with the right divisor, and the closest character is printed for it, matching the example renderings"
+    - weight: 8
+      description: "Does not run out of bounds at the right and bottom edges, where blocks are smaller"
+      preemerging: "The program crashes with an out of bounds error on the sample images"
+      beginning: "It runs on some images but crashes when the image size is not a multiple of the block size"
+      progressing: "Edge blocks work, but they are averaged with the wrong divisor"
+      proficient: "Edge blocks are cut to the pixels that exist and averaged by their real count, with no crash on any image or block size"
+    - weight: 6
+      description: "Uses helper methods, such as one for the average of a block and one for the closest character"
+      preemerging: "All code is in one method with no helpers"
+      beginning: "One helper exists but it repeats work done in main or the loop"
+      progressing: "Both helpers exist, with one that mixes two jobs or prints from inside"
+      proficient: "A block average method and a closest character method each do one job, are called from the block loop, and return their result without printing"
+    - weight: 6
+      description: "Answers the written questions in the README (the character closest to 0.1 and the block positions question)"
+      preemerging: "No answers to the questions are in the README"
+      beginning: "One question is answered, or both are answered without showing how you got there"
+      progressing: "Both are answered with a correct result, and the reasoning for one is thin"
+      proficient: "Both are answered correctly and show how you got the answer, including the x location of the next and last block in the row"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days after the due date, not submitted before the 10 day lock, or turned in during finals week"
+      beginning: "Submitted 2 to 5 days after the due date, so the 10% per day late penalty applies"
+      progressing: "Submitted within one day after the due date, so one 10% late penalty applies"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing reached the place the directions name, or the file cannot be opened"
+      beginning: "Submitted in the wrong place or form (for example a loose .java file instead of the exported project ZIP, or several separate uploads), or the link or file opens only after you are asked to fix it"
+      progressing: "Submitted in the right place and form, with one small slip: the ZIP has an extra wrapper folder, or a second upload was needed"
+      proficient: "Submitted once, in the right place and form: one exported project ZIP on the course submission page"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README is included and the functions have no comments"
+      beginning: "A README is present but does not describe the program or how to run it, or comments exist for only a few functions; the README says how to run the program and which block size it uses"
+      progressing: "A README describes what you did and how to use the program, and most functions have javadoc style comments, with one gap"
+      proficient: "A README describes what you did, how you did it, and how to use the program, and every function has a javadoc style comment that says what it does, its parameters, and what it returns; the README says how to run the program and which block size it uses"
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Most of the items under What to Turn In are missing, or the submission does not open"
+      beginning: "About half of the required items are present: ASCIIArt.java, the README, and the exported project"
+      progressing: "Every required item is present except one, or one required item is empty or will not open"
+      proficient: "Every required item is present and opens: ASCIIArt.java, the README, and the exported project"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission is mostly clutter: compiled .class files, build or dist output, OS or editor files, or other projects, or several old copies of the work"
+      beginning: "Several unrelated items are included: compiled .class files, build or dist output, OS or editor files, or other projects"
+      progressing: "One stray item is included (for example one duplicate, one OS or editor file, or one build folder)"
+      proficient: "Only the required items are submitted: no compiled .class files, build or dist output, OS or editor files, or other projects, no duplicate or old copies, and no passwords or keys"
+    - weight: 4
+      description: "Organization"
+      preemerging: "Code is hard to read: indentation and spacing are mostly missing or inconsistent, and the project has no clear layout"
+      beginning: "Indentation and spacing are mostly appropriate with several inconsistencies, and one method does most of the work"
+      progressing: "Indentation and spacing are consistent with one or two exceptions, and the code follows the Style Guide to a great extent with a few areas to improve"
+      proficient: "Indentation and spacing are consistent everywhere, the code is split into short methods in a logical order, and it substantially follows the course Style Guide"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names mostly do not follow the assignment or the Style Guide (single letters, no case convention)"
+      beginning: "Some required names are wrong or missing (the ASCIIArt.java file and the block average and closest character methods), and variable names are often unclear"
+      progressing: "Required names are exact, with a few variables or methods whose names are unclear or use inconsistent case"
+      proficient: "Every required name is exact (the ASCIIArt.java file and the block average and closest character methods), and variables and methods have meaningful names in consistent camelCase, with the ZIP and README named as the directions ask"
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."

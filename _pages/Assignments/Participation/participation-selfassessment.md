@@ -7,6 +7,85 @@ title: "CS173: Intro to Computer Science - Participation Self Assessment"
 info:
   coursenum: CS173
   points: 10
+  rubric:
+    - weight: 16
+      description: "Evaluation of the areas from your pre-assessment"
+      preemerging: "The pre-assessment areas are not mentioned"
+      beginning: "Areas are mentioned but not evaluated"
+      progressing: "The areas are evaluated, with little evidence"
+      proficient: "Each area from your pre-assessment is evaluated with concrete examples of what you did"
+    - weight: 8
+      description: "Completing work on time and showing up regularly"
+      preemerging: "Not addressed"
+      beginning: "Mentioned in one line with no evidence"
+      progressing: "Addressed with general evidence, such as how often you attended"
+      proficient: "Addressed with specific evidence about deadlines met or missed and attendance"
+    - weight: 8
+      description: "Quality of participation and written work"
+      preemerging: "Not addressed"
+      beginning: "Participation is listed with no discussion of quality"
+      progressing: "Quality is discussed for either discussion or written work"
+      proficient: "The quality of your contributions (in discussion, on Canvas and in written work, and in listening and note-taking) is discussed with examples"
+    - weight: 6
+      description: "Engagement with readings and class discussion"
+      preemerging: "Not addressed"
+      beginning: "Mentioned in general terms"
+      progressing: "Discussed with a general example"
+      proficient: "Describes how deeply you engaged with the readings and discussions, with a specific example"
+    - weight: 8
+      description: "Your role in classmates' learning"
+      preemerging: "Not addressed"
+      beginning: "Mentioned with no example"
+      progressing: "One example of asking questions or active listening"
+      proficient: "Specific examples of how you helped classmates learn and how they helped you, including asking questions and active listening"
+    - weight: 6
+      description: "Obtaining support when helpful"
+      preemerging: "Not addressed"
+      beginning: "States whether you used support with no detail"
+      progressing: "Names one kind of support (office hours, tutoring, TAs) with a general detail"
+      proficient: "Names the support you used (office hours, tutoring center, teaching assistants or the professor) and what it did for you, or why you did not use it"
+    - weight: 6
+      description: "What the class led you to question, realize or understand"
+      preemerging: "Not addressed"
+      beginning: "Mentioned in one line"
+      progressing: "One idea explained with no example"
+      proficient: "At least one specific question, realization or understanding is explained with an example from the class"
+    - weight: 5
+      description: "How you feel about your performance and effort"
+      preemerging: "Not addressed"
+      beginning: "A feeling is stated with no reason"
+      progressing: "A reason is given for your satisfaction or lack of it"
+      proficient: "A reason is given for how happy you are with your performance and effort, and what you would change"
+    - weight: 10
+      description: "A grade, justified from a third-person perspective"
+      preemerging: "No grade is given"
+      beginning: "A grade is given with no justification"
+      progressing: "A grade is given with reasons that do not match the evidence"
+      proficient: "A grade out of the points available is stated and justified from a fair, third-person view that matches the evidence"
+    - weight: 10
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days late, or not submitted"
+      beginning: "Submitted 3 to 5 days late"
+      progressing: "Submitted 1 to 2 days late"
+      proficient: "Submitted by the due date (late work loses 10% per day, closes after 10 days, and nothing is accepted in finals week)"
+    - weight: 6
+      description: "Submission logistics"
+      preemerging: "Submitted in the wrong place or in a file that does not open"
+      beginning: "Submitted in the right place, but more than once or in the wrong file type"
+      progressing: "Submitted once through the written submission, with one small problem"
+      proficient: "Submitted once, through the written submission for this check, as a file or text that opens"
+    - weight: 8
+      description: "Organization, length and completeness"
+      preemerging: "The response is brief or unorganized and misses most of the prompt"
+      beginning: "Covers a few of the items in an unclear order"
+      progressing: "Covers most items in a clear order, about one page"
+      proficient: "Covers the pre-assessment areas and the listed items in a clear order, about one page or more, in plain, correct writing"
+    - weight: 3
+      description: "Naming"
+      preemerging: "No name, or a name that cannot be matched to you"
+      beginning: "A name is present but the file or title is generic"
+      progressing: "The file or title has your name, with no check number"
+      proficient: "The file or title includes your name and which check (first or second) it is"
   
 tags:
   - participation

@@ -13,36 +13,108 @@ info:
     - To search an array for a value, and determine if that value is contained by the given array
     - To loop over and print values from an array
   rubric:
-    - weight: 60
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 10
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
-    - weight: 10
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
-    - weight: 10
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+    - weight: 9
+      description: "Creates a HashMap called places that maps each room name to its narration, and prints the narration on entering a room"
+      preemerging: "No places HashMap exists, or the program does not compile or run"
+      beginning: "A HashMap exists, but it is not called places, or narrations are printed without looking them up"
+      progressing: "places maps rooms to narrations and the narration prints, with one room missing a narration"
+      proficient: "places maps every room name to a String narration, and the narration is looked up with get and printed each time you enter that room"
+    - weight: 9
+      description: "Creates a HashMap called moves that maps each room to an array of the rooms you can go to"
+      preemerging: "No moves HashMap exists"
+      beginning: "moves exists, but it holds only a few rooms or the wrong value type"
+      progressing: "moves has an array for each room, with a key that is not in places or a room spelled differently"
+      proficient: "moves has one String array for every key in places, and each array holds only keys that exist in places"
+    - weight: 7
+      description: "Has at least 5 rooms, and at least 3 of them offer a choice of at least 2 next locations"
+      preemerging: "Fewer than 3 rooms"
+      beginning: "3 or 4 rooms, or fewer than 3 rooms with a choice"
+      progressing: "5 or more rooms, but only 1 or 2 have a choice of next locations"
+      proficient: "At least 5 rooms, and at least 3 rooms each offer 2 or more possible next locations"
+    - weight: 6
+      description: "Includes a start key where the story begins and an end key where it ends, and prints the ending message"
+      preemerging: "No start or end room exists"
+      beginning: "A start room exists, but there is no end room or the story never ends"
+      progressing: "Both rooms exist, but the closing message does not print after the loop"
+      proficient: "The story begins at start, stops when the end key is reached, and an ending message prints after the loop"
+    - weight: 9
+      description: "Uses a loop and get(key), not a separate if statement for every room"
+      preemerging: "The story is told with a separate if or else if for each room"
+      beginning: "A loop is used, but it still has a block of code for each room"
+      progressing: "A loop uses get(currentRoom) for the story, but with an unneeded condition or a loop type that does not fit"
+      proficient: "An appropriate loop runs until currentRoom is end, and uses places.get and moves.get so adding a room needs no new code"
+    - weight: 7
+      description: "Prints the story narration and the list of possible moves from the current room"
+      preemerging: "Neither the narration nor the moves print"
+      beginning: "The narration prints, but the possible moves do not"
+      progressing: "Both print, but the move list is not read from the moves HashMap or is unclear"
+      proficient: "Each turn prints the narration and the possible next rooms, both read from the HashMaps"
+    - weight: 9
+      description: "Reads the next room with Scanner and loops until the entry is a valid move from the current room"
+      preemerging: "The input is not read, or any text is accepted"
+      beginning: "The input is read and checked, but an invalid entry ends the program or moves anyway"
+      progressing: "Invalid entries are re-asked, but the check allows a room that is not in the current room's moves, or it breaks on capital letters"
+      proficient: "The user is asked again until they enter a room in moves.get(currentRoom), and only then does currentRoom change"
+    - weight: 5
+      description: "Writes a contains(String[], String) helper that loops over the array and returns whether the value is in it"
+      preemerging: "No helper exists"
+      beginning: "A helper exists, but it does not loop over the whole array"
+      progressing: "The helper works, but it returns early incorrectly or compares with == instead of equals"
+      proficient: "The helper loops over every element, compares with equals, and returns true only when the value is present"
+    - weight: 7
+      description: "Includes a graph in the README of the rooms and the moves between them"
+      preemerging: "No graph is present"
+      beginning: "A graph is present, but it shows only some rooms"
+      progressing: "All rooms are shown, but some moves are missing or do not match the code"
+      proficient: "The graph shows every room and every move in the moves HashMap, so it matches the code exactly"
+    - weight: 7
+      description: "Answers the written questions in the README (does the end room need moves, get on a missing room, get with a different case)"
+      preemerging: "No answers are in the README"
+      beginning: "One question is answered without trying it"
+      progressing: "Both listed questions and the end room question are answered, with one result not what the code does"
+      proficient: "Every question is answered by running the code, and the answers say what happens (null for a missing key) and why"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days after the due date, not submitted before the 10 day lock, or turned in during finals week"
+      beginning: "Submitted 2 to 5 days after the due date, so the 10% per day late penalty applies"
+      progressing: "Submitted within one day after the due date, so one 10% late penalty applies"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing reached the place the directions name, or the file cannot be opened"
+      beginning: "Submitted in the wrong place or form (for example a loose .java file instead of the exported project ZIP, or several separate uploads), or the link or file opens only after you are asked to fix it"
+      progressing: "Submitted in the right place and form, with one small slip: the ZIP has an extra wrapper folder, or a second upload was needed"
+      proficient: "Submitted once, in the right place and form: one exported project ZIP on the course submission page"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README is included and the functions have no comments"
+      beginning: "A README is present but does not describe the program or how to run it, or comments exist for only a few functions; the README tells the reader how to play and lists the rooms"
+      progressing: "A README describes what you did and how to use the program, and most functions have javadoc style comments, with one gap"
+      proficient: "A README describes what you did, how you did it, and how to use the program, and every function has a javadoc style comment that says what it does, its parameters, and what it returns; the README tells the reader how to play and lists the rooms"
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Most of the items under What to Turn In are missing, or the submission does not open"
+      beginning: "About half of the required items are present: the Java file, the README with the story graph and answers, and the exported project"
+      progressing: "Every required item is present except one, or one required item is empty or will not open"
+      proficient: "Every required item is present and opens: the Java file, the README with the story graph and answers, and the exported project"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission is mostly clutter: compiled .class files, build or dist output, OS or editor files, or other projects, or several old copies of the work"
+      beginning: "Several unrelated items are included: compiled .class files, build or dist output, OS or editor files, or other projects"
+      progressing: "One stray item is included (for example one duplicate, one OS or editor file, or one build folder)"
+      proficient: "Only the required items are submitted: no compiled .class files, build or dist output, OS or editor files, or other projects, no duplicate or old copies, and no passwords or keys"
+    - weight: 4
+      description: "Organization"
+      preemerging: "Code is hard to read: indentation and spacing are mostly missing or inconsistent, and the project has no clear layout"
+      beginning: "Indentation and spacing are mostly appropriate with several inconsistencies, and one method does most of the work"
+      progressing: "Indentation and spacing are consistent with one or two exceptions, and the code follows the Style Guide to a great extent with a few areas to improve"
+      proficient: "Indentation and spacing are consistent everywhere, the code is split into short methods in a logical order, and it substantially follows the course Style Guide"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names mostly do not follow the assignment or the Style Guide (single letters, no case convention)"
+      beginning: "Some required names are wrong or missing (the places and moves maps, the currentRoom variable, and the contains function), and variable names are often unclear"
+      progressing: "Required names are exact, with a few variables or methods whose names are unclear or use inconsistent case"
+      proficient: "Every required name is exact (the places and moves maps, the currentRoom variable, and the contains function), and variables and methods have meaningful names in consistent camelCase, with the ZIP and README named as the directions ask"
   readings:
     - rtitle: "Strings Activity"
       rlink: "../../Activities/Strings"  

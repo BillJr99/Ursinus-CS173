@@ -10,6 +10,103 @@ info:
   goals:
     - To demonstrate the fundamental concepts of programming in a unified project
     - To work effectively as a member of a small group using collaborative tools for software development
+  rubric:
+    - weight: 8
+      description: "The project submitted is substantially consistent with the proposal that the instructor approved"
+      preemerging: "There was no approved proposal, or the project has no relation to it"
+      beginning: "A proposal was approved, but the project differs in its main goal"
+      progressing: "The project matches the proposal with one feature dropped or changed without telling the instructor"
+      proficient: "The project matches the approved proposal, and any change was agreed to by e-mail"
+    - weight: 12
+      description: "Includes at least one class besides main with a constructor, accessor and mutator functions, and private variables, and at least one non-static method"
+      preemerging: "There is no class besides the one with main"
+      beginning: "An extra class exists, but its variables are public or it has no constructor"
+      progressing: "An extra class has a constructor and private variables, but accessors, mutators or a non-static method are missing"
+      proficient: "An extra class has a constructor, private variables, accessors and mutators, and at least one non-static method, and main uses it"
+    - weight: 8
+      description: "Takes input from a text file to initialize at least some variables"
+      preemerging: "No file input is used"
+      beginning: "A file is read, but the values are not used"
+      progressing: "A file initializes some variables, but the path only works on your machine or a missing file crashes it"
+      proficient: "A text file included in the project initializes variables, with a relative path and a clear message if the file is missing"
+    - weight: 5
+      description: "Includes a loop and a conditional"
+      preemerging: "Neither is present"
+      beginning: "One of the two is present"
+      progressing: "Both are present, but one is trivial or never runs"
+      proficient: "Both a loop and a conditional do real work in the project"
+    - weight: 8
+      description: "Uses functions to break up complex work, so that main is small"
+      preemerging: "Almost all code is in main"
+      beginning: "A few functions exist, but main is still long"
+      progressing: "Most work is in functions, with one long function left"
+      proficient: "Each task is its own short function, and main only calls them in order"
+    - weight: 10
+      description: "Includes unit tests with multiple tests per function, including boundary cases"
+      preemerging: "No unit tests are present"
+      beginning: "A few trivial tests exist for some functions"
+      progressing: "Tests exist for most functions, but boundary cases are missing for several"
+      proficient: "Every non-main function has several tests with boundary cases, and they pass"
+    - weight: 8
+      description: "The program runs and works as proposed"
+      preemerging: "It does not compile or run"
+      beginning: "It runs, but the main features fail"
+      progressing: "It runs and most features work, with one failing feature or crash on an unusual input"
+      proficient: "It runs, every proposed feature works, and bad input is handled without a crash"
+    - weight: 8
+      description: "Each member of the group has a speaking role in the live presentation"
+      preemerging: "There was no presentation, or the project was not presented"
+      beginning: "Only one member spoke"
+      progressing: "All members spoke, but one role was very short or the demo did not run"
+      proficient: "Every member has a speaking role, and the presentation shows the program running and explains the design"
+    - weight: 8
+      description: "Each member makes meaningful contributions, shown by commits or initials in code comments"
+      preemerging: "There is no record of who wrote what"
+      beginning: "Only one member has commits or comments"
+      progressing: "Every member has contributions, but one is minor"
+      proficient: "Every member has several meaningful commits (or initialed code sections) across the project"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days after the due date, not submitted before the 10 day lock, or turned in during finals week"
+      beginning: "Submitted 2 to 5 days after the due date, so the 10% per day late penalty applies"
+      progressing: "Submitted within one day after the due date, so one 10% late penalty applies"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 4
+      description: "Submission logistics"
+      preemerging: "Nothing reached the place the directions name, or the file cannot be opened"
+      beginning: "Submitted in the wrong place or form (for example separate uploads from each member, or a link to a private repository), or the link or file opens only after you are asked to fix it"
+      progressing: "Submitted in the right place and form, with one small slip: a team member is missing from the submission or the link needs a request for access"
+      proficient: "Submitted once, in the right place and form: one submission for the team, listing 2 or 3 members, with a link or ZIP that opens"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README is included and functions have no comments"
+      beginning: "A README exists but does not say what the project does or how to run it, or only a few functions have comments"
+      progressing: "A README describes the project and how to run it, and most functions have javadoc comments, with one gap"
+      proficient: "A README says what the project does, how it works, how to run it and what each member did, and every function has a javadoc comment"
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Most of the items under What to Turn In are missing, or the submission does not open"
+      beginning: "About half of the required items are present: the project code, the text input file, the unit tests, and the README"
+      progressing: "Every required item is present except one, or one required item is empty or will not open"
+      proficient: "Every required item is present and opens: the project code, the text input file, the unit tests, and the README"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission is mostly clutter: compiled .class files, build or dist output, OS or editor files, or other projects, or several old copies of the work"
+      beginning: "Several unrelated items are included: compiled .class files, build or dist output, OS or editor files, or other projects"
+      progressing: "One stray item is included (for example one duplicate, one OS or editor file, or one build folder)"
+      proficient: "Only the required items are submitted: no compiled .class files, build or dist output, OS or editor files, or other projects, no duplicate or old copies, and no passwords or keys"
+    - weight: 3
+      description: "Organization"
+      preemerging: "Code is hard to read: indentation and spacing are missing or inconsistent"
+      beginning: "Indentation and spacing are mostly appropriate with several inconsistencies"
+      progressing: "Indentation and spacing are consistent with one or two exceptions, and the files are in sensible folders"
+      proficient: "Indentation and spacing are consistent everywhere, and the files are in a clear project layout"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names do not follow the Style Guide and are mostly unclear"
+      beginning: "Some names are meaningful, but case is inconsistent across the project"
+      progressing: "Names are meaningful and consistent, with a few exceptions"
+      proficient: "Variables and functions have meaningful names in consistent case, and files and classes are named for what they hold"
   contract:
     a: 
     - "Each item required for a grade of B is included"

@@ -10,42 +10,96 @@ info:
   goals:
     - "To manipulate <code>String</code> variables"
   rubric:
-    - weight: 40
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 20
-      description: Test Cases
-      preemerging: Testing was performed outside of the unit test framework, or not performed at all
-      beginning: Trivial test cases are provided in a unit test framework
-      progressing: Test cases that cover some, but not all, boundary cases and branches of the program are provided
-      proficient: Test cases that cover all boundary cases and branches of the program are provided
-    - weight: 10
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
-    - weight: 10
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
-    - weight: 10
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions 
+    - weight: 12
+      description: "Part 1: a function takes two Strings and returns true if they are anagrams, and false otherwise"
+      preemerging: "No anagram function exists, or it does not compile or run"
+      beginning: "It returns a result, but only for words of the same length in the same order"
+      progressing: "It is right for bat and tab, but wrong for words that differ in length or only in one letter"
+      proficient: "It returns true for bat and tab, false for bat and bad, and false for words of different lengths"
+    - weight: 7
+      description: "Part 1: counts repeated letters correctly (for example, noon and none)"
+      preemerging: "Repeated letters are not considered"
+      beginning: "It checks only that each letter appears at least once"
+      progressing: "It counts letters correctly for most repeats, but is wrong on a word with three or more of the same letter"
+      proficient: "It compares letter counts (or sorted letters), so repeated letters match exactly"
+    - weight: 11
+      description: "Part 2: a function accepts the available characters, a character, and a position"
+      preemerging: "No puzzle function exists"
+      beginning: "A function exists, but it does not take all three inputs"
+      progressing: "It takes all three inputs, but the position is off by one or ignores the character"
+      proficient: "It takes the String, the character and the position, and checks both the anagram and that the character is at that position"
+    - weight: 9
+      description: "Reads the dictionary file words_alpha.txt one line at a time"
+      preemerging: "The dictionary is not read"
+      beginning: "The file is opened, but the program crashes or reads only part of it"
+      progressing: "Every line is read, but the file path only works on your machine or the file is not closed"
+      proficient: "Every line is read with a Scanner or reader, the file is in the project folder with a relative path, and it is closed"
+    - weight: 11
+      description: "Prints each dictionary word that is an anagram of your String with the given character at the given position, and only those"
+      preemerging: "Nothing is printed"
+      beginning: "Words print, but they are not filtered, so non-matches appear"
+      progressing: "Matching words print, with some matches missed or one non-match printed"
+      proficient: "Every matching word prints, and no other word does"
+    - weight: 4
+      description: "Reuses the Part 1 anagram function for Part 2"
+      preemerging: "Part 2 does not use the anagram function"
+      beginning: "The anagram code is copied into Part 2"
+      progressing: "Part 1 is called, but the anagram check is also repeated"
+      proficient: "Part 2 calls the Part 1 function and adds only the character and position check"
+    - weight: 15
+      description: "Part 3: unit tests for every non-main function, and they pass"
+      preemerging: "No unit tests are present, or they are only printed output in main"
+      beginning: "Trivial tests exist in a unit test framework for some functions"
+      progressing: "Tests exist for every function, but they miss boundary cases such as empty strings, different lengths and repeated letters"
+      proficient: "Every non-main function has several tests that cover true and false cases and boundaries, and all of them pass"
+    - weight: 6
+      description: "Answers the README question: sketches which functions you need and the order main calls them"
+      preemerging: "No sketch is in the README"
+      beginning: "A list of functions is given with no call order"
+      progressing: "The functions and their order are given, but they do not match the program you wrote"
+      proficient: "The functions and the order main calls them are described before you began, and they match the program"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days after the due date, not submitted before the 10 day lock, or turned in during finals week"
+      beginning: "Submitted 2 to 5 days after the due date, so the 10% per day late penalty applies"
+      progressing: "Submitted within one day after the due date, so one 10% late penalty applies"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing reached the place the directions name, or the file cannot be opened"
+      beginning: "Submitted in the wrong place or form (for example a loose .java file instead of the exported project ZIP, or several separate uploads), or the link or file opens only after you are asked to fix it"
+      progressing: "Submitted in the right place and form, with one small slip: the ZIP has an extra wrapper folder, or a second upload was needed"
+      proficient: "Submitted once, in the right place and form: one exported project ZIP on the course submission page"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README is included and the functions have no comments"
+      beginning: "A README is present but does not describe the program or how to run it, or comments exist for only a few functions; the README says how to run it and where the dictionary file must be"
+      progressing: "A README describes what you did and how to use the program, and most functions have javadoc style comments, with one gap"
+      proficient: "A README describes what you did, how you did it, and how to use the program, and every function has a javadoc style comment that says what it does, its parameters, and what it returns; the README says how to run it and where the dictionary file must be"
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Most of the items under What to Turn In are missing, or the submission does not open"
+      beginning: "About half of the required items are present: the Java file, the unit test file, the README, and the exported project"
+      progressing: "Every required item is present except one, or one required item is empty or will not open"
+      proficient: "Every required item is present and opens: the Java file, the unit test file, the README, and the exported project"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission is mostly clutter: compiled .class files, build or dist output, OS or editor files, or other projects, or several old copies of the work"
+      beginning: "Several unrelated items are included: compiled .class files, build or dist output, OS or editor files, or other projects"
+      progressing: "One stray item is included (for example one duplicate, one OS or editor file, or one build folder)"
+      proficient: "Only the required items are submitted: no compiled .class files, build or dist output, OS or editor files, or other projects, no duplicate or old copies, and no passwords or keys"
+    - weight: 4
+      description: "Organization"
+      preemerging: "Code is hard to read: indentation and spacing are mostly missing or inconsistent, and the project has no clear layout"
+      beginning: "Indentation and spacing are mostly appropriate with several inconsistencies, and one method does most of the work"
+      progressing: "Indentation and spacing are consistent with one or two exceptions, and the code follows the Style Guide to a great extent with a few areas to improve"
+      proficient: "Indentation and spacing are consistent everywhere, the code is split into short methods in a logical order, and it substantially follows the course Style Guide"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names mostly do not follow the assignment or the Style Guide (single letters, no case convention)"
+      beginning: "Some required names are wrong or missing (the anagram and puzzle functions and their test methods), and variable names are often unclear"
+      progressing: "Required names are exact, with a few variables or methods whose names are unclear or use inconsistent case"
+      proficient: "Every required name is exact (the anagram and puzzle functions and their test methods), and variables and methods have meaningful names in consistent camelCase, with the ZIP and README named as the directions ask"
   readings:
     - rtitle: "File I/O Activity and Examples"
       rlink: "../Activities/FileIO"    

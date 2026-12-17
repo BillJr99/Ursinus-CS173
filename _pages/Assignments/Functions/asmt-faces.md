@@ -17,51 +17,121 @@ info:
         one: "No plan yet."
         two: "A plan with gaps: some steps, but not how you will test them."
         three: "A clear plan: the steps, the data you need, and how you will check it works."
-      - description: "Working start"
-        one: "Little or no code runs yet."
-        two: "Part of the program runs, or it runs only on the simplest case."
-        three: "The core of the program runs on a simple case, and you can show it."
+      - description: "One face drawn"
+        one: "Nothing is drawn yet."
+        two: "A face circle or some features appear, but not all of them."
+        three: "A face circle with eyes, nose and smile appears in the window."
+      - description: "drawHappyFace started"
+        one: "No function yet."
+        two: "drawHappyFace exists, but it takes no parameters or still uses fixed numbers."
+        three: "drawHappyFace takes x, y and radius, and at least some features are computed from them."
       - description: "Questions for feedback"
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted after the first-draft due date."
+        two: "Submitted within a day after the first-draft due date."
+        three: "Submitted by the first-draft due date."
+      - description: "Documentation, files and organization"
+        one: "No README or comments, and the work is not in the form the directions ask for."
+        two: "Some comments or a short README, or the files are present but disorganized."
+        three: "A short README and comments explain what runs so far, the files are in the exported project, and the code is indented and spaced consistently."
+      - description: "Naming"
+        one: "Names do not follow the assignment or are mostly single letters."
+        two: "Some required names are right and some variables are unclear."
+        three: "The function is named drawHappyFace as the directions ask, and variables are meaningful."
   rubric:
-    - weight: 36
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 36
-      description: Program Correctness
-      preemerging: The program draws shapes that generally resemble a face, but not in a programmable way
-      beginning: The program draws faces that appear entirely on the screen but with hardcoded or fixed-variable features like size and screen position
-      progressing: The program draws faces that appear entirely on the screen with sizes that are customizable by function parameters
-      proficient: The program draws faces that appear entirely on the screen with sizes that are customizable by function parameters, and the features of the face appear inside the circle of the face
-    - weight: 9
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
-    - weight: 9
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
-    - weight: 9
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: -9
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+    - weight: 8
+      description: "Draws a circle for the face, centered in the window with coordinates between 0 and 1"
+      preemerging: "No face circle appears, or the program does not compile or run"
+      beginning: "A circle appears, but it is partly off the window or its coordinates are outside 0 to 1"
+      progressing: "The circle is inside the window, with a position or size that does not match the parameters"
+      proficient: "A face circle is drawn at the given x and y with the given radius, completely inside the window"
+    - weight: 7
+      description: "Draws circles for the eyes inside the face circle"
+      preemerging: "No eyes are drawn"
+      beginning: "One eye is drawn, or the eyes fall outside the face circle"
+      progressing: "Both eyes are inside the face circle, but not placed symmetrically"
+      proficient: "Two eye circles sit symmetrically inside the face circle, sized as a fraction of the face radius"
+    - weight: 6
+      description: "Draws an arc for the nose"
+      preemerging: "No nose is drawn"
+      beginning: "A nose is drawn as something other than an arc, or it falls outside the face"
+      progressing: "An arc nose is inside the face, but its position or angles look wrong"
+      proficient: "An arc nose is drawn inside the face at a sensible position, using the arc angles correctly"
+    - weight: 6
+      description: "Draws an arc for the smile"
+      preemerging: "No smile is drawn"
+      beginning: "A smile is drawn as something other than an arc, or it falls outside the face"
+      progressing: "An arc smile is inside the face, but it opens the wrong way or is clipped"
+      proficient: "An arc smile is drawn inside the face and curves upward like a smile"
+    - weight: 12
+      description: "Creates a function called drawHappyFace that computes the features from its x, y and radius parameters instead of hard coding them"
+      preemerging: "There is no drawHappyFace function, or all of the face is drawn with fixed numbers"
+      beginning: "drawHappyFace exists, but most feature positions and sizes are fixed numbers"
+      progressing: "Every feature is computed from the parameters, with one or two fixed numbers left in"
+      proficient: "Every eye, nose and smile position and size is computed from x, y and radius, so the whole face scales and moves with its parameters"
+    - weight: 8
+      description: "Calls drawHappyFace at least 3 times from main with different parameters, so the faces do not overlap and stay inside the window"
+      preemerging: "drawHappyFace is called once or not at all"
+      beginning: "It is called 3 times, but with the same parameters so the faces overlap"
+      progressing: "Three or more faces with different parameters appear, but one overlaps another or leaves the window"
+      proficient: "At least three faces with different positions and sizes appear in the window, none overlap, and every feature is inside its face circle"
+    - weight: 10
+      description: "Adds red, green and blue int parameters to drawHappyFace and sets the pen color with them"
+      preemerging: "No color parameters exist and the face is drawn in the default color"
+      beginning: "The function takes color parameters, but the color is not set or uses values outside 0 to 255"
+      progressing: "The pen color is set from the parameters, but one call in main uses the same color as another or sets it after drawing"
+      proficient: "Three int parameters build a Color that is set before drawing, and each call in main passes its own red, green and blue values from 0 to 255"
+    - weight: 8
+      description: "Answers the written questions about the x, y and radius of the left and right eyes"
+      preemerging: "No answers to the questions are in the README"
+      beginning: "One question is answered, or the answers are numbers with no explanation"
+      progressing: "Both questions are answered, with an error in the second answer or in how the right eye is computed"
+      proficient: "Both questions are answered correctly, with numbers for the first and formulas in terms of faceX, faceY and faceRadius for the second, and an explanation of how you got them"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days after the due date, not submitted before the 10 day lock, or turned in during finals week"
+      beginning: "Submitted 2 to 5 days after the due date, so the 10% per day late penalty applies"
+      progressing: "Submitted within one day after the due date, so one 10% late penalty applies"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing reached the place the directions name, or the file cannot be opened"
+      beginning: "Submitted in the wrong place or form (for example a loose .java file instead of the exported project ZIP, or several separate uploads), or the link or file opens only after you are asked to fix it"
+      progressing: "Submitted in the right place and form, with one small slip: the ZIP has an extra wrapper folder, or a second upload was needed"
+      proficient: "Submitted once, in the right place and form: one exported project ZIP on the course submission page"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README is included and the functions have no comments"
+      beginning: "A README is present but does not describe the program or how to run it, or comments exist for only a few functions; the README tells where the algs4.jar library must be added"
+      progressing: "A README describes what you did and how to use the program, and most functions have javadoc style comments, with one gap"
+      proficient: "A README describes what you did, how you did it, and how to use the program, and every function has a javadoc style comment that says what it does, its parameters, and what it returns; the README tells where the algs4.jar library must be added"
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Most of the items under What to Turn In are missing, or the submission does not open"
+      beginning: "About half of the required items are present: the .java file with drawHappyFace and main, the README, and the exported project"
+      progressing: "Every required item is present except one, or one required item is empty or will not open"
+      proficient: "Every required item is present and opens: the .java file with drawHappyFace and main, the README, and the exported project"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission is mostly clutter: compiled .class files, build or dist output, OS or editor files, or other projects, or several old copies of the work"
+      beginning: "Several unrelated items are included: compiled .class files, build or dist output, OS or editor files, or other projects"
+      progressing: "One stray item is included (for example one duplicate, one OS or editor file, or one build folder)"
+      proficient: "Only the required items are submitted: no compiled .class files, build or dist output, OS or editor files, or other projects, no duplicate or old copies, and no passwords or keys"
+    - weight: 4
+      description: "Organization"
+      preemerging: "Code is hard to read: indentation and spacing are mostly missing or inconsistent, and the project has no clear layout"
+      beginning: "Indentation and spacing are mostly appropriate with several inconsistencies, and one method does most of the work"
+      progressing: "Indentation and spacing are consistent with one or two exceptions, and the code follows the Style Guide to a great extent with a few areas to improve"
+      proficient: "Indentation and spacing are consistent everywhere, the code is split into short methods in a logical order, and it substantially follows the course Style Guide"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names mostly do not follow the assignment or the Style Guide (single letters, no case convention)"
+      beginning: "Some required names are wrong or missing (the drawHappyFace function and its x, y, radius, red, green and blue parameters), and variable names are often unclear"
+      progressing: "Required names are exact, with a few variables or methods whose names are unclear or use inconsistent case"
+      proficient: "Every required name is exact (the drawHappyFace function and its x, y, radius, red, green and blue parameters), and variables and methods have meaningful names in consistent camelCase, with the ZIP and README named as the directions ask"
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."

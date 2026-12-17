@@ -12,42 +12,114 @@ info:
     - To map variables to expression parameters
     - To identify and implement appropriate unit test cases
   rubric:
-    - weight: 40
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 20
-      description: Test Cases
-      preemerging: Testing was performed outside of the unit test framework, or not performed at all
-      beginning: Trivial test cases are provided in a unit test framework
-      progressing: Test cases that cover some, but not all, boundary cases and branches of the program are provided
-      proficient: Test cases that cover all boundary cases and branches of the program are provided
+    - weight: 8
+      description: "Part 1: prompt for income and number of children"
+      preemerging: "There is no input"
+      beginning: "Only one value is read, or the wrong type is read"
+      progressing: "Both values are read, but a prompt is missing or the result is not printed"
+      proficient: "main prompts with Scanner for income (nextDouble) and number of children (nextInt), calls computeAssistance, and prints the result"
+    - weight: 6
+      description: "computeAssistance(double income, int numKids) signature and structure"
+      preemerging: "The method is missing"
+      beginning: "The method exists but with the wrong signature or prints inside"
+      progressing: "The method has the right signature and returns a value, but has several return statements or prints"
+      proficient: "The method is public static double computeAssistance(double income, int numKids), prints nothing, and returns assistanceAmount with one return"
+    - weight: 4
+      description: "Income over $40,000 gets no aid"
+      preemerging: "The case is not handled"
+      beginning: "The case gives aid"
+      progressing: "The case works but treats $40,000 itself wrongly"
+      proficient: "Incomes above $40,000 return 0"
+    - weight: 8
+      description: "Income $30,000 to $40,000 (inclusive)"
+      preemerging: "The case is not handled"
+      beginning: "The case is handled for one child count only"
+      progressing: "The case handles both rules, but a boundary ($30,000 or $40,000) is wrong"
+      proficient: "Three or more children get $1,000 each and two or fewer get $500 each, with $30,000 and $40,000 included"
     - weight: 10
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
-    - weight: 10
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
-    - weight: 10
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+      description: "Income $20,000 to under $30,000"
+      preemerging: "The case is not handled"
+      beginning: "Only one of the three rules works"
+      progressing: "Two rules work, or all work except at $20,000 or the one-child case"
+      proficient: "Two or more children get $1,500 each, exactly one child gets $2,000 in total (using ==), no children gets $0, and $30,000 is excluded"
+    - weight: 4
+      description: "Income under $20,000"
+      preemerging: "The case is not handled"
+      beginning: "The case returns a wrong amount"
+      progressing: "The case is right except at the boundary"
+      proficient: "Incomes under $20,000 return $2,100 per child"
+    - weight: 5
+      description: "Negative children do not give negative aid"
+      preemerging: "Negative values give negative aid"
+      beginning: "The case is noticed but not handled"
+      progressing: "The case is handled in some income ranges"
+      proficient: "A negative number of children never gives a negative aid amount in any income range"
+    - weight: 6
+      description: "README lists the tests before writing them"
+      preemerging: "There is no test list"
+      beginning: "The list is short and covers one rule"
+      progressing: "The list covers all rules but not boundaries or error values"
+      proficient: "The README lists, before the tests, a test for every rule, every boundary and error values such as negative income or children"
+    - weight: 15
+      description: "Part 3: unit tests cover every block"
+      preemerging: "No unit tests are submitted"
+      beginning: "Only the two provided tests are present"
+      progressing: "Several tests are added but some if or else blocks are not tested"
+      proficient: "JUnit 4 tests exercise every if and else block, including boundary values, using assertEquals with a 0.0 tolerance, and all pass"
+    - weight: 5
+      description: "Fixing bugs with tests and the debugger"
+      preemerging: "The README says nothing about this step"
+      beginning: "A bug was introduced but not described"
+      progressing: "The bug and the failing test are described, but the debugger step is not"
+      proficient: "The README describes an error you introduced, the failing test, and how you used a breakpoint and the debugger to find and fix it"
+    - weight: 4
+      description: "README answers to the written questions"
+      preemerging: "The README has no answers to the bolded or listed questions"
+      beginning: "The README answers fewer than half of the questions, or the answers are one-word guesses; questions: the aid for a $35,000 household with one child, the questions you asked to choose the rule and how you computed the amount"
+      progressing: "The README answers most of the questions with correct reasoning, but one is missing or incomplete; questions: the aid for a $35,000 household with one child, the questions you asked to choose the rule and how you computed the amount"
+      proficient: "The README answers every question correctly in full sentences that show your reasoning; questions: the aid for a $35,000 household with one child, the questions you asked to choose the rule and how you computed the amount"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted 6 or more days after the due date (after the 10 day window closed), or never submitted"
+      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)"
+      progressing: "Submitted 1 to 2 days after the due date (10 to 20 percent late penalty)"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "The submission is in the wrong place or format (for example, a project folder, a screenshot, or a link instead of an exported ZIP) and cannot be opened"
+      beginning: "The submission is in the right place but is not the exported project ZIP, or more than one conflicting submission was made"
+      progressing: "The exported project ZIP was submitted once in the right place, with one minor issue (for example, it was exported before the README was saved, or the ZIP has a different name than the project)"
+      proficient: "One exported project ZIP was submitted in the right place, it opens without errors, and it contains the saved README"
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Two or more required files are missing (for example, no README and no source file)"
+      beginning: "One required file is missing, or a file is present but empty or does not open; expected: the exported project ZIP, the .java source file, the JUnit test file and the saved README"
+      progressing: "Every required file is present and opens, but one is incomplete (for example, a README that stops partway); expected: the exported project ZIP, the .java source file, the JUnit test file and the saved README"
+      proficient: "Every required file is present, complete and opens; expected: the exported project ZIP, the .java source file, the JUnit test file and the saved README"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The ZIP is mostly extra material (build output, compiled files, or several old copies of the project)"
+      beginning: "The ZIP contains a large amount of extra material (for example, a build or dist folder, or several copies of the project)"
+      progressing: "The ZIP contains one or two stray items (for example, a compiled .class file, IDE settings folder, or OS file such as .DS_Store)"
+      proficient: "The ZIP contains only the project source, the assignment files and the README, with no build output, compiled files, IDE or OS junk, or duplicate copies"
+    - weight: 3
+      description: "Organization and formatting"
+      preemerging: "Code is not indented or spaced consistently, and the project layout is hard to follow"
+      beginning: "Indentation or spacing is inconsistent in several places, or the code is not in a logical order"
+      progressing: "Indentation and spacing are consistent with a few isolated slips, and the project layout is logical"
+      proficient: "Indentation and spacing are consistent throughout, blocks are in a logical order, and the project layout is clear"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Most names do not follow the course Style Guide (for example, single-letter variable names, or names that do not describe what they hold)"
+      beginning: "Several names break the Style Guide, or required names given on this page are not used; the method name computeAssistance is spelled exactly as given"
+      progressing: "Names follow the Style Guide and the required names from this page, with one or two exceptions"
+      proficient: "Every class, function and variable name follows the Style Guide (camelCase, descriptive), and every name this page requires is spelled exactly as given; the method name computeAssistance is spelled exactly as given"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "There is no README and no comments or Javadoc"
+      beginning: "A README or comments are present but thin: the README does not say how to run the program, or comments only restate the code"
+      progressing: "The README and comments cover most of what is needed, with one gap (for example, a function without a Javadoc comment, or no instructions for running)"
+      proficient: "The README describes what you did, how you did it and how to run the program, and every function has a Javadoc comment with its parameters and return value"
   readings:
     - rtitle: "Expressions Activity"
       rlink: "../Activities/Expressions"  

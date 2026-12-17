@@ -10,36 +10,96 @@ info:
   goals:
     - To develop functions to abstract program concepts
   rubric:
-    - weight: 60
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
+    - weight: 6
+      description: "Part 1: example grades and weights"
+      preemerging: "No grades are used"
+      beginning: "Grades are used but the weights are not 60 percent and 40 percent"
+      progressing: "The right weights are used but only one component is shown"
+      proficient: "Example assignment and lab grades are in variables, and 60 percent and 40 percent are the weights"
     - weight: 10
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
+      description: "computeEqualAverage(double, double, double) returns the average"
+      preemerging: "The function is missing"
+      beginning: "The function exists but with the wrong parameters or return type"
+      progressing: "The function is right for most inputs but divides by an integer or gives a wrong value in one case"
+      proficient: "The function takes three doubles, returns a double, and gives about 76.667 for 60, 90, 80 and about 83.333 for 80, 90, 80"
+    - weight: 12
+      description: "computeWeightedAverage with four double parameters"
+      preemerging: "The function is missing"
+      beginning: "The function exists but with the wrong parameters, or does not use weights"
+      progressing: "The function multiplies each grade by its weight and sums them with a minor error"
+      proficient: "The function takes two averages and two weights, returns the weighted sum, and gives about 79.333 for 76.667 at 0.6 and 83.333 at 0.4"
+    - weight: 7
+      description: "Weights that do not sum to 100 percent return -1"
+      preemerging: "There is no weight check"
+      beginning: "A check exists but the threshold is wrong"
+      progressing: "The check works for sums that are too large but not too small, or the reverse"
+      proficient: "The function returns -1 when the weights sum to less than 0.99 or more than 1.01"
+    - weight: 8
+      description: "main calls the functions to compute the final grade"
+      preemerging: "main does not call the functions"
+      beginning: "main repeats the arithmetic instead of calling a function"
+      progressing: "main calls the functions but passes the wrong arguments for one call"
+      proficient: "main calls computeEqualAverage once for assignments and once for labs, passes those results and the weights to computeWeightedAverage, and prints the final grade"
+    - weight: 12
+      description: "computeAverage with 3 grades and 3 weights"
+      preemerging: "The function is missing"
+      beginning: "The function exists but has the wrong number of parameters"
+      progressing: "The function has six parameters, but the formula is wrong in one case"
+      proficient: "computeAverage takes 3 grade and 3 weight doubles, returns the weighted sum, and works for any weights"
     - weight: 10
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
+      description: "Replace both earlier calls with computeAverage"
+      preemerging: "The earlier functions are still used"
+      beginning: "One earlier call is replaced"
+      progressing: "Both calls are replaced, but the equal-average weights are not equal"
+      proficient: "The weighted call and the equal-average call both use computeAverage, and equal weights (one third each) give the equal average"
     - weight: 10
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+      description: "Javadoc comment on every function"
+      preemerging: "There are no Javadoc comments"
+      beginning: "Some functions have a Javadoc comment"
+      progressing: "Every function has a Javadoc comment, but @param or @return lines are missing"
+      proficient: "Every function has a /** */ Javadoc comment describing it, with a @param line per parameter and a @return line"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted 6 or more days after the due date (after the 10 day window closed), or never submitted"
+      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)"
+      progressing: "Submitted 1 to 2 days after the due date (10 to 20 percent late penalty)"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "The submission is in the wrong place or format (for example, a project folder, a screenshot, or a link instead of an exported ZIP) and cannot be opened"
+      beginning: "The submission is in the right place but is not the exported project ZIP, or more than one conflicting submission was made"
+      progressing: "The exported project ZIP was submitted once in the right place, with one minor issue (for example, it was exported before the README was saved, or the ZIP has a different name than the project)"
+      proficient: "One exported project ZIP was submitted in the right place, it opens without errors, and it contains the saved README"
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Two or more required files are missing (for example, no README and no source file)"
+      beginning: "One required file is missing, or a file is present but empty or does not open; expected: the exported project ZIP, the .java source file(s) and the saved README"
+      progressing: "Every required file is present and opens, but one is incomplete (for example, a README that stops partway); expected: the exported project ZIP, the .java source file(s) and the saved README"
+      proficient: "Every required file is present, complete and opens; expected: the exported project ZIP, the .java source file(s) and the saved README"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The ZIP is mostly extra material (build output, compiled files, or several old copies of the project)"
+      beginning: "The ZIP contains a large amount of extra material (for example, a build or dist folder, or several copies of the project)"
+      progressing: "The ZIP contains one or two stray items (for example, a compiled .class file, IDE settings folder, or OS file such as .DS_Store)"
+      proficient: "The ZIP contains only the project source, the assignment files and the README, with no build output, compiled files, IDE or OS junk, or duplicate copies"
+    - weight: 3
+      description: "Organization and formatting"
+      preemerging: "Code is not indented or spaced consistently, and the project layout is hard to follow"
+      beginning: "Indentation or spacing is inconsistent in several places, or the code is not in a logical order"
+      progressing: "Indentation and spacing are consistent with a few isolated slips, and the project layout is logical"
+      proficient: "Indentation and spacing are consistent throughout, blocks are in a logical order, and the project layout is clear"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Most names do not follow the course Style Guide (for example, single-letter variable names, or names that do not describe what they hold)"
+      beginning: "Several names break the Style Guide, or required names given on this page are not used; the function names computeEqualAverage, computeWeightedAverage and computeAverage are spelled exactly as given"
+      progressing: "Names follow the Style Guide and the required names from this page, with one or two exceptions"
+      proficient: "Every class, function and variable name follows the Style Guide (camelCase, descriptive), and every name this page requires is spelled exactly as given; the function names computeEqualAverage, computeWeightedAverage and computeAverage are spelled exactly as given"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "There is no README and no comments or Javadoc"
+      beginning: "A README or comments are present but thin: the README does not say how to run the program, or comments only restate the code"
+      progressing: "The README and comments cover most of what is needed, with one gap (for example, a function without a Javadoc comment, or no instructions for running)"
+      proficient: "The README describes what you did, how you did it and how to run the program, and every function has a Javadoc comment with its parameters and return value"
   readings:
     - rtitle: "Functions Activity"
       rlink: "../Activities/Functions"  
@@ -147,4 +207,4 @@ When you're done, write a README for your project, and save all your files, befo
 
 ### Exporting your Project for Submission
 
-Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  **Be sure to save your README file before exporting the project, so that your work is included in the submission!**
+Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  **Be sure to save your README file before exporting the project, so that your work is included in the submission!**

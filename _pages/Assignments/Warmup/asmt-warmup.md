@@ -13,6 +13,103 @@ info:
   submission: "Submit this assignment in Canvas: your survey answers, your answers to the syllabus questions, and the Syllabus Quiz. There is no need to write up any documentation. You may also message me on Microsoft Teams if you have a question or want to say hello, but that is optional."
   vpn: true
   points: 20
+  rubric:
+    - weight: 11
+      description: "Personal survey answers (questions 1 to 15)"
+      preemerging: "The survey is missing or has fewer than five answers."
+      beginning: "Fewer than ten questions are answered, or answers are one word."
+      progressing: "Nearly all of the 15 questions are answered, with one or two skipped or too short to be useful."
+      proficient: "All 15 survey questions are answered thoughtfully, including your name or pseudonym and your reason for taking the course."
+    - weight: 3
+      description: "Headshot attached"
+      preemerging: "No picture is attached."
+      beginning: "A picture is attached but it cannot be opened."
+      progressing: "A picture is attached, but it is not a clear headshot of you."
+      proficient: "A clear headshot is attached to the Canvas submission."
+    - weight: 4
+      description: "Introduction post on the Introductions forum"
+      preemerging: "No introduction post is made."
+      beginning: "A post exists but does not introduce you."
+      progressing: "A short introduction is posted, but it has no hello or any detail about you."
+      proficient: "A short introduction and hello is posted on the Canvas Introductions forum."
+    - weight: 4
+      description: "Reply to a classmate's introduction"
+      preemerging: "No reply is posted."
+      beginning: "A reply is posted but it is not on topic."
+      progressing: "A reply is posted to someone who already had replies."
+      proficient: "A reply to at least one classmate's introduction (preferably one without a reply yet) is posted."
+    - weight: 11
+      description: "Software environment: Rust (rustc and cargo)"
+      preemerging: "No output from rustc or cargo is pasted."
+      beginning: "Output for only one of the two commands is pasted, or it shows an error."
+      progressing: "Both rustc --version and cargo --version output are pasted, but one is cut off or has no command shown."
+      proficient: "The commands and their output for rustc --version and cargo --version are pasted, showing installed versions with no errors."
+    - weight: 6
+      description: "Software environment: Python"
+      preemerging: "No output from python3 is pasted."
+      beginning: "The output shows an error or no version."
+      progressing: "The python3 --version output is pasted without the command shown."
+      proficient: "The command python3 --version and its output are pasted, showing an installed version."
+    - weight: 12
+      description: "Syllabus true/false questions (1 to 5)"
+      preemerging: "No answers are given, or fewer than two are right."
+      beginning: "Two answers are right."
+      progressing: "Three or four answers are right."
+      proficient: "All five true/false answers are correct."
+    - weight: 12
+      description: "Syllabus facts (questions 6 to 10)"
+      preemerging: "No answers are given, or fewer than two are right."
+      beginning: "Two answers are right (for example, the help room or office hours)."
+      progressing: "Three or four are right, with a small mistake such as the wrong slack day count."
+      proficient: "All five answers are correct: the help room, office hours, tutoring link, late reduction per day, and the number of slack days."
+    - weight: 10
+      description: "Syllabus Quiz"
+      preemerging: "The Syllabus Quiz was not taken."
+      beginning: "The quiz was taken but with fewer than half of the answers correct."
+      progressing: "The quiz was taken with most answers correct."
+      proficient: "The Syllabus Quiz was taken in Canvas with every answer correct."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days after the due date, so most of the late penalty applies, or the deliverable had already closed."
+      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)."
+      progressing: "Submitted 1 to 2 days after the due date (10 or 20 percent late penalty)."
+      proficient: "Submitted by the due date, with the final version you meant to hand in."
+    - weight: 5
+      description: "Submission logistics"
+      preemerging: "Submitted by email or elsewhere instead of Canvas, or nothing opens."
+      beginning: "Submitted in Canvas, but the headshot or the pasted output is not attached or cannot be opened."
+      progressing: "Submitted once in Canvas with one small slip, such as the survey in a separate attachment."
+      proficient: "Submitted once in Canvas, with the answers in the text box or an attached document that opens."
+    - weight: 3
+      description: "Documentation: answers labeled"
+      preemerging: "Answers are not labeled, so it is hard to tell which question each answers."
+      beginning: "Some answers are labeled by number."
+      progressing: "Nearly all answers are numbered and match the question list, and the commands are shown above their output."
+      proficient: "Every answer is labeled by its question number and section, and the commands are shown above their output."
+    - weight: 5
+      description: "All required parts included"
+      preemerging: "Most parts are missing (survey, Rust and Python output, syllabus answers, quiz, discussion posts)."
+      beginning: "Two or more parts are missing."
+      progressing: "One part is missing."
+      proficient: "The survey, headshot, discussion posts, software output, syllabus answers and quiz are all done."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission is full of unrelated material."
+      beginning: "Unrelated files or long pasted logs are included."
+      progressing: "One unneeded item is included, such as a duplicate headshot."
+      proficient: "Only the requested items are included; no unrelated files and no private information beyond what the survey asks."
+    - weight: 3
+      description: "Organization"
+      preemerging: "Answers appear in no clear order."
+      beginning: "Sections are mixed together."
+      progressing: "Sections follow the page order, with minor spacing issues."
+      proficient: "Sections appear in page order (survey, software, syllabus), with clear spacing between them."
+    - weight: 3
+      description: "Naming"
+      preemerging: "The submission is not identifiable as yours."
+      beginning: "File names are generic (for example, image.png)."
+      progressing: "Your name or chosen pseudonym is used, but file names are inconsistent."
+      proficient: "Your name or chosen pseudonym is used consistently, and files have clear names (for example, headshot.jpg)."
   
 tags:
   - introduction

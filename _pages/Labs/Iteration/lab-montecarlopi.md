@@ -10,36 +10,96 @@ info:
   goals:
     - To use iteration to solve problems while avoiding the need to write duplicate code
   rubric:
-    - weight: 60
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
+    - weight: 6
+      description: "README answers the area question (square and inscribed circle)"
+      preemerging: "The README has no answers to the bolded or listed questions"
+      beginning: "The README answers fewer than half of the questions, or the answers are one-word guesses; questions: the area of the unit square and the area of the inscribed circle"
+      progressing: "The README answers most of the questions with correct reasoning, but one is missing or incomplete; questions: the area of the unit square and the area of the inscribed circle"
+      proficient: "The README answers every question correctly in full sentences that show your reasoning; questions: the area of the unit square and the area of the inscribed circle"
+    - weight: 8
+      description: "Function estimatePi(int iterations) exists"
+      preemerging: "The function is missing"
+      beginning: "The function exists but has the wrong name, parameters or return type"
+      progressing: "The function is right but prints instead of returning the result"
+      proficient: "estimatePi takes an int iterations parameter and returns a double estimate"
     - weight: 10
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
-    - weight: 10
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
-    - weight: 10
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+      description: "Generate random (x, y) pairs between 0 and 1"
+      preemerging: "No random points are generated"
+      beginning: "Only x or only y is random, or the range is not 0 to 1"
+      progressing: "Random pairs are generated, but one value is computed inconsistently (for example, a new value each time it is checked)"
+      proficient: "Each iteration generates one x and one y with Math.random, both between 0 and 1, and keeps them for the check"
+    - weight: 12
+      description: "Count points inside the circle using x^2 + y^2 <= 1"
+      preemerging: "No count of points inside is kept"
+      beginning: "The counter exists but the circle test is wrong (for example, uses x + y)"
+      progressing: "The test is right but the counter is reset in the loop or the boundary uses < instead of <="
+      proficient: "A counter increases when x squared plus y squared is less than or equal to 1, and is declared outside the loop"
+    - weight: 12
+      description: "Compute the estimate of pi"
+      preemerging: "No estimate is computed"
+      beginning: "The estimate is only the ratio (about 0.785) or is always 3.0 from integer division"
+      progressing: "The estimate uses floating point division but one detail is wrong (for example, divides by the wrong number)"
+      proficient: "The estimate is four times the in-circle count divided by iterations using floating point division, and is near 3.14 for large iteration counts"
+    - weight: 9
+      description: "main runs 10 to 10,000,000 iterations in a loop"
+      preemerging: "The function is called once"
+      beginning: "The function is called several times by copy and paste"
+      progressing: "A loop runs but does not reach 10,000,000 or does not multiply by 10 each time"
+      proficient: "A for loop multiplies the iteration count by 10 from 10 to 10,000,000 and calls estimatePi each time"
+    - weight: 9
+      description: "Print iterations, estimate and error"
+      preemerging: "Nothing is printed"
+      beginning: "Only the estimate is printed"
+      progressing: "The estimate and iterations are printed but the error from the actual value is missing or wrong"
+      proficient: "Each trial prints the number of iterations, the estimate of pi, and the error from Math.PI"
+    - weight: 9
+      description: "README compares two runs of the program"
+      preemerging: "The README says nothing about running twice"
+      beginning: "The README says the values changed but gives no numbers"
+      progressing: "The README compares two runs with numbers but does not say how large the changes are"
+      proficient: "The README reports error values from two runs, says whether they changed, and by about how much for small and large iteration counts"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted 6 or more days after the due date (after the 10 day window closed), or never submitted"
+      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)"
+      progressing: "Submitted 1 to 2 days after the due date (10 to 20 percent late penalty)"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "The submission is in the wrong place or format (for example, a project folder, a screenshot, or a link instead of an exported ZIP) and cannot be opened"
+      beginning: "The submission is in the right place but is not the exported project ZIP, or more than one conflicting submission was made"
+      progressing: "The exported project ZIP was submitted once in the right place, with one minor issue (for example, it was exported before the README was saved, or the ZIP has a different name than the project)"
+      proficient: "One exported project ZIP was submitted in the right place, it opens without errors, and it contains the saved README"
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Two or more required files are missing (for example, no README and no source file)"
+      beginning: "One required file is missing, or a file is present but empty or does not open; expected: the exported project ZIP, the .java source file(s) and the saved README"
+      progressing: "Every required file is present and opens, but one is incomplete (for example, a README that stops partway); expected: the exported project ZIP, the .java source file(s) and the saved README"
+      proficient: "Every required file is present, complete and opens; expected: the exported project ZIP, the .java source file(s) and the saved README"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The ZIP is mostly extra material (build output, compiled files, or several old copies of the project)"
+      beginning: "The ZIP contains a large amount of extra material (for example, a build or dist folder, or several copies of the project)"
+      progressing: "The ZIP contains one or two stray items (for example, a compiled .class file, IDE settings folder, or OS file such as .DS_Store)"
+      proficient: "The ZIP contains only the project source, the assignment files and the README, with no build output, compiled files, IDE or OS junk, or duplicate copies"
+    - weight: 3
+      description: "Organization and formatting"
+      preemerging: "Code is not indented or spaced consistently, and the project layout is hard to follow"
+      beginning: "Indentation or spacing is inconsistent in several places, or the code is not in a logical order"
+      progressing: "Indentation and spacing are consistent with a few isolated slips, and the project layout is logical"
+      proficient: "Indentation and spacing are consistent throughout, blocks are in a logical order, and the project layout is clear"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Most names do not follow the course Style Guide (for example, single-letter variable names, or names that do not describe what they hold)"
+      beginning: "Several names break the Style Guide, or required names given on this page are not used; the function name estimatePi and the parameter name iterations are spelled exactly as given"
+      progressing: "Names follow the Style Guide and the required names from this page, with one or two exceptions"
+      proficient: "Every class, function and variable name follows the Style Guide (camelCase, descriptive), and every name this page requires is spelled exactly as given; the function name estimatePi and the parameter name iterations are spelled exactly as given"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "There is no README and no comments or Javadoc"
+      beginning: "A README or comments are present but thin: the README does not say how to run the program, or comments only restate the code"
+      progressing: "The README and comments cover most of what is needed, with one gap (for example, a function without a Javadoc comment, or no instructions for running)"
+      proficient: "The README describes what you did, how you did it and how to run the program, and every function has a Javadoc comment with its parameters and return value"
   readings:
     - rtitle: "Iteration Activity"
       rlink: "../Activities/Iteration/For"
@@ -125,4 +185,4 @@ When you're done, write a README for your project, and save all your files, befo
 
 ### Exporting your Project for Submission
 
-Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  **Be sure to save your README file before exporting the project, so that your work is included in the submission!**
+Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  **Be sure to save your README file before exporting the project, so that your work is included in the submission!**

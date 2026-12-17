@@ -10,42 +10,102 @@ info:
   goals:
     - To search an array using iterative approaches
   rubric:
-    - weight: 40
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 20
-      description: Test Cases
-      preemerging: Testing was performed outside of the unit test framework, or not performed at all
-      beginning: Trivial test cases are provided in a unit test framework
-      progressing: Test cases that cover some, but not all, boundary cases and branches of the program are provided
-      proficient: Test cases that cover all boundary cases and branches of the program are provided      
-    - weight: 10
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
-    - weight: 10
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
-    - weight: 10
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+    - weight: 8
+      description: "Step 0: generateRandomArray(N) returns an ArrayList<Double> of N random values"
+      preemerging: "The function is missing or does not compile"
+      beginning: "The function exists but returns the wrong type or the wrong number of values"
+      progressing: "The function returns an ArrayList<Double> of random values, but the size is off or the values are not random"
+      proficient: "generateRandomArray takes an int N, loops N times adding a random Double, and returns an ArrayList<Double> of exactly N values"
+    - weight: 13
+      description: "Step 1: linear search for the smallest item"
+      preemerging: "No search is written, or the smallest item is not found"
+      beginning: "The search finds a value but not always the smallest, or returns the value instead of the index"
+      progressing: "The search returns the right index for most arrays but fails in one case (for example, the smallest value is first, as in 0, 8, 4, 2, 6, 5)"
+      proficient: "A linear search tracks the smallest value seen so far and its index, starts from the first element or a very large value, and returns the correct index for any array, with a single return at the end"
+    - weight: 7
+      description: "The smallest item is removed and printed"
+      preemerging: "The array is not changed and nothing is printed"
+      beginning: "The smallest item is printed but not removed, or the wrong item is removed"
+      progressing: "The right item is removed, but the array or the removed item is not printed"
+      proficient: "The smallest item is removed using its index, and the removed item and the updated ArrayList are printed"
+    - weight: 6
+      description: "Step 2: count of loop iterations"
+      preemerging: "No loop iterations are counted"
+      beginning: "A counter exists but is not incremented inside the loop or is never printed"
+      progressing: "The counter is printed, but it is off by one or is reset inside the loop"
+      proficient: "An int counter is incremented once per loop iteration of the search and printed after the loop"
+    - weight: 6
+      description: "Search and count are in one function called from main"
+      preemerging: "All the code is in main"
+      beginning: "The search is in a function but main contains duplicated search code"
+      progressing: "The function exists and is called, but main also does part of the work"
+      proficient: "The search, removal and counting are in one function that main calls, and main does not repeat the search"
+    - weight: 6
+      description: "Step 3: main calls the function with several array sizes"
+      preemerging: "The function is called once with one array size"
+      beginning: "The function is called two or three times by copy and paste"
+      progressing: "The function is called in a loop but with sizes that do not show a trend (for example, all similar)"
+      proficient: "main uses a loop to call the function with several increasing array sizes and prints the size and iteration count for each"
+    - weight: 8
+      description: "Step 3: plot of iterations against array size"
+      preemerging: "No plot is provided"
+      beginning: "A plot is provided but the axes are swapped, unlabeled or missing the data"
+      progressing: "A line graph of iterations (y) against array size (x) is provided with a missing label or title"
+      proficient: "A line graph in the submission shows array size on the x-axis and iteration count on the y-axis, with labeled axes and the data from your runs"
+    - weight: 8
+      description: "Step 4: unit tests"
+      preemerging: "There are no unit tests"
+      beginning: "Trivial tests are present (for example, one array)"
+      progressing: "Tests cover typical arrays but not boundary cases (smallest first, smallest last, one element, duplicates)"
+      proficient: "JUnit tests cover the search and removal for typical arrays and boundary cases (smallest first, smallest last, duplicates, one element), and all pass"
+    - weight: 13
+      description: "README answers to the written questions"
+      preemerging: "The README has no answers to the bolded or listed questions"
+      beginning: "The README answers fewer than half of the questions, or the answers are one-word guesses; questions: smallest value and index for 7, 8, 4, 2, 6, 5 and for 0, 8, 4, 2, 6, 5 with the comparisons and tracked values, why the return is at the end, the first index and value of the ArrayList, and what you notice about the shape and direction of the plot"
+      progressing: "The README answers most of the questions with correct reasoning, but one is missing or incomplete; questions: smallest value and index for 7, 8, 4, 2, 6, 5 and for 0, 8, 4, 2, 6, 5 with the comparisons and tracked values, why the return is at the end, the first index and value of the ArrayList, and what you notice about the shape and direction of the plot"
+      proficient: "The README answers every question correctly in full sentences that show your reasoning; questions: smallest value and index for 7, 8, 4, 2, 6, 5 and for 0, 8, 4, 2, 6, 5 with the comparisons and tracked values, why the return is at the end, the first index and value of the ArrayList, and what you notice about the shape and direction of the plot"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted 6 or more days after the due date (after the 10 day window closed), or never submitted"
+      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)"
+      progressing: "Submitted 1 to 2 days after the due date (10 to 20 percent late penalty)"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "The submission is in the wrong place or format (for example, a project folder, a screenshot, or a link instead of an exported ZIP) and cannot be opened"
+      beginning: "The submission is in the right place but is not the exported project ZIP, or more than one conflicting submission was made"
+      progressing: "The exported project ZIP was submitted once in the right place, with one minor issue (for example, it was exported before the README was saved, or the ZIP has a different name than the project)"
+      proficient: "One exported project ZIP was submitted in the right place, it opens without errors, and it contains the saved README"
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Two or more required files are missing (for example, no README and no source file)"
+      beginning: "One required file is missing, or a file is present but empty or does not open; expected: the exported project ZIP, the .java source and test files, the plot (for example, the Excel file or an image of the graph) and the saved README"
+      progressing: "Every required file is present and opens, but one is incomplete (for example, a README that stops partway); expected: the exported project ZIP, the .java source and test files, the plot (for example, the Excel file or an image of the graph) and the saved README"
+      proficient: "Every required file is present, complete and opens; expected: the exported project ZIP, the .java source and test files, the plot (for example, the Excel file or an image of the graph) and the saved README"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The ZIP is mostly extra material (build output, compiled files, or several old copies of the project)"
+      beginning: "The ZIP contains a large amount of extra material (for example, a build or dist folder, or several copies of the project)"
+      progressing: "The ZIP contains one or two stray items (for example, a compiled .class file, IDE settings folder, or OS file such as .DS_Store)"
+      proficient: "The ZIP contains only the project source, the assignment files and the README, with no build output, compiled files, IDE or OS junk, or duplicate copies"
+    - weight: 3
+      description: "Organization and formatting"
+      preemerging: "Code is not indented or spaced consistently, and the project layout is hard to follow"
+      beginning: "Indentation or spacing is inconsistent in several places, or the code is not in a logical order"
+      progressing: "Indentation and spacing are consistent with a few isolated slips, and the project layout is logical"
+      proficient: "Indentation and spacing are consistent throughout, blocks are in a logical order, and the project layout is clear"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Most names do not follow the course Style Guide (for example, single-letter variable names, or names that do not describe what they hold)"
+      beginning: "Several names break the Style Guide, or required names given on this page are not used; the function name generateRandomArray is spelled exactly as given"
+      progressing: "Names follow the Style Guide and the required names from this page, with one or two exceptions"
+      proficient: "Every class, function and variable name follows the Style Guide (camelCase, descriptive), and every name this page requires is spelled exactly as given; the function name generateRandomArray is spelled exactly as given"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "There is no README and no comments or Javadoc"
+      beginning: "A README or comments are present but thin: the README does not say how to run the program, or comments only restate the code"
+      progressing: "The README and comments cover most of what is needed, with one gap (for example, a function without a Javadoc comment, or no instructions for running)"
+      proficient: "The README describes what you did, how you did it and how to run the program, and every function has a Javadoc comment with its parameters and return value"
   readings:
     - rtitle: "ArrayList Activity"
       rlink: "../Activities/ArrayList"  
@@ -121,4 +181,4 @@ When you're done, write a README for your project, and save all your files, befo
 
 ### Exporting your Project for Submission
 
-Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  **Be sure to save your README file before exporting the project, so that your work is included in the submission!**
+Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  **Be sure to save your README file before exporting the project, so that your work is included in the submission!**

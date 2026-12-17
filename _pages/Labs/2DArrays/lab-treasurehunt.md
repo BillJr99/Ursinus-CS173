@@ -10,36 +10,102 @@ info:
   goals:
     - To represent and manipulate a grid of values in a 2D array
   rubric:
-    - weight: 60
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
+    - weight: 6
+      description: "Part 1: board.txt holds a grid of 1s and 0s"
+      preemerging: "No board file is included"
+      beginning: "The file exists but is not a grid of 0 and 1 values, or is not named board.txt"
+      progressing: "The file is a grid of 0 and 1 values, but rows have uneven length or the grid is only a few cells"
+      proficient: "board.txt in the project is a grid of space-separated 0s and 1s with the same number of values on every row (for example, 8 by 8)"
+    - weight: 14
+      description: "Step 2: read the file into a 2D array"
+      preemerging: "The file is not read"
+      beginning: "The file is read but the values are not stored in a 2D array"
+      progressing: "Values are stored in a 2D array but the shape is wrong or parseInt is missing for one case"
+      proficient: "A while loop reads each line, split breaks it into values, Integer.parseInt converts them, and they fill a 2D array of the correct shape"
+    - weight: 6
+      description: "Step 3: prompt for x and y and do not show the board"
+      preemerging: "The user is never asked for a position"
+      beginning: "The user is asked for a position, but the board contents are shown"
+      progressing: "The user is asked and the board is hidden, but positions outside the board crash the program"
+      proficient: "The user is asked for x and y each turn, the treasure board stays hidden, and out-of-range positions are handled"
+    - weight: 7
+      description: "Scoreboard array"
+      preemerging: "No scoreboard array is used"
+      beginning: "A scoreboard exists but has a different shape from the board"
+      progressing: "The scoreboard has the same shape as the board, but is not initialized to -1"
+      proficient: "A second 2D int array with the same shape as the board starts at -1 for unknown squares and is updated as squares are uncovered"
+    - weight: 14
+      description: "Print the grid: star, count, or X"
+      preemerging: "No grid is printed"
+      beginning: "The grid is printed, but with the board contents or all stars"
+      progressing: "The grid prints stars and counts, but X is missing or wrong for treasure"
+      proficient: "After each turn the grid shows * for unknown, the adjacent-treasure count (0 to 8) for uncovered blanks, and X for an uncovered treasure"
     - weight: 10
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
-    - weight: 10
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
-    - weight: 10
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+      description: "Count adjacent treasures"
+      preemerging: "Counts are not computed"
+      beginning: "Counts are computed in only one direction, or are wrong for most squares"
+      progressing: "Counts are right for interior squares but crash or are wrong on edges or corners"
+      proficient: "Counts include all 8 neighbors and are right for interior, edge and corner squares without going out of bounds"
+    - weight: 7
+      description: "Scoring: 100 for treasure, 1 for blank"
+      preemerging: "No score is kept"
+      beginning: "A score is kept but the values are wrong"
+      progressing: "Score values are right but the score is not shown or is not reset between games"
+      proficient: "Uncovering a treasure adds 100, a blank adds 1, and the final score is printed"
+    - weight: 7
+      description: "Game ends when only treasure squares remain"
+      preemerging: "The game never ends or ends after one turn"
+      beginning: "The game ends, but not at the right time (for example, ends when treasure is hit)"
+      progressing: "A function checks for unexplored non-treasure squares, but returns the wrong value in one case"
+      proficient: "A boolean function checks the board and scoreboard for any unexplored non-treasure square, and the loop ends when only treasure remains"
+    - weight: 4
+      description: "README answers to the written questions"
+      preemerging: "The README has no answers to the bolded or listed questions"
+      beginning: "The README answers fewer than half of the questions, or the answers are one-word guesses; questions: which additional functions you would write"
+      progressing: "The README answers most of the questions with correct reasoning, but one is missing or incomplete; questions: which additional functions you would write"
+      proficient: "The README answers every question correctly in full sentences that show your reasoning; questions: which additional functions you would write"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted 6 or more days after the due date (after the 10 day window closed), or never submitted"
+      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)"
+      progressing: "Submitted 1 to 2 days after the due date (10 to 20 percent late penalty)"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "The submission is in the wrong place or format (for example, a project folder, a screenshot, or a link instead of an exported ZIP) and cannot be opened"
+      beginning: "The submission is in the right place but is not the exported project ZIP, or more than one conflicting submission was made"
+      progressing: "The exported project ZIP was submitted once in the right place, with one minor issue (for example, it was exported before the README was saved, or the ZIP has a different name than the project)"
+      proficient: "One exported project ZIP was submitted in the right place, it opens without errors, and it contains the saved README"
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Two or more required files are missing (for example, no README and no source file)"
+      beginning: "One required file is missing, or a file is present but empty or does not open; expected: the exported project ZIP, the .java source file(s), board.txt and the saved README"
+      progressing: "Every required file is present and opens, but one is incomplete (for example, a README that stops partway); expected: the exported project ZIP, the .java source file(s), board.txt and the saved README"
+      proficient: "Every required file is present, complete and opens; expected: the exported project ZIP, the .java source file(s), board.txt and the saved README"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The ZIP is mostly extra material (build output, compiled files, or several old copies of the project)"
+      beginning: "The ZIP contains a large amount of extra material (for example, a build or dist folder, or several copies of the project)"
+      progressing: "The ZIP contains one or two stray items (for example, a compiled .class file, IDE settings folder, or OS file such as .DS_Store)"
+      proficient: "The ZIP contains only the project source, the assignment files and the README, with no build output, compiled files, IDE or OS junk, or duplicate copies"
+    - weight: 3
+      description: "Organization and formatting"
+      preemerging: "Code is not indented or spaced consistently, and the project layout is hard to follow"
+      beginning: "Indentation or spacing is inconsistent in several places, or the code is not in a logical order"
+      progressing: "Indentation and spacing are consistent with a few isolated slips, and the project layout is logical"
+      proficient: "Indentation and spacing are consistent throughout, blocks are in a logical order, and the project layout is clear"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Most names do not follow the course Style Guide (for example, single-letter variable names, or names that do not describe what they hold)"
+      beginning: "Several names break the Style Guide, or required names given on this page are not used; the board file is named board.txt as the lab says"
+      progressing: "Names follow the Style Guide and the required names from this page, with one or two exceptions"
+      proficient: "Every class, function and variable name follows the Style Guide (camelCase, descriptive), and every name this page requires is spelled exactly as given; the board file is named board.txt as the lab says"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "There is no README and no comments or Javadoc"
+      beginning: "A README or comments are present but thin: the README does not say how to run the program, or comments only restate the code"
+      progressing: "The README and comments cover most of what is needed, with one gap (for example, a function without a Javadoc comment, or no instructions for running)"
+      proficient: "The README describes what you did, how you did it and how to run the program, and every function has a Javadoc comment with its parameters and return value"
   readings:
     - rtitle: "Arrays Activity"
       rlink: "../Activities/Arrays"     

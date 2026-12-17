@@ -10,42 +10,90 @@ info:
   goals:
     - "To manipulate <code>String</code> variables"
   rubric:
-    - weight: 40
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 20
-      description: Test Cases
-      preemerging: Testing was performed outside of the unit test framework, or not performed at all
-      beginning: Trivial test cases are provided in a unit test framework
-      progressing: Test cases that cover some, but not all, boundary cases and branches of the program are provided
-      proficient: Test cases that cover all boundary cases and branches of the program are provided
+    - weight: 14
+      description: "Step 1: Choose a secret 5-letter word from the dictionary file"
+      preemerging: "No secret word is chosen, or the dictionary file is not read"
+      beginning: "A word is chosen but it is not read from the dictionary file, or words that are not 5 letters can be chosen"
+      progressing: "The dictionary file is read one line at a time and a 5-letter word is chosen, but the random selection or the fallback to a 5-letter word at the end of the file is missing"
+      proficient: "The dictionary file is read one line at a time, each exactly-5-letter word is selected with a random probability, a 5-letter word seen earlier is returned if none was selected, and the secret is converted to upper case"
+    - weight: 16
+      description: "Step 2: checkGuess compares a guess to the secret word"
+      preemerging: "checkGuess is missing or does not compile"
+      beginning: "checkGuess exists but shows the wrong marks for most letters, or ignores letter position"
+      progressing: "checkGuess is right for most inputs but gets one case wrong (for example, a repeated letter or a lower-case guess)"
+      proficient: "checkGuess takes the guess and secret Strings and returns a String with the correct letter in upper case for the right position, the letter in lower case for a letter elsewhere in the word, and * for a missing letter (guess SIREN against SAUCE gives S**e*)"
+    - weight: 5
+      description: "checkGuess result tells whether the player won"
+      preemerging: "No win result is produced"
+      beginning: "A win is reported but not computed from the guess"
+      progressing: "The win is computed, but it returns true for a near match or false for an exact match in one case"
+      proficient: "The win is true only when all 5 letters are in the correct position, and false otherwise"
     - weight: 10
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
-    - weight: 10
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
-    - weight: 10
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions 
+      description: "Step 3: main loop allows up to 5 guesses"
+      preemerging: "main does not loop or does not ask for guesses"
+      beginning: "main asks for one guess only, or loops forever"
+      progressing: "main loops for guesses and prints asterisks first, but does not stop at 5 guesses or does not exit early on a win"
+      proficient: "main prints five asterisks, lets the player guess up to 5 times, tells the player when they win, and exits the loop early on a win"
+    - weight: 6
+      description: "Game settings are variables or parameters"
+      preemerging: "The number of guesses, the word length and the selection probability are typed in several places as plain numbers"
+      beginning: "One of the three settings is a variable and the others are typed in place"
+      progressing: "Two of the three settings are variables or parameters"
+      proficient: "The number of guesses, the word length and the selection probability are each a variable or function parameter, so changing one value changes the whole program"
+    - weight: 16
+      description: "Part 2: JUnit tests for all non-main functions"
+      preemerging: "There are no unit tests, or tests were run only by printing in main"
+      beginning: "Trivial tests are in a unit test framework, for example one test for one function"
+      progressing: "Tests cover most functions and some boundary cases, but not all branches (for example, no test for a missing letter or a repeated letter)"
+      proficient: "Every non-main function has JUnit tests covering all boundary cases and branches (all correct, none correct, wrong position, repeated letters), and all tests pass"
+    - weight: 8
+      description: "README answers to the written questions"
+      preemerging: "The README has no answers to the bolded or listed questions"
+      beginning: "The README answers fewer than half of the questions, or the answers are one-word guesses; questions: which functions you will write and the order main calls them, and which String functions help"
+      progressing: "The README answers most of the questions with correct reasoning, but one is missing or incomplete; questions: which functions you will write and the order main calls them, and which String functions help"
+      proficient: "The README answers every question correctly in full sentences that show your reasoning; questions: which functions you will write and the order main calls them, and which String functions help"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted 6 or more days after the due date (after the 10 day window closed), or never submitted"
+      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)"
+      progressing: "Submitted 1 to 2 days after the due date (10 to 20 percent late penalty)"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "The submission is in the wrong place or format (for example, a project folder, a screenshot, or a link instead of an exported ZIP) and cannot be opened"
+      beginning: "The submission is in the right place but is not the exported project ZIP, or more than one conflicting submission was made"
+      progressing: "The exported project ZIP was submitted once in the right place, with one minor issue (for example, it was exported before the README was saved, or the ZIP has a different name than the project)"
+      proficient: "One exported project ZIP was submitted in the right place, it opens without errors, and it contains the saved README"
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Two or more required files are missing (for example, no README and no source file)"
+      beginning: "One required file is missing, or a file is present but empty or does not open; expected: the exported project ZIP, the .java source and test files, the dictionary file as the lab directs, and the saved README"
+      progressing: "Every required file is present and opens, but one is incomplete (for example, a README that stops partway); expected: the exported project ZIP, the .java source and test files, the dictionary file as the lab directs, and the saved README"
+      proficient: "Every required file is present, complete and opens; expected: the exported project ZIP, the .java source and test files, the dictionary file as the lab directs, and the saved README"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The ZIP is mostly extra material (build output, compiled files, or several old copies of the project)"
+      beginning: "The ZIP contains a large amount of extra material (for example, a build or dist folder, or several copies of the project)"
+      progressing: "The ZIP contains one or two stray items (for example, a compiled .class file, IDE settings folder, or OS file such as .DS_Store)"
+      proficient: "The ZIP contains only the project source, the assignment files and the README, with no build output, compiled files, IDE or OS junk, or duplicate copies"
+    - weight: 3
+      description: "Organization and formatting"
+      preemerging: "Code is not indented or spaced consistently, and the project layout is hard to follow"
+      beginning: "Indentation or spacing is inconsistent in several places, or the code is not in a logical order"
+      progressing: "Indentation and spacing are consistent with a few isolated slips, and the project layout is logical"
+      proficient: "Indentation and spacing are consistent throughout, blocks are in a logical order, and the project layout is clear"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Most names do not follow the course Style Guide (for example, single-letter variable names, or names that do not describe what they hold)"
+      beginning: "Several names break the Style Guide, or required names given on this page are not used; the function name checkGuess is spelled exactly as given"
+      progressing: "Names follow the Style Guide and the required names from this page, with one or two exceptions"
+      proficient: "Every class, function and variable name follows the Style Guide (camelCase, descriptive), and every name this page requires is spelled exactly as given; the function name checkGuess is spelled exactly as given"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "There is no README and no comments or Javadoc"
+      beginning: "A README or comments are present but thin: the README does not say how to run the program, or comments only restate the code"
+      progressing: "The README and comments cover most of what is needed, with one gap (for example, a function without a Javadoc comment, or no instructions for running)"
+      proficient: "The README describes what you did, how you did it and how to run the program, and every function has a Javadoc comment with its parameters and return value"
   readings:
     - rtitle: "File I/O Activity and Examples"
       rlink: "../Activities/FileIO"   

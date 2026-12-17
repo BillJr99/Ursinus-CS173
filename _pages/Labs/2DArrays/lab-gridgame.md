@@ -10,36 +10,108 @@ info:
   goals:
     - To represent and manipulate a grid of values in a 2D array
   rubric:
-    - weight: 60
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
+    - weight: 7
+      description: "Prompt for N and build an N by N board"
+      preemerging: "The board size is fixed or no board is built"
+      beginning: "The board size is asked but the board is not square or not N by N"
+      progressing: "The board is N by N but empty squares are not set to 0"
+      proficient: "The user types N, and an N by N int[][] is built with every empty square equal to 0"
     - weight: 10
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
+      description: "Piece placement: back two rows for player one, front two rows for player two"
+      preemerging: "Pieces are not placed"
+      beginning: "Pieces are placed on the wrong rows or without prompts"
+      progressing: "Pieces are placed on the right rows, but one rule is missed (for example, a value above the points remaining is accepted)"
+      proficient: "Player one fills the back two rows and player two the front two rows with values the player enters, a value above the points remaining is refused, and placement stops when the player reaches their total"
+    - weight: 6
+      description: "Pieces belong to a player"
+      preemerging: "Players cannot be told apart"
+      beginning: "Ownership is stored but is not used"
+      progressing: "Ownership is used for moves, but the true value of a piece is wrong in some case"
+      proficient: "Ownership is stored (for example, negative numbers or adding 10), and it is removed when reading a piece's true value"
+    - weight: 8
+      description: "Turns: row, column and direction"
+      preemerging: "There are no turns"
+      beginning: "Only one player moves, or the program asks for a row and column but no direction"
+      progressing: "Players alternate and give row, column and direction, but invalid input crashes the program"
+      proficient: "Players alternate, each giving the row, column and direction of the piece to move, and the program checks the piece belongs to that player"
     - weight: 10
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
+      description: "Move rules: one square in any direction"
+      preemerging: "Pieces do not move"
+      beginning: "Pieces move but not one square at a time, or not diagonally"
+      progressing: "Moves work, but a move off the board or onto your own piece is allowed"
+      proficient: "A piece moves one square in any of the 8 directions, only onto an empty square or an opposing piece, and a move off the board is refused"
     - weight: 10
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+      description: "Opposing pieces: the smaller piece is discarded and the stronger value becomes the sum"
+      preemerging: "Two pieces can occupy the same square or nothing happens"
+      beginning: "One piece is removed, but the choice of piece is wrong"
+      progressing: "The smaller piece is removed and the stronger piece gains the sum, but a tie is not handled"
+      proficient: "When a piece moves onto an opposing piece, the smaller one is removed, the stronger one becomes the sum of both values (for example, 8 onto 6 gives 14), and ties are handled"
+    - weight: 7
+      description: "printBoard after every turn"
+      preemerging: "The board is never printed"
+      beginning: "The board is printed as an array reference or in one line"
+      progressing: "The board is printed as a grid but not after every turn"
+      proficient: "printBoard prints each element of the board with a loop as a grid after every turn"
+    - weight: 11
+      description: "Read the board from gameboard.txt"
+      preemerging: "The board is only entered by hand"
+      beginning: "A file is read, but the file name is fixed or the values are not split"
+      progressing: "The user is prompted for the file name and the file is read, but one row or column is wrong"
+      proficient: "The program prompts for the file name, reads gameboard.txt one line at a time with split and parseInt, and builds the same board as typed entry"
+    - weight: 3
+      description: "Helper functions (readBoard, printBoard, move)"
+      preemerging: "All code is in main"
+      beginning: "There is one helper only"
+      progressing: "Helpers exist but one has the wrong parameters or return value"
+      proficient: "readBoard returns an int[][], printBoard takes the board, and move takes the board, a position and a direction and returns the updated board"
+    - weight: 3
+      description: "README answers to the written questions"
+      preemerging: "The README has no answers to the bolded or listed questions"
+      beginning: "The README answers fewer than half of the questions, or the answers are one-word guesses; questions: which additional functions you would write"
+      progressing: "The README answers most of the questions with correct reasoning, but one is missing or incomplete; questions: which additional functions you would write"
+      proficient: "The README answers every question correctly in full sentences that show your reasoning; questions: which additional functions you would write"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted 6 or more days after the due date (after the 10 day window closed), or never submitted"
+      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)"
+      progressing: "Submitted 1 to 2 days after the due date (10 to 20 percent late penalty)"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "The submission is in the wrong place or format (for example, a project folder, a screenshot, or a link instead of an exported ZIP) and cannot be opened"
+      beginning: "The submission is in the right place but is not the exported project ZIP, or more than one conflicting submission was made"
+      progressing: "The exported project ZIP was submitted once in the right place, with one minor issue (for example, it was exported before the README was saved, or the ZIP has a different name than the project)"
+      proficient: "One exported project ZIP was submitted in the right place, it opens without errors, and it contains the saved README"
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Two or more required files are missing (for example, no README and no source file)"
+      beginning: "One required file is missing, or a file is present but empty or does not open; expected: the exported project ZIP, the .java source file(s), the sample gameboard.txt and the saved README"
+      progressing: "Every required file is present and opens, but one is incomplete (for example, a README that stops partway); expected: the exported project ZIP, the .java source file(s), the sample gameboard.txt and the saved README"
+      proficient: "Every required file is present, complete and opens; expected: the exported project ZIP, the .java source file(s), the sample gameboard.txt and the saved README"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The ZIP is mostly extra material (build output, compiled files, or several old copies of the project)"
+      beginning: "The ZIP contains a large amount of extra material (for example, a build or dist folder, or several copies of the project)"
+      progressing: "The ZIP contains one or two stray items (for example, a compiled .class file, IDE settings folder, or OS file such as .DS_Store)"
+      proficient: "The ZIP contains only the project source, the assignment files and the README, with no build output, compiled files, IDE or OS junk, or duplicate copies"
+    - weight: 3
+      description: "Organization and formatting"
+      preemerging: "Code is not indented or spaced consistently, and the project layout is hard to follow"
+      beginning: "Indentation or spacing is inconsistent in several places, or the code is not in a logical order"
+      progressing: "Indentation and spacing are consistent with a few isolated slips, and the project layout is logical"
+      proficient: "Indentation and spacing are consistent throughout, blocks are in a logical order, and the project layout is clear"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Most names do not follow the course Style Guide (for example, single-letter variable names, or names that do not describe what they hold)"
+      beginning: "Several names break the Style Guide, or required names given on this page are not used; the file gameboard.txt and the function names readBoard, printBoard and move are spelled exactly as given"
+      progressing: "Names follow the Style Guide and the required names from this page, with one or two exceptions"
+      proficient: "Every class, function and variable name follows the Style Guide (camelCase, descriptive), and every name this page requires is spelled exactly as given; the file gameboard.txt and the function names readBoard, printBoard and move are spelled exactly as given"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "There is no README and no comments or Javadoc"
+      beginning: "A README or comments are present but thin: the README does not say how to run the program, or comments only restate the code"
+      progressing: "The README and comments cover most of what is needed, with one gap (for example, a function without a Javadoc comment, or no instructions for running)"
+      proficient: "The README describes what you did, how you did it and how to run the program, and every function has a Javadoc comment with its parameters and return value"
   readings:
     - rtitle: "Arrays Activity"
       rlink: "../Activities/Arrays"     

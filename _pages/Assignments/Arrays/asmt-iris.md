@@ -21,43 +21,137 @@ info:
         three: "A clear plan: the steps, the data you need, and how you will check it works."
       - description: "Working start"
         one: "Little or no code runs yet."
-        two: "Part of the program runs, or it runs only on the simplest case."
-        three: "The core of the program runs on a simple case, and you can show it."
+        two: "Part of the program runs, for example the file is opened, but the rows are not yet split into values."
+        three: "The file is read, blank lines are skipped, and rows are split into tokens on a simple case, and you can show it."
       - description: "Questions for feedback"
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Not submitted by the first-draft due date."
+        two: "Submitted late, after the due date but before the final deadline."
+        three: "Submitted by the first-draft due date."
+      - description: "Documentation"
+        one: "No comments and no README or notes."
+        two: "Some comments or a short README, but not both, or they do not say how to run it."
+        three: "Functions have Javadoc comments and a short README says what works so far and how to run it."
+      - description: "Files and organization"
+        one: "Most of what the directions ask for is missing (the source code and a short README)."
+        two: "Most files are present but the layout is messy, or there is build output or an old copy mixed in."
+        three: "The files the directions ask for are present (the source code and a short README), neatly laid out, with nothing extra."
+      - description: "Naming"
+        one: "Names are meaningless throughout."
+        two: "Some names follow the Style Guide and some do not."
+        three: "Functions, variables and files follow the Style Guide and the directions."
   rubric:
-    - weight: 54
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
+    - weight: 8
+      description: "Step 1: Reading the CSV file"
+      preemerging: "The program does not compile or cannot open iris.data, so no rows are read."
+      beginning: "The file opens but only some lines are read, or the path is not data/iris.data, so it fails on another machine."
+      progressing: "A readCSV function reads every line of data/iris.data into an ArrayList, with one small flaw, such as the file not being closed."
+      proficient: "A readCSV function takes the filePath (\"data/iris.data\"), reads every line with a Scanner into an ArrayList, and the lines print correctly as a test."
+    - weight: 4
+      description: "Skipping blank lines"
+      preemerging: "Blank lines at the end of the file crash the program."
+      beginning: "Blank lines are skipped in some cases but still cause an error or a bogus row."
+      progressing: "Blank lines are skipped using strip() and length(), but a line of only spaces is mishandled."
+      proficient: "Blank lines, including ones with only spaces, are skipped using strip() and length(), and no empty row reaches the later steps."
+    - weight: 7
+      description: "Step 2: Tokenizing each row"
+      preemerging: "Rows are not split into tokens, or are split on the wrong delimiter."
+      beginning: "Rows are split with split(\",\") but the values are used as Strings, or the wrong column index is used for some values."
+      progressing: "Each row is split and the four measurements are converted with Double.parseDouble, but the species is mishandled in one case (for example, a wrong index or a comparison with ==)."
+      proficient: "A commaSeparate function splits each line, the four measurements are converted with Double.parseDouble, the species stays a String compared with equals, and the README states the index of each column."
     - weight: 9
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
-    - weight: 9
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
-    - weight: 9
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 9
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+      description: "Step 2: Twelve arrays by species and column"
+      preemerging: "No per-species arrays exist; all values are mixed together."
+      beginning: "Some of the 12 arrays exist (sepal or petal only, or one species missing), or values land in the wrong array."
+      progressing: "All 12 arrays exist and are filled by species and column, but with one swapped or missing column or a hard-coded size."
+      proficient: "All 12 arrays (sepal length, sepal width, petal length and petal width, for each of setosa, versicolor and virginica) hold exactly the right values, sized by the data and not by a hard-coded count."
+    - weight: 8
+      description: "Step 3: Mean function and the 12 means"
+      preemerging: "There is no mean function, or its result is wrong for a simple array."
+      beginning: "A mean function exists but is wrong in some cases (for example, integer division or an off-by-one in the loop), or it is called only a few times."
+      progressing: "A correct mean function is called on the 12 arrays, but with copy-pasted calls or one wrong array."
+      proficient: "One correct mean function (sum divided by n) is called 12 times, in a loop over the arrays or an equivalent, and the 12 means are printed."
+    - weight: 7
+      description: "Step 4: Euclidean distance function"
+      preemerging: "There is no distance function, or it does not take a square root of summed squares."
+      beginning: "A distance function exists but uses the wrong formula, drops a feature, or takes the wrong parameters."
+      progressing: "The distance function is correct for four features but is called with one wrong mean or argument order."
+      proficient: "One function takes the unknown flower's four measurements and one species' four means and returns the Euclidean distance correctly, and it is reused for all three species."
+    - weight: 8
+      description: "Step 4: Classifying a new flower"
+      preemerging: "The program never prints a classification."
+      beginning: "Distances are printed for fewer than three species, or the prediction is not the smallest distance."
+      progressing: "All three distances are printed and the smallest is chosen, but the flower values are hard-coded, or the choice fails on an edge case."
+      proficient: "The unknown flower's values are read in, all three distances are printed, and the species with the smallest distance is printed as the prediction, correctly for flowers near each species."
+    - weight: 4
+      description: "Testing with several inputs"
+      preemerging: "No evidence the program was run on more than one input."
+      beginning: "One or two inputs were tried and the results are not described."
+      progressing: "Several inputs were tried, including one near each species, but no result is written down."
+      proficient: "Several inputs, including one near each species and a borderline flower, were tried, and the results are described in the README."
+    - weight: 6
+      description: "Written questions answered in the README"
+      preemerging: "The questions on this page (paper averaging, functions, classes, column indexes) are not answered."
+      beginning: "Fewer than half of the bolded and paper questions are answered, or answers are one word."
+      progressing: "Nearly all questions are answered, with one missing or incorrect (for example, the average sepal length of the Virginica rows)."
+      proficient: "Every bolded question and every paper question is answered correctly and in your own words."
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days after the due date, so most of the late penalty applies, or the deliverable had already closed."
+      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)."
+      progressing: "Submitted 1 to 2 days after the due date (10 or 20 percent late penalty)."
+      proficient: "Submitted by the due date, with the final version you meant to hand in."
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Submitted in the wrong place or in a format that cannot be opened (a ZIP export of your project from the IDE, with your README saved before exporting), or no submission can be found."
+      beginning: "Submitted in the right place, but more than one thing is wrong, such as the wrong file type, several competing submissions, or a file that does not open."
+      progressing: "Submitted as directed (a ZIP export of your project from the IDE, with your README saved before exporting) with one small slip, such as an extra duplicate submission or one file that needed a second try."
+      proficient: "Submitted once, in the right place and format (a ZIP export of your project from the IDE, with your README saved before exporting), and everything opens without any trouble."
+    - weight: 4
+      description: "Code documentation"
+      preemerging: "Almost no comments, and functions have no Javadoc comments."
+      beginning: "Javadoc style comments appear on some functions only, or comments only repeat the code line by line."
+      progressing: "Javadoc style comments appear on every function, but non-trivial steps inside functions are not explained."
+      proficient: "Javadoc style comments appear on every function (purpose, parameters, return value), and comments explain each non-trivial step."
+    - weight: 3
+      description: "README documentation"
+      preemerging: "The README is missing or blank."
+      beginning: "The README exists but is thin: it does not say what the program does or how to use the program, including anything you type in."
+      progressing: "The README describes what you did and how, and how to use the program, including anything you type in, with one gap such as a missing explanation of a function."
+      proficient: "The README describes what you did, how you did it, and how to use the program, including anything you type in, so a classmate could run your program from the README alone."
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Most required items are missing (the source code, the README, and the data/iris.data file the program reads)."
+      beginning: "Two or more required items are missing or will not open."
+      progressing: "One required item is missing or does not open."
+      proficient: "Every required item is present and opens: the source code, the README, and the data/iris.data file the program reads."
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission is mostly clutter: build output, compiled files, IDE or OS files, old copies, or other people's work."
+      beginning: "Several unneeded items are included, such as build or dist folders, class files, IDE settings, or duplicate copies of the project."
+      progressing: "One or two small unneeded items are included, such as a single stray file or an old copy of one source file."
+      proficient: "Only the required items are included: no build output, compiled files, IDE or OS files, duplicate or old copies, or secrets."
+    - weight: 3
+      description: "Organization"
+      preemerging: "Files are scattered with no structure, and code is hard to follow because of inconsistent indentation and spacing."
+      beginning: "Structure is partly there (source code in the project source folder and data in a data subdirectory), but indentation or spacing is inconsistent in many places, or related items are in unrelated places."
+      progressing: "Structure follows the directions (source code in the project source folder and data in a data subdirectory) and code is indented and spaced consistently, with a few isolated slips."
+      proficient: "Structure follows the directions (source code in the project source folder and data in a data subdirectory); indentation, spacing and ordering of code are appropriate and consistent throughout."
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names are missing or meaningless (for example, single letters or default names such as Main2) throughout."
+      beginning: "Many names break the directions or the Style Guide (function, variable and class names such as readCSV and commaSeparate), or capitalization is inconsistent."
+      progressing: "Names follow the directions and the Style Guide (function, variable and class names such as readCSV and commaSeparate) with a few weak or inconsistent names."
+      proficient: "Every name follows the directions and the Style Guide (function, variable and class names such as readCSV and commaSeparate), is consistently capitalized, and says what the thing is or does."
+    - weight: 3
+      description: "Code quality"
+      preemerging: "Prior code quality feedback and Style Guide standards are not reflected in the submitted code to a great extent."
+      beginning: "Code conforms to several standards in the course Style Guide, and some progress from prior feedback is visible."
+      progressing: "Code conforms to the Style Guide to a great extent, with a few identified areas of improvement (for example, more than one return in a function)."
+      proficient: "Code substantially conforms to the Style Guide: one return per function, no repeated pasted code, and prior feedback is addressed."
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."

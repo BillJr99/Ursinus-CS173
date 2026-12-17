@@ -10,36 +10,90 @@ info:
   goals:
     - To use arrays to store collections of values
   rubric:
-    - weight: 60
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
+    - weight: 8
+      description: "Grade values stored in arrays by syllabus component"
+      preemerging: "No grade values are stored, or they are stored in separate unrelated variables"
+      beginning: "Grades are in arrays for only one component, or the components do not match the syllabus grade breakdown"
+      progressing: "Grades are in arrays for each component, but one component from the syllabus grade breakdown is missing or mislabeled"
+      proficient: "Each syllabus component (for example, labs and assignments) has its own pre-initialized double[] of grades, matching the syllabus grade breakdown"
+    - weight: 14
+      description: "Function computeEqualAverage accepts a double[] and returns the equal-weighted average"
+      preemerging: "The function is missing or does not compile"
+      beginning: "The function exists but does not take a double[] or does not return a double, or returns a wrong value on simple input such as {90, 100, 80}"
+      progressing: "The function returns the right average on the sample arrays but depends on the array having exactly three items"
+      proficient: "The function takes a double[], returns a double, and gives 90.0 for {90, 100, 80} and the right average for arrays of any length"
     - weight: 10
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
+      description: "Averages collected in an array of course averages"
+      preemerging: "The equal averages are not collected in an array"
+      beginning: "The averages are printed or stored in separate variables, not in an array"
+      progressing: "The averages array is filled by calls to computeEqualAverage but is sized or indexed incorrectly for one entry"
+      proficient: "A double[] for the course averages is created with one slot per component, and each slot holds the result of a call to computeEqualAverage"
+    - weight: 14
+      description: "Function computeWeightedAverage accepts the averages array and a weights array"
+      preemerging: "The function is missing or does not compile"
+      beginning: "The function exists but takes the wrong parameters, or ignores the weights"
+      progressing: "The function multiplies each average by its weight and sums them, with a minor error (for example, mismatched indexes or weights not as fractions)"
+      proficient: "The function takes the averages array and the weights array, returns the sum of weight times average as a double, and gives the right value on a hand-checked example"
     - weight: 10
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
+      description: "Weights array and final grade printed"
+      preemerging: "No weights array is used and no final grade is printed"
+      beginning: "A final grade is printed but the weights do not follow the syllabus grading table"
+      progressing: "The final grade is printed with weights from the syllabus, but the weights do not sum to 100 percent or the output is unlabeled"
+      proficient: "The weights array uses the syllabus grading weights (summing to 1.0), and the program prints a clearly labeled final grade"
+    - weight: 9
+      description: "Works for any number of grades"
+      preemerging: "The program only works on one hard-coded input"
+      beginning: "The code uses a fixed count (such as dividing by 3) that breaks when a grade is added"
+      progressing: "Loops use the array length for the averages but one place still uses a fixed count"
+      proficient: "No fixed counts remain: every loop and divisor uses the array length, so adding or removing a grade still gives the right answer"
     - weight: 10
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+      description: "Program tested with several inputs"
+      preemerging: "No evidence of testing"
+      beginning: "The program was run once, and the README does not describe testing"
+      progressing: "The README describes tests with two inputs but does not say what was expected"
+      proficient: "The README describes several different inputs (including different array lengths), the expected answer for each and the result you saw"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted 6 or more days after the due date (after the 10 day window closed), or never submitted"
+      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)"
+      progressing: "Submitted 1 to 2 days after the due date (10 to 20 percent late penalty)"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "The submission is in the wrong place or format (for example, a project folder, a screenshot, or a link instead of an exported ZIP) and cannot be opened"
+      beginning: "The submission is in the right place but is not the exported project ZIP, or more than one conflicting submission was made"
+      progressing: "The exported project ZIP was submitted once in the right place, with one minor issue (for example, it was exported before the README was saved, or the ZIP has a different name than the project)"
+      proficient: "One exported project ZIP was submitted in the right place, it opens without errors, and it contains the saved README"
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Two or more required files are missing (for example, no README and no source file)"
+      beginning: "One required file is missing, or a file is present but empty or does not open; expected: the exported project ZIP, the .java source file(s) and the saved README"
+      progressing: "Every required file is present and opens, but one is incomplete (for example, a README that stops partway); expected: the exported project ZIP, the .java source file(s) and the saved README"
+      proficient: "Every required file is present, complete and opens; expected: the exported project ZIP, the .java source file(s) and the saved README"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The ZIP is mostly extra material (build output, compiled files, or several old copies of the project)"
+      beginning: "The ZIP contains a large amount of extra material (for example, a build or dist folder, or several copies of the project)"
+      progressing: "The ZIP contains one or two stray items (for example, a compiled .class file, IDE settings folder, or OS file such as .DS_Store)"
+      proficient: "The ZIP contains only the project source, the assignment files and the README, with no build output, compiled files, IDE or OS junk, or duplicate copies"
+    - weight: 3
+      description: "Organization and formatting"
+      preemerging: "Code is not indented or spaced consistently, and the project layout is hard to follow"
+      beginning: "Indentation or spacing is inconsistent in several places, or the code is not in a logical order"
+      progressing: "Indentation and spacing are consistent with a few isolated slips, and the project layout is logical"
+      proficient: "Indentation and spacing are consistent throughout, blocks are in a logical order, and the project layout is clear"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Most names do not follow the course Style Guide (for example, single-letter variable names, or names that do not describe what they hold)"
+      beginning: "Several names break the Style Guide, or required names given on this page are not used; the function names computeEqualAverage and computeWeightedAverage are spelled exactly as given"
+      progressing: "Names follow the Style Guide and the required names from this page, with one or two exceptions"
+      proficient: "Every class, function and variable name follows the Style Guide (camelCase, descriptive), and every name this page requires is spelled exactly as given; the function names computeEqualAverage and computeWeightedAverage are spelled exactly as given"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "There is no README and no comments or Javadoc"
+      beginning: "A README or comments are present but thin: the README does not say how to run the program, or comments only restate the code"
+      progressing: "The README and comments cover most of what is needed, with one gap (for example, a function without a Javadoc comment, or no instructions for running)"
+      proficient: "The README describes what you did, how you did it and how to run the program, and every function has a Javadoc comment with its parameters and return value"
   readings:
     - rtitle: "Functions Activity"
       rlink: "../Activities/Functions"  
@@ -111,4 +165,4 @@ When you're done, write a README for your project, and save all your files, befo
 
 ### Exporting your Project for Submission
 
-Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  **Be sure to save your README file before exporting the project, so that your work is included in the submission!**
+Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  **Be sure to save your README file before exporting the project, so that your work is included in the submission!**

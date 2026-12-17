@@ -10,30 +10,90 @@ info:
   goals:
     - To use the debugger to identify code bugs
   rubric:
-    - weight: 15
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 15
-      description: Code Quality and Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice, and/or the code departs significantly from the style guide
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program, and/or there are minor departures from the style guide
-      progressing: Code documentation is present that re-states the explicit code definitions, and/or code is written that mostly adheres to the style guide
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program, and code is written according to the style guide
-    - weight: 20
-      description: Discussion Board Posts
-      preemerging: A reasonable attempt was made to identify one or more bugs on the discussion board, but the comments were not substantially on-topic
-      beginning: At least one unique discussion board topics are posted about the bugs identified in your code
-      progressing: At least two discussion board topics are posted about the bugs identified in your code, but they are substantially similar
-      proficient: At least two unique discussion board topics are posted about the bugs identified in your code
-    - weight: 50
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+    - weight: 8
+      description: "Part 1: Breakpoint and watch"
+      preemerging: "No breakpoint or watch is mentioned or shown."
+      beginning: "A breakpoint is set, but at a different line, or no watch was added."
+      progressing: "A breakpoint at line 25 and a watch are used, but the watch is not on ydiff / xdiff."
+      proficient: "A line breakpoint at line 25 is set, the debugger pauses there, and a watch on ydiff / xdiff shows the value, as described in the README."
+    - weight: 14
+      description: "Part 1: Fix the slope bug"
+      preemerging: "The program still prints 1 for the slope."
+      beginning: "The code was changed but the slope is still wrong."
+      progressing: "The slope is correct for the sample points but the fix is incomplete (for example, still wrong when the values do not divide evenly)."
+      proficient: "The slope is computed correctly (the integer division bug is fixed with a double type or a cast) and prints the true slope."
+    - weight: 8
+      description: "Part 1: Explaining what happened"
+      preemerging: "There is no explanation of the bug."
+      beginning: "The README says there was a bug but not why."
+      progressing: "The watch value and type are reported, and the cause is partly explained."
+      proficient: "The README states the watch value and type, why it did not match what you expected, and what change fixed it."
+    - weight: 18
+      description: "Part 2: Find and fix the DebugSample2 bug"
+      preemerging: "DebugSample2 is not fixed, or was not opened."
+      beginning: "A change was made but the bug remains."
+      progressing: "The error is fixed for the sample input but would fail on other inputs."
+      proficient: "The error in DebugSample2 is found with the debugger and fixed so the program behaves correctly in general."
+    - weight: 6
+      description: "Part 2: Describing how the debugger found it"
+      preemerging: "There is no description of how the bug was found."
+      beginning: "The bug is named but not how the debugger was used."
+      progressing: "The breakpoint or watch used is named, but without the values seen."
+      proficient: "The README names the breakpoint, the watch, and the value that revealed the error."
+    - weight: 12
+      description: "Part 3: Two bugs posted on the discussion board"
+      preemerging: "No bug was posted."
+      beginning: "One bug was posted on the class activities discussion board."
+      progressing: "Two bugs were posted but they are substantially similar."
+      proficient: "At least two unique bugs from your own code were posted on the class activities discussion board."
+    - weight: 6
+      description: "Part 3: Posts describe type, error message and fix"
+      preemerging: "Posts say nothing about the bug."
+      beginning: "Posts say only that something broke."
+      progressing: "Posts say whether each was a syntax or logic error, but lack the message or the fix."
+      proficient: "Each post says whether it was a syntax or logic error, gives the error message, and says how it was fixed."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days after the due date, so most of the late penalty applies, or the deliverable had already closed."
+      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)."
+      progressing: "Submitted 1 to 2 days after the due date (10 or 20 percent late penalty)."
+      proficient: "Submitted by the due date, with the final version you meant to hand in."
+    - weight: 4
+      description: "Submission logistics"
+      preemerging: "Submitted in the wrong place or in a format that cannot be opened (a ZIP export of the project, with the README saved before exporting), or no submission can be found."
+      beginning: "Submitted in the right place, but more than one thing is wrong, such as the wrong file type, several competing submissions, or a file that does not open."
+      progressing: "Submitted as directed (a ZIP export of the project, with the README saved before exporting) with one small slip, such as an extra duplicate submission or one file that needed a second try."
+      proficient: "Submitted once, in the right place and format (a ZIP export of the project, with the README saved before exporting), and everything opens without any trouble."
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README and no comments."
+      beginning: "A README exists but does not answer the bolded questions."
+      progressing: "The README answers most bolded questions, and code has some comments."
+      proficient: "The README answers every bolded question and describes what you did, and the fixed code is commented where you changed it."
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Most required items are missing."
+      beginning: "Two or more items are missing, such as one of the two projects."
+      progressing: "One item is missing."
+      proficient: "Both fixed projects (DebugSample and DebugSample2) and the README are present and open."
+    - weight: 4
+      description: "Nothing extraneous"
+      preemerging: "The submission is mostly clutter."
+      beginning: "Several unneeded items, such as build folders or the original downloaded ZIP."
+      progressing: "One unneeded item."
+      proficient: "Only the fixed projects and the README are included; no build output, IDE files or duplicate copies."
+    - weight: 3
+      description: "Organization"
+      preemerging: "There is no structure and indentation is inconsistent."
+      beginning: "Both projects are mixed together."
+      progressing: "Each project is separate, with minor formatting issues."
+      proficient: "Each project is in its own folder, with consistent indentation and spacing."
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names are meaningless."
+      beginning: "Some names follow the Style Guide."
+      progressing: "Most names follow the Style Guide."
+      proficient: "Project, file and variable names follow the Style Guide and make the two projects easy to tell apart."
   readings:
     - rtitle: "Debugging Activity"
       rlink: "../Activities/Debugging"

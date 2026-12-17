@@ -19,51 +19,127 @@ info:
         one: "No plan yet."
         two: "A plan with gaps: some steps, but not how you will test them."
         three: "A clear plan: the steps, the data you need, and how you will check it works."
-      - description: "Working start"
-        one: "Little or no code runs yet."
-        two: "Part of the program runs, or it runs only on the simplest case."
-        three: "The core of the program runs on a simple case, and you can show it."
+      - description: "Parts 1 and 2 working"
+        one: "Neither part runs."
+        two: "One of the difference or insert functions works on the examples."
+        three: "Both the difference and insert functions give the right results on the examples."
+      - description: "Part 3 helper functions started"
+        one: "No complement, reverse or antisense code yet."
+        two: "One of complement or reverse exists, but it has errors."
+        three: "Complement and reverse exist and give the right results on the examples, even if detectAntisense is not done."
       - description: "Questions for feedback"
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted after the first-draft due date."
+        two: "Submitted within a day after the first-draft due date."
+        three: "Submitted by the first-draft due date."
+      - description: "Documentation, files and organization"
+        one: "No README or comments, and the work is not in the form the directions ask for."
+        two: "Some comments or a short README, or the files are present but disorganized."
+        three: "A short README and comments explain what runs so far, the files are in the exported project, and the code is indented and spaced consistently."
+      - description: "Naming"
+        one: "Names do not follow the assignment or are mostly single letters."
+        two: "Some required names are right and some variables are unclear."
+        three: "Functions are named for what they do, and variables are meaningful."
   rubric:
-    - weight: 36
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
-    - weight: 18
-      description: Test Cases
-      preemerging: Testing was performed outside of the unit test framework, or not performed at all
-      beginning: Trivial test cases are provided in a unit test framework
-      progressing: Test cases that cover some, but not all, boundary cases and branches of the program are provided
-      proficient: Test cases that cover all boundary cases and branches of the program are provided
+    - weight: 8
+      description: "Part 1: computes the percentage difference of two chains character by character, counting the difference in length, as a double"
+      preemerging: "No difference function exists, or it does not compile or run"
+      beginning: "It compares characters, but ignores the length difference or returns a count instead of a fraction"
+      progressing: "It matches the examples ACCG with ACTG (0.25) and ACCG with ACCGT (0.2), but fails on an empty chain or on the second string being shorter"
+      proficient: "It returns the right fraction as a double for equal lengths, either string longer, and empty strings, using the longer length as the divisor"
+    - weight: 8
+      description: "Part 2: inserts a subchain into a chain at a position"
+      preemerging: "No insert function exists, or it does not compile or run"
+      beginning: "It inserts in the middle only, and drops or repeats characters"
+      progressing: "It matches insert(\"ACCG\", \"TT\", 2) giving ACTTCG, but fails at position 0 or at the end of the chain"
+      proficient: "It returns the right string for the beginning, middle and end positions, using substring with no off-by-one errors"
+    - weight: 6
+      description: "Part 3, Step 1: returns a new string with each base replaced by its complement"
+      preemerging: "No complement function exists, or it does not compile or run"
+      beginning: "Some bases are swapped, but not all four (A and T, C and G)"
+      progressing: "All four bases are swapped, but the original string is changed or the length differs"
+      proficient: "ACAT becomes TGTA, every base is swapped, and a new string of the same length is returned"
+    - weight: 6
+      description: "Part 3, Step 2: returns a new string with the characters reversed"
+      preemerging: "No reverse function exists, or it does not compile or run"
+      beginning: "The string is returned, but only partly reversed"
+      progressing: "The string reverses, with an off-by-one error at the first or last character"
+      proficient: "ATCG becomes GCTA, loop bounds are correct at both ends, and a new string is returned"
+    - weight: 5
+      description: "Part 3, Step 3: computes the antisense by calling the complement and reverse functions"
+      preemerging: "No antisense function exists"
+      beginning: "An antisense is computed, but it repeats the complement or reverse code instead of calling those functions"
+      progressing: "It calls both functions, but in the wrong order"
+      proficient: "It calls complement and then reverse, so ACAT gives ATGT"
+    - weight: 6
+      description: "Part 3, Step 4: detectAntisense returns a boolean for whether the antisense of the sense appears in the chain"
+      preemerging: "No detectAntisense function exists, or it does not compile or run"
+      beginning: "It returns a result, but it searches for the sense or the complement instead of the antisense"
+      progressing: "It searches for the antisense and passes the example, but fails when the antisense is at the very start or very end"
+      proficient: "detectAntisense(\"ACATGCTATGTA\", \"ACAT\") returns true, and it returns false when the antisense is missing, including at the ends of the chain"
     - weight: 9
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
-    - weight: 9
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
-    - weight: 9
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 9
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+      description: "Part 4: removes all instances of a subchain without calling replace or replaceAll"
+      preemerging: "No remove function exists, or it uses only replace or replaceAll"
+      beginning: "It removes some instances, but skips matches that sit side by side or at the end"
+      progressing: "It removes every instance in the examples with your own loop, but fails on one boundary case such as a match at the end of the chain"
+      proficient: "remove(\"ACCGCC\", \"CC\") returns AG, using your own loop over substring comparisons that never reads past the end and skips each match"
+    - weight: 12
+      description: "Part 5: unit tests for each part, with more than one test per part and boundary cases at the beginning, middle and end"
+      preemerging: "No unit tests are present, or they are only printed output in main"
+      beginning: "Some tests exist in a unit test framework, but they are only one trivial case per part"
+      progressing: "Each part has tests, but the boundary cases (beginning, middle, end) are missing for one or two parts"
+      proficient: "Every part has more than one test, including beginning, middle and end cases, and the tests pass"
+    - weight: 5
+      description: "Answers the written questions in the README (substring indices, joining strings, changing hamburger to cheeseburger, the loop bound, and the test cases)"
+      preemerging: "No answers to the questions are in the README"
+      beginning: "Fewer than half of the questions are answered"
+      progressing: "Most questions are answered, with one wrong or missing reasoning"
+      proficient: "Every bolded question and each question listed on the page is answered correctly, with the paper index grid or its description"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days after the due date, not submitted before the 10 day lock, or turned in during finals week"
+      beginning: "Submitted 2 to 5 days after the due date, so the 10% per day late penalty applies"
+      progressing: "Submitted within one day after the due date, so one 10% late penalty applies"
+      proficient: "Submitted on or before the due date and time"
+    - weight: 3
+      description: "Submission logistics"
+      preemerging: "Nothing reached the place the directions name, or the file cannot be opened"
+      beginning: "Submitted in the wrong place or form (for example a loose .java file instead of the exported project ZIP, or several separate uploads), or the link or file opens only after you are asked to fix it"
+      progressing: "Submitted in the right place and form, with one small slip: the ZIP has an extra wrapper folder, or a second upload was needed"
+      proficient: "Submitted once, in the right place and form: one exported project ZIP on the course submission page"
+    - weight: 5
+      description: "Documentation"
+      preemerging: "No README is included and the functions have no comments"
+      beginning: "A README is present but does not describe the program or how to run it, or comments exist for only a few functions; the README explains each function and how to run the tests"
+      progressing: "A README describes what you did and how to use the program, and most functions have javadoc style comments, with one gap"
+      proficient: "A README describes what you did, how you did it, and how to use the program, and every function has a javadoc style comment that says what it does, its parameters, and what it returns; the README explains each function and how to run the tests"
+    - weight: 3
+      description: "All required files included"
+      preemerging: "Most of the items under What to Turn In are missing, or the submission does not open"
+      beginning: "About half of the required items are present: the Java file with the functions, the unit test file, the README, and the exported project"
+      progressing: "Every required item is present except one, or one required item is empty or will not open"
+      proficient: "Every required item is present and opens: the Java file with the functions, the unit test file, the README, and the exported project"
+    - weight: 3
+      description: "Nothing extraneous"
+      preemerging: "The submission is mostly clutter: compiled .class files, build or dist output, OS or editor files, or other projects, or several old copies of the work"
+      beginning: "Several unrelated items are included: compiled .class files, build or dist output, OS or editor files, or other projects"
+      progressing: "One stray item is included (for example one duplicate, one OS or editor file, or one build folder)"
+      proficient: "Only the required items are submitted: no compiled .class files, build or dist output, OS or editor files, or other projects, no duplicate or old copies, and no passwords or keys"
+    - weight: 4
+      description: "Organization"
+      preemerging: "Code is hard to read: indentation and spacing are mostly missing or inconsistent, and the project has no clear layout"
+      beginning: "Indentation and spacing are mostly appropriate with several inconsistencies, and one method does most of the work"
+      progressing: "Indentation and spacing are consistent with one or two exceptions, and the code follows the Style Guide to a great extent with a few areas to improve"
+      proficient: "Indentation and spacing are consistent everywhere, the code is split into short methods in a logical order, and it substantially follows the course Style Guide"
+    - weight: 3
+      description: "Naming"
+      preemerging: "Names mostly do not follow the assignment or the Style Guide (single letters, no case convention)"
+      beginning: "Some required names are wrong or missing (the insert, remove, complement, reverse and detectAntisense functions and their test methods), and variable names are often unclear"
+      progressing: "Required names are exact, with a few variables or methods whose names are unclear or use inconsistent case"
+      proficient: "Every required name is exact (the insert, remove, complement, reverse and detectAntisense functions and their test methods), and variables and methods have meaningful names in consistent camelCase, with the ZIP and README named as the directions ask"
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."

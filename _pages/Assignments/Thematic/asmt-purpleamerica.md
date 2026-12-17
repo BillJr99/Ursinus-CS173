@@ -14,36 +14,96 @@ info:
     - To use the ArrayList data structure as a generic container
     - To utilize library functionality from external jar files and build upon existing functionality
   rubric:
-    - weight: 60
-      description: Algorithm Implementation
-      preemerging: The algorithm fails on the test inputs due to major issues, or the program fails to compile and/or run
-      beginning: The algorithm fails on the test inputs due to one or more minor issues
-      progressing: The algorithm is implemented to solve the problem correctly according to given test inputs, but would fail if executed in a general case due to a minor issue or omission in the algorithm design or implementation
-      proficient: A reasonable algorithm is implemented to solve the problem which correctly solves the problem according to the given test inputs, and would be reasonably expected to solve the problem in the general case
+    - weight: 8
+      description: "Part 1: Read the GPS coordinates file and its header (minX, minY, maxX, maxY, region count)"
+      preemerging: "The file is not read, or the program crashes on the file"
+      beginning: "The file is read, but the header values are missing or wrong"
+      progressing: "The header values are read and stored, with one wrong or hard-coded"
+      proficient: "The file is read with the readFile function, and the top-left and bottom-right values and region count are stored as minX, minY, maxX, maxY and the count"
+    - weight: 14
+      description: "Part 1: Parse each region into a HashMap (RegionName and Coordinates with x and y arrays)"
+      preemerging: "No regions are parsed, or the data is not stored in a HashMap"
+      beginning: "Some regions are parsed, but names, states or coordinates are lost or misaligned"
+      progressing: "All regions are parsed with names and x and y arrays, but with a problem such as extra spaces left in values or a wrong key"
+      proficient: "Every region is parsed using split, strip and Double.parseDouble, stopping at each blank line, and stored in a HashMap with the region name and a Coordinates HashMap holding the x and y lists"
     - weight: 10
-      description: Code Indentation and Spacing
-      preemerging: Code indentation and spacing are generally inappropriate or inconsistent
-      beginning: Code indentation or spacing are generally appropriate but inconsistent in a few isolated instances
-      progressing: Code indentation or spacing are appropriate or consistent, with minor adjustments needed
-      proficient: Code indentation and spacing are appropriate and consistent
+      description: "Part 2: Scale latitude and longitude to the [0, 1] plane"
+      preemerging: "Coordinates are not scaled, so nothing appears in the window"
+      beginning: "The formula is attempted but wrong, so the map is clipped or flipped"
+      progressing: "Scaling uses the minimum and maximum values but one axis is off"
+      proficient: "Each x and y is scaled with (value - min) / (max - min) using the header values, so the map fits the window"
     - weight: 10
-      description: Code Quality
-      preemerging: Prior code quality feedback and style guide standards are not reflected in the submitted code to a great extent
-      beginning: Code quality conforms to several standards in the course Style Guide, and progress is demonstrated in improving code quality from prior feedback
-      progressing: Code quality conforms to the standards in the course Style Guide to a great extent, with a few identified areas of improvement
-      proficient: Code quality substantially conforms to the standards in the course Style Guide
-    - weight: 10
-      description: Code Documentation
-      preemerging: Code commenting and structure are absent, or code structure departs significantly from best practice
-      beginning: Code commenting and structure is limited in ways that reduce the readability of the program; specifically, javadoc style comments are present for some functions
-      progressing: Code documentation is present that re-states the explicit code definitions
-      proficient: Code is documented at non-trivial points in a manner that enhances the readability of the program; specifically, javadoc style comments are present for all functions
-    - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided, or the README file submitted is blank
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
+      description: "Part 2: A function that draws one region as a filled polygon"
+      preemerging: "No drawing function, or it does not draw"
+      beginning: "A function exists but only works for a fixed array or a single region"
+      progressing: "The function takes an ArrayList of Doubles and draws a region, with a minor problem"
+      proficient: "A function (such as drawRegion) takes the x and y ArrayLists, converts them for StdDraw.filledPolygon, and draws any one region"
+    - weight: 8
+      description: "Part 2: Iterate over every county in the HashMap to draw the map"
+      preemerging: "No loop, or only one county appears"
+      beginning: "Several counties are drawn, but many are missing"
+      progressing: "Nearly all counties are drawn, with a small gap or repeat"
+      proficient: "A loop visits every region in the HashMap and draws every county on the map"
+    - weight: 8
+      description: "Part 3: Read the election results file for each state"
+      preemerging: "No election file is read"
+      beginning: "The file is read for a fixed state only"
+      progressing: "The correct file is opened per state but the CSV parsing has a problem"
+      proficient: "The state abbreviation from the region data builds the file name (such as PA2008), and the comma-separated lines are read and matched to each county"
+    - weight: 8
+      description: "Part 3: Compute red, green and blue from each candidate's share of the votes"
+      preemerging: "Colors are fixed or not computed"
+      beginning: "The ratio is attempted but wrong, for example integer division gives 0 or 255 everywhere"
+      progressing: "The shares are correct but not scaled or converted to int 0 to 255 correctly"
+      proficient: "Each color is the candidate's votes divided by the total votes, multiplied by 255 and converted to an int, with no integer-division error"
+    - weight: 6
+      description: "Part 3: Render the margin-of-victory map for an election of your choice"
+      preemerging: "No colored map is displayed"
+      beginning: "A map appears but is a single color or not the election chosen"
+      progressing: "A shaded map appears with a few counties incorrectly colored"
+      proficient: "A complete purple-shaded map appears for the election you chose, and you name which election in the README"
+    - weight: 4
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days late, or not submitted"
+      beginning: "Submitted 3 to 5 days late"
+      progressing: "Submitted 1 to 2 days late"
+      proficient: "Submitted by the due date (late work loses 10% per day, closes after 10 days, and nothing is accepted in finals week)"
+    - weight: 4
+      description: "Submission logistics"
+      preemerging: "Submitted in the wrong place or format, or the ZIP does not open or import into NetBeans"
+      beginning: "Submitted in the right place, but more than one version, a broken link, or a project that needs fixing before it runs"
+      progressing: "Submitted once as one ZIP exported from NetBeans, with one small logistics problem such as a missing name"
+      proficient: "Submitted once, in the place the page names, as a single exported ZIP that opens and imports cleanly"
+    - weight: 6
+      description: "Documentation (README and comments)"
+      preemerging: "No README, or a blank one, and few or no comments"
+      beginning: "A README is present but does not say how to run the program or answer the bolded questions; comments are sparse"
+      progressing: "A README describes what you did and how to use the program and answers most bolded questions; javadoc comments cover most methods"
+      proficient: "A README explains what you did, how you did it, how to run and use the program, what each helper function does, and answers every bolded question; every method has a javadoc comment and non-obvious lines are commented"
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Several required files are missing, or the project does not open"
+      beginning: "One or two required files are missing, such as the README or a source file"
+      progressing: "Every source file is present, and the README or one supporting file has a minor omission"
+      proficient: "Every required file is present and opens: the source files, any data files the program reads, and the README"
+    - weight: 3
+      description: "Nothing extraneous included"
+      preemerging: "Many unneeded items: compiled output, IDE or OS files, or old copies of the project"
+      beginning: "Several unneeded items, such as build or dist folders or backup copies"
+      progressing: "One or two stray files, such as a .DS_Store or an unused file"
+      proficient: "Only the project source, needed data files and the README; no build output, IDE or OS junk, or duplicate copies"
+    - weight: 3
+      description: "Organization and formatting"
+      preemerging: "Indentation and spacing are inconsistent throughout, and the project layout is hard to follow"
+      beginning: "Indentation and spacing are mostly appropriate but inconsistent in places, or code is in an illogical order"
+      progressing: "Indentation, spacing and layout are consistent with minor adjustments needed"
+      proficient: "Indentation, spacing and blank lines are consistent, code follows a logical order, and the project folders are clear"
+    - weight: 4
+      description: "Naming and Style Guide"
+      preemerging: "Names are single letters or misleading, files and classes are not named as the assignment asks, and prior style feedback is not reflected"
+      beginning: "Some names are descriptive and several Style Guide standards are met, with required names off in one or two places"
+      progressing: "Required file, class and method names are correct, and variable names are descriptive with a few exceptions"
+      proficient: "Required file, class and method names match the assignment exactly, variables and methods are descriptive and in camelCase, and the code conforms to the course Style Guide"
   readings:
     - rtitle: "Iteration with the while Loop"
       rlink: "../Activities/Iteration/While"

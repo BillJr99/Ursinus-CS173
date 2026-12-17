@@ -12,24 +12,96 @@ info:
     - To identify instances of code style that could be improved
     - To articulate the benefits of good and consistent coding style
   rubric:
-    - weight: 60
-      description: Partner Code Review Reports
-      preemerging: At least one code review report is present, and the report lists at least one instance of code style and one area for improvement
-      beginning: At least one code review report is present, and the report presents in detail at least two instances of code style and two areas for improvement
-      progressing: At least two code review reports are present, and each report lists at least three meaningful instances of code style and three areas for improvement
-      proficient: At least two code review reports are present, and each report presents in detail at least three meaningful instances of code style and three areas for improvement
-    - weight: 30
-      description: Code Revision
-      preemerging: The code sample revision resulted in lower code quality than the original sample, but the program remained functional after the review
-      beginning: The code sample was revised according to some of the feedback received, but the code revision was not an improvement to code style as identified by the reports
-      progressing: The code sample was revised according to at least some of the feedback received
-      proficient: The code sample was revised appropriately according to the feedback received
-    - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided
-      beginning: The program is submitted, but not according to the directions in one or more ways (for example, because it is lacking a readme writeup or missing answers to written questions)
-      progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
-      proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions    
+    - weight: 14
+      description: "Review report for partner 1"
+      preemerging: "No report for partner 1, or it is less than a paragraph."
+      beginning: "A short report with fewer than three things done well or fewer than three to improve."
+      progressing: "A report of about a page with three done well and three to improve, but some items are vague or do not cite the Style Guide."
+      proficient: "A report of at least one page with at least three specific items done well and at least three specific items to improve, each tied to the Style Guide."
+    - weight: 14
+      description: "Review report for partner 2"
+      preemerging: "No report for partner 2, or it is less than a paragraph."
+      beginning: "A short report with fewer than three things done well or fewer than three to improve."
+      progressing: "A report of about a page with three done well and three to improve, but some items are vague or do not cite the Style Guide."
+      proficient: "A report of at least one page with at least three specific items done well and at least three specific items to improve, each tied to the Style Guide."
+    - weight: 6
+      description: "Reports cover the style categories"
+      preemerging: "The reports do not mention indentation, documentation, control flow, naming or testing."
+      beginning: "One or two categories are covered."
+      progressing: "Three or four categories are covered."
+      proficient: "The reports cover indentation, documentation, control flow, naming and testing, with a real example from the code for each."
+    - weight: 3
+      description: "Partners' names listed"
+      preemerging: "No names are listed."
+      beginning: "One partner is named."
+      progressing: "Both partners are named, but not matched to their report."
+      proficient: "Both partners are named in the README and matched to the report you wrote and the one you received."
+    - weight: 6
+      description: "Feedback you received is included"
+      preemerging: "No received feedback is included."
+      beginning: "Feedback from one partner is included."
+      progressing: "Feedback from both partners is included but was paraphrased."
+      proficient: "The reports received from both partners are included in full."
+    - weight: 17
+      description: "Code revision follows the feedback"
+      preemerging: "The project is unchanged, or the revision made code quality lower than the original."
+      beginning: "A few small changes were made, but none is tied to a point in the reports."
+      progressing: "At least some of the feedback received was applied, with some points left unaddressed and not explained."
+      proficient: "Each applicable point of feedback was applied to the project, and any point not applied has a reason in the README."
+    - weight: 6
+      description: "Revised program still works and style improved"
+      preemerging: "The program no longer compiles or runs."
+      beginning: "The program runs, but style problems the reports named remain."
+      progressing: "The program runs and most reported style problems are fixed."
+      proficient: "The program runs the same as before, and the reported style problems are fixed (indentation, one return per function, comments, names)."
+    - weight: 6
+      description: "README describes the revisions"
+      preemerging: "The README is missing or blank."
+      beginning: "The README names the project but does not say what changed."
+      progressing: "The README lists the changes, but not which feedback each came from."
+      proficient: "The README lists each revision, links each one to the feedback that led to it, and describes the benefit of the change."
+    - weight: 5
+      description: "Submitted on time"
+      preemerging: "Submitted more than 5 days after the due date, so most of the late penalty applies, or the deliverable had already closed."
+      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)."
+      progressing: "Submitted 1 to 2 days after the due date (10 or 20 percent late penalty)."
+      proficient: "Submitted by the due date, with the final version you meant to hand in."
+    - weight: 4
+      description: "Submission logistics"
+      preemerging: "Submitted in the wrong place or in a format that cannot be opened (a ZIP export of the revised NetBeans project with the README, saved before exporting), or no submission can be found."
+      beginning: "Submitted in the right place, but more than one thing is wrong, such as the wrong file type, several competing submissions, or a file that does not open."
+      progressing: "Submitted as directed (a ZIP export of the revised NetBeans project with the README, saved before exporting) with one small slip, such as an extra duplicate submission or one file that needed a second try."
+      proficient: "Submitted once, in the right place and format (a ZIP export of the revised NetBeans project with the README, saved before exporting), and everything opens without any trouble."
+    - weight: 4
+      description: "Documentation"
+      preemerging: "The revised code has no comments."
+      beginning: "Some functions have comments."
+      progressing: "Functions have Javadoc comments, but inner steps are not explained."
+      proficient: "Functions have Javadoc comments and inner steps are explained, so the code reads as a narrative."
+    - weight: 4
+      description: "All required files included"
+      preemerging: "Most of the five items in What To Submit are missing."
+      beginning: "Two or more of the five items are missing."
+      progressing: "One of the five items is missing."
+      proficient: "All five are present: partner names, comments sent, comments received, revisions, and the revised project."
+    - weight: 4
+      description: "Nothing extraneous"
+      preemerging: "Your partners' project files are still included, or the submission is mostly clutter."
+      beginning: "Some of a partner's code or other unneeded items remain."
+      progressing: "One small unneeded item is included."
+      proficient: "Only your own revised project and review documents are included: partners' work is removed, with no build output or IDE files."
+    - weight: 4
+      description: "Organization"
+      preemerging: "Reports and project are mixed together with no structure."
+      beginning: "Reports are included but are hard to find."
+      progressing: "Reports are in their own folder or section with minor issues."
+      proficient: "Reports sent, reports received, and the project are in clearly separate places, with consistent formatting."
+    - weight: 3
+      description: "Naming"
+      preemerging: "Files and reports have no identifying names."
+      beginning: "Some files are named, but it is unclear which report is for which partner."
+      progressing: "Files are named by partner, with an inconsistent naming style."
+      proficient: "Reports are named for the partner they are from or to, and names in the revised project follow the Style Guide."
 
 tags:
   - testing
