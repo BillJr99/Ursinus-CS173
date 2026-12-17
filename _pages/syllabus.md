@@ -861,10 +861,6 @@ schedule:
   date: "2"
   title: "Lists Workshop"
   deliverables:
-  - dtitle: "Exercise: ArrayLists"
-    dlink: "Modules/ArrayLists/Module"    
-    points: 3
-    submission_types: "onpaper"   
   - dtitle: "Final Project: Project Proposal Due"
     dlink: "Projects/Final"    
     points: 10   

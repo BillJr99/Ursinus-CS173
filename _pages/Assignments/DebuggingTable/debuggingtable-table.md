@@ -101,18 +101,18 @@ tags:
 Please submit to your class notebook your Debugging Table.  The Debugging Table is a list of errors, which you can write down or screen-shot, along with an explanation of the error and how you fixed it.  The format is up to you, but a reasonable entry might look like this:
 
 ```
-Example.java:5: error: cannot find symbol
-                System.out.println(y);
-                                   ^
-  symbol:   variable y
-  location: class Example
+error[E0425]: cannot find value `y` in this scope
+ --> example.rs:4:20
+  |
+4 |     println!("{}", y);
+  |                    ^ help: a local variable with a similar name exists: `x`
 
-I had initialized a variable x in the following example, but accidentally printed a variable called y.  
-Since y didn't exist, the print statement on line 5 of my Example.java file failed.  
+I had made a variable x in the following example, but accidentally printed a variable called y.
+Since y did not exist, the print statement on line 4 of my example.rs file failed.
 I changed this to print x instead, and it worked!
 
-int x = 99;
-System.out.println(y);
+let x = 99;
+println!("{}", y);
 ```
 
 You should have one such entry for each new error that you encounter.

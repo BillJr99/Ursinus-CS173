@@ -7,5 +7,5 @@
 
 - [ ] Consider proficiency-based grading standards (for example, standards- or specifications-based grading) that reward on-time submissions and consistent, sustained effort across the term. (added 2026-10-29)
 
-- [ ] Consider migrating the course from Java to Rust or Python. (added 2026-12-08)
+- [x] Migrate the course from Java to Rust (weeks 0 to 9) and Python (weeks 10 to 15). Done 2026-12-17; CS174 is the Java and C++ sequel.
 
