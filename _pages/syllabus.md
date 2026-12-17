@@ -248,7 +248,7 @@ schedule:
 - week: "1"
   date: "1"
   title: "Data Types and Variables" 
-  link: "Activities/DataTypes"
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-types.md"
   readings:
   - rtitle: "The Rust Book: Variables and Mutability"
     rlink: "https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html"
@@ -259,7 +259,7 @@ schedule:
 - week: "1"
   date: "2"
   title: "Programming Statements, Expressions, and Operators"
-  link: "Activities/Expressions"
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-expressions.md"
   readings:
   - rtitle: "The Rust Book: Data Types"
     rlink: "https://doc.rust-lang.org/book/ch03-02-data-types.html"
@@ -306,7 +306,7 @@ schedule:
 - week: "2"
   date: "2"
   title: "Ranges and Quantization of Data Types" 
-  link: "Activities/DiscreteRanges"  
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-ranges.md"
   readings:
   - rtitle: "The Rust Book: Integer Overflow"
     rlink: "https://doc.rust-lang.org/book/ch03-02-data-types.html#integer-overflow"
@@ -317,7 +317,7 @@ schedule:
 - week: "2"
   date: "3"
   title: "Number Systems and Encodings: RGB Color and ASCII Text"      
-  link: "Activities/NumberSystems"    
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-encodings.md"
   deliverables:
   - dtitle: "Exercise: Epplets - Sequence"
     dlink: "Modules/Problets/Exercise"  

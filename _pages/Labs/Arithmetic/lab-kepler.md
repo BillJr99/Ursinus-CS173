@@ -7,6 +7,7 @@ title: "CS173: Intro to Computer Science - Kepler's Third Law"
 info:
   coursenum: CS173
   points: 100
+  purpose: "To turn a formula from physics into a Rust program, one named step at a time."
   goals:
     - To implement an arithmetic expression into executable code
     - To map variables to expression parameters
@@ -30,13 +31,13 @@ info:
       progressing: The program is submitted according to the directions with a minor omission or correction needed, including a readme writeup describing the solution and answering nearly all questions posed in the instructions
       proficient: The program is submitted according to the directions, including a readme writeup describing the solution and answering all questions posed in the instructions
   readings:
-    - rtitle: "Data Types Activity"
-      rlink: "../Activities/DataTypes"
-    - rtitle: "Expressions Activity"
-      rlink: "../Activities/Expressions"      
+    - rtitle: "Data Types and Variables Walk-Through (LiaScript)"
+      rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-types.md"
+    - rtitle: "Expressions and Operators Walk-Through (LiaScript)"
+      rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-expressions.md"
   questions:
     - "What code is required to compute the value of <code>a</code> raised to the power of 3?"
-    - "What code is required to compute the value of <code>Math.PI</code> raised to the power of 2?"
+    - "What code is required to compute the value of <code>PI</code> raised to the power of 2?"
     - "What code is required to compute the denominator of Kepler's formula?"
     - "What code is required to compute the numerator of Kepler's formula?"
     - "What variables are different for each planet's computation?  Which variables are re-used for all planets?"
@@ -46,26 +47,28 @@ tags:
   
 ---
 
-[Kepler's Third Law](https://en.wikipedia.org/wiki/Kepler's_laws_of_planetary_motion#Third_law_of_Kepler) relates the orbital period of a body around another body.  Due to gravitational forces, bodies in space are attracted to one another; objects in orbit continuously attract one another, forming an orbital pattern that we can predict.   In this lab \[[^1]\], you will compute the orbital period of the planets around the sun, given each planet's mass and length of its semi-major axis (the semi-major axis is half the length of the longest chord across the orbital ellipse).
+## Purpose
+
+[Kepler's Third Law](https://en.wikipedia.org/wiki/Kepler's_laws_of_planetary_motion#Third_law_of_Kepler) relates the orbital period of a body around another body. Because of gravity, bodies in space attract one another, and orbiting objects form a pattern that we can predict. In this lab \[[^1]\], you will compute the orbital period of the planets around the sun, given each planet's mass and the length of its semi-major axis (half the length of the longest chord across the orbital ellipse). Along the way, you will practice declaring variables, writing arithmetic expressions, and building a long calculation out of short, named steps.
 
 The formula relating the orbital period `T` of a planet to its mass `m` and semi-major axis length `a` is:
 
 <span>\\(T = \sqrt{\frac{4 \pi^{2} a^{3}}{G(M + m)}}\\)</span>
 
-There are constants used in this formula, with values (given below) that you can plug into your program.  To use them, you can declare a constant variable as follows:
+There are constants in this formula, with values (given below) that you can plug into your program. To declare a constant in Rust, write:
 
-```java
-final double VARIABLE_NAME = 123.456;
+```rust
+const VARIABLE_NAME: f64 = 123.456;
 ```
 
-(note the use of the `final` keyword, which means that the assigned value cannot be changed, and the capital letters for the variable name, which quickly indicates to a programmer that the value is indeed a constant).
+The capital letters tell a programmer at a glance that the value never changes.
 
-- <span>\\(M = 1.989 \times 10^{30} kg\\)</span> 
-    - This is represented in Java as 1.989e30
-- <span>\\(G = 6.6743015 \times 10^{-11} \frac{meters^{3}}{kg \times sec^{2}}\\)</span> 
-    - This is represented in Java as 6.6743015e-11
+- <span>\\(M = 1.989 \times 10^{30} kg\\)</span> (the mass of the sun)
+    - This is written in Rust as `1.989e30`
+- <span>\\(G = 6.6743015 \times 10^{-11} \frac{meters^{3}}{kg \times sec^{2}}\\)</span>
+    - This is written in Rust as `6.6743015e-11`
 
-The following table provides your inputs for the planetary mass and semi-major axis length, as well as an approximate length of the year on that planet in Earth Days (to help you check your output).  These are approximations, so your values might be a little different because we're rounding some values, but this should give you a rough idea of the values you'll get.
+The following table provides your inputs for each planet's mass and semi-major axis length, and an approximate length of the year on that planet in Earth days, to help you check your output. These are approximations, so your values might be a little different, but they should be close.
 
 | Planet | m: Mass (kg) | a: Semi-major Axis Length (AU) | Approximate Length of Year (Earth Days) |
 |-|-|-|-|
@@ -77,51 +80,110 @@ The following table provides your inputs for the planetary mass and semi-major a
 | Saturn | 5.683e26 | 9.53707 | 10775.599 |
 | Uranus | 8.681e25 | 19.1913 | 30687.153 |
 | Neptune | 1.024e26 | 30.0690 | 60190.03 |
-| Pluto  (a dwarf planet) | 1.309e22 | 39.4821 | 90600 |
+| Pluto (a dwarf planet) | 1.309e22 | 39.4821 | 90600 |
 
-## Converting Astronomical Units to Meters
-Astronomical Units (AU) is a unit of measure approximately defined as the distance from the earth to the sun.  However, notice that the units in the constants above use meters.  In order to use the axis length value in your formula, you will need to convert the length from AU to meters.  One AU is approximately 149,597,870,700 meters, which we will represent as a double (since the value itself is larger than the maximum value of an `int`), so you can multiply the `AU` value in the table above by this value, as follows:
+### Converting Astronomical Units to Meters
 
-```java
-final double metersPerAU = 1.49597870700e11;
-double mercuryA = 0.38710;
-mercuryA = mercuryA * metersPerAU; // no need to write double here, since we've already declared mercuryA as a double above!
+An Astronomical Unit (AU) is roughly the distance from the earth to the sun. The constants above use meters, so you need to convert the axis length from AU to meters before you use it in the formula. One AU is about 149,597,870,700 meters, which is `1.49597870700e11`. This is too big for an `i32`, so we use `f64` (a decimal type) for everything in this lab.
+
+### Converting the Orbital Period from Seconds to Days
+
+Kepler's formula gives the orbital period in seconds. To print it in Earth days, divide by the number of seconds in a day: `24.0 * 60.0 * 60.0`. Write it out like that, with a name, so that the number is easy to read and to check.
+
+### Some Examples for Reference
+
+To average two numbers, add them and multiply by `0.5`:
+
+```rust
+let x = 6.0;
+let y = 12.0;
+let average = 0.5 * (x + y);
 ```
 
-## Some Arithmetic Expression Examples for Reference
-Here is a coding example (unrelated to the lab, but for reference), to compute the average of two numbers, you might first add the two numbers, and then multiply by `0.5` (or divide by `2.0`), as follows:
+To take the square root of a decimal number `x`, write `x.sqrt()`. To raise `x` to a power `p`, write `x.powi(p)` for a whole-number `p`. The constant <span>\\(\pi\\)</span> is `std::f64::consts::PI`. For example, a circle of radius 6:
 
-```java
-int x = 6;
-int y = 12;
-double average = 0.5 * (x + y);
-
+```rust
+let r: f64 = 6.0;
+let r_squared = r.powi(2);
+let area = std::f64::consts::PI * r_squared;
+let square_root_of_area = area.sqrt();
 ```
 
-To take the square root of a number `x`, you can use the `Math.sqrt(x)` function, and to raise a number `x` to a power `p`, you can use the `Math.pow(x, p)` function.  The constant <span>\\(\pi\\)</span> is provided to you as `Math.PI`.  `Math.sqrt(x)` and `Math.pow(x, p)` accept and return values of type `double`, and, similarly, `Math.PI` is a `double`.  For example, the code snippet below computes the area of a circle with radius `6` (note, this code will not appear in your lab directly; it's just an example!):
+## What to Do
 
-```java
-double r = 6.0;
-double rSquared = Math.pow(r, 2);
-double area = Math.PI * rSquared;
-double squareRootOfArea = Math.sqrt(area);
+Compute the parts of the formula one at a time, rather than all in one line: the numerator, then the denominator, then the quotient, then the square root. Short steps with good names are easier to read, to check, and to fix. This lab gives you less help as it goes.
+
+### Mercury (given in full)
+
+Make a project with `cargo new kepler` inside your `cs173-labs` repository. Type this program into `src/main.rs`, read each line, and run it with `cargo run`:
+
+```rust
+// Kepler's Third Law: the orbital period of Mercury, in Earth days.
+
+fn main() {
+    // Constants that are the same for every planet
+    const M: f64 = 1.989e30; // mass of the sun, in kg
+    const G: f64 = 6.6743015e-11; // gravitational constant
+    const METERS_PER_AU: f64 = 1.49597870700e11;
+    const SECONDS_PER_DAY: f64 = 24.0 * 60.0 * 60.0;
+
+    // Values that are different for each planet
+    let mercury_m = 3.285e23; // mass, in kg
+    let mercury_a = 0.38710 * METERS_PER_AU; // semi-major axis, in meters
+
+    // T = sqrt(4 * pi^2 * a^3 / (G * (M + m)))
+    let numerator = 4.0 * std::f64::consts::PI.powi(2) * mercury_a.powi(3);
+    let denominator = G * (M + mercury_m);
+    let period_seconds = (numerator / denominator).sqrt();
+    let period_days = period_seconds / SECONDS_PER_DAY;
+
+    println!("Mercury: {:.4} days", period_days);
+}
 ```
 
-## Converting the Orbital Period from Seconds to Days
-Just as you converted Astronomical Units (AU) to meters, Kepler's formula yields the orbital period in seconds.  In order to output the orbital period in Earth days, you will need to convert it by dividing the number of seconds by the number of seconds in an Earth day.  I recommend dividing the orbital period by the product of the number of hours in a day, times the number of minutes in an hour, times the number of seconds in a minute.  This will make your program easier to read and understand.
+```
+Mercury: 87.9566 days
+```
 
-## What To Do
-I strongly suggest computing the portions of this formula one item at a time, rather than implementing the entire formula as a single line of code.  Thus, I would compute the numerator separately from the denominator, then compute the square root of the quotient.  You might even compute the division first and then separately take the square root of it.  This keeps your code short and your arithmetic concise, and each of these makes your code easier to read, understand, and fix!
+That is close to the table's 87.9693. Commit it. Then answer the questions in your README: what code computes `a` cubed, what computes the numerator, and what computes the denominator?
 
-- First, begin by declaring a `final double` variable `M`, and setting it to the value `1.989e30`.
-- Next, declare another `final double` variable `G`, with the value `6.6743015e-11`.
-- Then, using the table above, declare `double` variables `m` and `a`, equal to the values in the table for one of the planets.  If you choose Venus, I suggest naming the variables `venusM` and `venusA`, so that you will know which ones are which later when computing the rest of the planetary orbits!
-- Multiply `a` by `1.49597870700e11` to convert it from AU to meters.  Create a constant variable to represent the value `1.49597870700e11`, so that you can re-use this for each planet later.
-- Implement Kepler's Formula to compute `T`, the orbital period in seconds.  I recommend computing each part of the formula as a separate variable to make the code easier to write (and to read!).  For example, you might create a variable whose value is `M + m` first, and then multiply that by `G`.  Another variable could hold the numerator, which you might set to `4` before multiplying itself by `Math.PI` squared, and multiply that again by a "cubed."  Then you can divide those two variables as a new variable, and take the square root of that resulting variable.  There are many correct ways of doing this, though, so you don't have to follow this plan exactly!  This is just one approach that you are welcome to use.
-- Convert `T` from seconds to days by dividing by the number of seconds in a day.  If you'd like, you can do this by dividing by the number of seconds in a minute, then dividing that by the number of minutes in an hour, and then dividing that by the number of hours in a day.
-- Print `T`, the orbital period in days.  You can check your work using the table above, which provides the approximate period in days for each planet.  Note that you should print the variable, so no quotes are used inside the print statement (otherwise it would just print the name of the variable as text!).  See the reading links at the top of this lab for an example of how to print!
-- Repeat this process for the remaining planets, such that your program prints out all of the orbital periods when you run it.  For now, you can copy and paste your code and modify the variable values to do this, but we'll learn an easier way soon!
-- Don't forget to comment your code to describe what you are doing using `//`, and write up a README describing what you have done to accompany your submission.  You can save your README file in your project directory.  
-- When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  
+### Venus (blanks)
+
+Add Venus to the same program, below Mercury. Reuse the constants, and fill in the blanks:
+
+```rust
+    let venus_m = ______;
+    let venus_a = ______ * METERS_PER_AU;
+
+    let numerator = 4.0 * std::f64::consts::PI.powi(2) * venus_a.powi(__);
+    let denominator = G * (M + ______);
+    let period_days = (numerator / denominator).sqrt() / SECONDS_PER_DAY;
+
+    println!("Venus: {:.4} days", period_days);
+```
+
+(Rust lets you re-use the names `numerator`, `denominator`, and `period_days` with a new `let`; the new variable hides the old one. You learned about this in the walk-through.) Check your answer against the table: it should be near 224.7.
+
+### The Other Planets (goal only)
+
+Repeat the process for each of the remaining planets, so that your program prints the orbital period in days for all nine bodies in the table. For now, copy and paste your code and change the values, and we will learn an easier way soon. Which variables are different for each planet? Which are the same for all of them? **Answer in your README.**
+
+Comment your code to say what you are doing, using `//`, and format it with `cargo fmt`.
+
+## What to Turn In
+
+Commit your `kepler` project and push it to your `cs173-labs` repository (without the `target/` folder). Include a `README.md` that describes your program and answers every question on this page: what code computes `a` raised to the power of 3, what code computes the numerator, what code computes the denominator, and which variables change from planet to planet. Submit your repository's address.
+
+## How It Is Graded
+
+The rubric above counts whether your program computes each planet's period correctly, how readable and documented the code is, and your README and submission.
+
+## Self-Check
+
+- [ ] `cargo run` prints nine periods that are each close to the table's value.
+- [ ] Constants are named in capitals, and the same constants are used for every planet.
+- [ ] No planet's calculation is a single long line; the numerator and denominator have their own names.
+- [ ] `git status` is clean, and `target/` is not committed.
+- [ ] Your README answers every question.
 
 [^1]: Developed by [Prof. Chris Tralie](https://www.ctralie.com/)
