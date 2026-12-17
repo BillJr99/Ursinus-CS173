@@ -14,90 +14,90 @@ info:
     - To run test cases and interpret the report
     - To design unit tests for good code coverage and boundary input cases
   rubric:
-    - weight: 12
-      description: "A JUnit test class tests the functions in the sample project"
-      preemerging: "No test class is submitted"
-      beginning: "A test class exists but has the default fail line still in it or tests only one function"
-      progressing: "Tests exist for most functions but one function has none"
-      proficient: "A JUnit test class has at least one @Test per function in UnitTestingSample, with the default fail line removed"
+    - weight: 8
+      description: string_equals Fixed and Tested
+      preemerging: The function is not fixed and has no test
+      beginning: The function is fixed but no test failed before the fix
+      progressing: The function is fixed and tested with a case that failed first
+      proficient: The function is fixed, with tests for same text, different text, and different text of the same length, written before the fix
+    - weight: 8
+      description: fizz_buzz Fixed and Tested
+      preemerging: The function is not fixed and has no test
+      beginning: The function is fixed but only one case is tested
+      progressing: Most cases are tested (plain, 3, 5), but not 15
+      proficient: Plain, multiple of 3, multiple of 5, and multiple of 15 are tested, and the function is fixed
+    - weight: 8
+      description: total_cost Fixed and Tested
+      preemerging: The function is not fixed and has no test
+      beginning: The function is fixed but tests use == on decimals
+      progressing: Taxable and non-taxable cases are tested with a tolerance, with one gap
+      proficient: Taxable and non-taxable cases are tested with a tolerance, and the function is fixed
+    - weight: 8
+      description: is_acute Fixed and Tested
+      preemerging: The function is not fixed and has no test
+      beginning: The function is fixed but only an easy case is tested
+      progressing: Acute, obtuse, and invalid triangles are tested, but not the right-triangle boundary
+      proficient: Equilateral, right (3-4-5), obtuse, and invalid triangles are tested, and the function is fixed
     - weight: 10
-      description: "String equality test uses new String"
-      preemerging: "No String equality test exists"
-      beginning: "The test uses string literals so == seems to pass"
-      progressing: "The test uses new String but covers only one case"
-      proficient: "The String equality tests create values with new String and check both equal and not-equal pairs"
-    - weight: 12
-      description: "README lists planned test cases and the failure each exposes"
-      preemerging: "The README has no test plan"
-      beginning: "The README lists tests with no description of the failure each one exposes"
-      progressing: "The README lists tests and failures for most functions"
-      proficient: "For each function, the README lists the test cases planned and what failure each one is looking to expose"
-    - weight: 10
-      description: "Boundary cases and floating point tolerance"
-      preemerging: "Tests only check one typical input"
-      beginning: "Tests include one edge case"
-      progressing: "Tests include several edge cases but floating point comparisons use no tolerance"
-      proficient: "Tests include typical and boundary inputs for each function, and floating point results use the third assertEquals tolerance parameter"
-    - weight: 11
-      description: "Tests expose each bug"
-      preemerging: "No test fails on the original code"
-      beginning: "Tests fail for fewer than half of the bugs"
-      progressing: "Tests fail for most bugs but miss one"
-      proficient: "Each function's bug is exposed by at least one test that fails on the original code and passes after the fix"
-    - weight: 14
-      description: "Bugs are found and fixed"
-      preemerging: "No bugs are fixed"
-      beginning: "Fewer than half of the bugs are fixed"
-      progressing: "Most bugs are fixed but one remains or a fix breaks another case"
-      proficient: "Every function's bug is identified, and the code is fixed so the function does what its documentation says"
-    - weight: 6
-      description: "All tests pass"
-      preemerging: "Most tests fail or the project does not run"
-      beginning: "Several tests fail"
-      progressing: "One test fails"
-      proficient: "All tests pass when run"
-    - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted 6 or more days after the due date (after the 10 day window closed), or never submitted"
-      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)"
-      progressing: "Submitted 1 to 2 days after the due date (10 to 20 percent late penalty)"
-      proficient: "Submitted on or before the due date and time"
-    - weight: 3
-      description: "Submission logistics"
-      preemerging: "The submission is in the wrong place or format (for example, a project folder, a screenshot, or a link instead of an exported ZIP) and cannot be opened"
-      beginning: "The submission is in the right place but is not the exported project ZIP, or more than one conflicting submission was made"
-      progressing: "The exported project ZIP was submitted once in the right place, with one minor issue (for example, it was exported before the README was saved, or the ZIP has a different name than the project)"
-      proficient: "One exported project ZIP was submitted in the right place, it opens without errors, and it contains the saved README"
-    - weight: 4
-      description: "All required files included"
-      preemerging: "Two or more required files are missing (for example, no README and no source file)"
-      beginning: "One required file is missing, or a file is present but empty or does not open; expected: the exported project ZIP, the fixed project source, the JUnit test class and the saved README with the test plan"
-      progressing: "Every required file is present and opens, but one is incomplete (for example, a README that stops partway); expected: the exported project ZIP, the fixed project source, the JUnit test class and the saved README with the test plan"
-      proficient: "Every required file is present, complete and opens; expected: the exported project ZIP, the fixed project source, the JUnit test class and the saved README with the test plan"
-    - weight: 3
-      description: "Nothing extraneous"
-      preemerging: "The ZIP is mostly extra material (build output, compiled files, or several old copies of the project)"
-      beginning: "The ZIP contains a large amount of extra material (for example, a build or dist folder, or several copies of the project)"
-      progressing: "The ZIP contains one or two stray items (for example, a compiled .class file, IDE settings folder, or OS file such as .DS_Store)"
-      proficient: "The ZIP contains only the project source, the assignment files and the README, with no build output, compiled files, IDE or OS junk, or duplicate copies"
-    - weight: 3
-      description: "Organization and formatting"
-      preemerging: "Code is not indented or spaced consistently, and the project layout is hard to follow"
-      beginning: "Indentation or spacing is inconsistent in several places, or the code is not in a logical order"
-      progressing: "Indentation and spacing are consistent with a few isolated slips, and the project layout is logical"
-      proficient: "Indentation and spacing are consistent throughout, blocks are in a logical order, and the project layout is clear"
-    - weight: 3
-      description: "Naming"
-      preemerging: "Most names do not follow the course Style Guide (for example, single-letter variable names, or names that do not describe what they hold)"
-      beginning: "Several names break the Style Guide, or required names given on this page are not used; test functions are named for the function they test (for example, testFizzBuzz)"
-      progressing: "Names follow the Style Guide and the required names from this page, with one or two exceptions"
-      proficient: "Every class, function and variable name follows the Style Guide (camelCase, descriptive), and every name this page requires is spelled exactly as given; test functions are named for the function they test (for example, testFizzBuzz)"
+      description: Boundary and Edge Cases
+      preemerging: No boundary case is tested
+      beginning: One boundary case is tested without saying why it is one
+      progressing: Boundary cases are tested for most functions
+      proficient: A boundary or edge case is tested for every function and the README says why it is one
+    - weight: 8
+      description: Tests Run With cargo test
+      preemerging: Tests do not compile
+      beginning: Tests compile but some fail
+      progressing: All tests pass, with a minor issue such as an unnamed or duplicated test
+      proficient: All tests pass under cargo test, and each test has a name that says what it checks
+    - weight: 15
+      description: README Questions
+      preemerging: The README does not answer the bolded questions
+      beginning: One or two are answered
+      progressing: Most are answered
+      proficient: Every bolded question is answered with a reason
     - weight: 5
-      description: "Documentation"
-      preemerging: "There is no README and no comments or Javadoc"
-      beginning: "A README or comments are present but thin: the README does not say how to run the program, or comments only restate the code"
-      progressing: "The README and comments cover most of what is needed, with one gap (for example, a function without a Javadoc comment, or no instructions for running)"
-      proficient: "The README describes what you did, how you did it and how to run the program, and every function has a Javadoc comment with its parameters and return value"
+      description: Fix Order (Red First)
+      preemerging: No evidence a test failed before its fix
+      beginning: The README says the tests were written first, with no evidence
+      progressing: Git history shows tests before fixes for some functions
+      proficient: Git history shows a commit with the failing test before the commit with the fix, for every function
+    - weight: 5
+      description: Submitted On Time
+      preemerging: The work was submitted after the deliverable closed
+      beginning: The work was submitted more than a few days late
+      progressing: The work was submitted late, within the grace period
+      proficient: The work was pushed and submitted by the due date, with the commit time before the deadline
+    - weight: 5
+      description: "Submission Logistics: All Files Included"
+      preemerging: Several required files are missing, so the work cannot be run or graded
+      beginning: One or two required files are missing, and the grader had to ask for them
+      progressing: All required files are present, with a minor omission (such as the README or a test file)
+      proficient: Every file the instructions list is in the repository, and the repository address was submitted as directed
+    - weight: 5
+      description: "Submission Logistics: Nothing Extraneous"
+      preemerging: The repository holds build output, editor files, secrets, or copied code that is not yours
+      beginning: Build output or stray files (such as target/, __pycache__/, or .DS_Store) are committed
+      progressing: One unneeded file is present
+      proficient: Only the requested files are committed, and build output and editor files are ignored by .gitignore
+    - weight: 5
+      description: Documentation
+      preemerging: There is no README and no comments
+      beginning: The README or the comments are present but do not describe the work
+      progressing: The README describes the work and answers most questions, and comments are present but mostly restate the code
+      proficient: The README describes what was done and how to run it and answers every question, and comments explain non-obvious steps and every function has a doc comment
+    - weight: 5
+      description: Organization and Naming
+      preemerging: Files and folders are named so that their purpose cannot be told
+      beginning: Names are inconsistent, or files are in the wrong folders
+      progressing: Names are clear, with a few that depart from the conventions in the instructions
+      proficient: Files, folders, functions and variables are named as the instructions direct and by Rust conventions, and the repository is easy to navigate
+    - weight: 5
+      description: Code Style
+      preemerging: The code is not formatted and departs significantly from the style guide
+      beginning: The code is only partly formatted
+      progressing: The code is formatted with cargo fmt, with minor departures
+      proficient: The code is formatted with cargo fmt, has no compiler or linter warnings, and follows the course style guide
 tags:
   - testing
   

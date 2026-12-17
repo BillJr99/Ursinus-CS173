@@ -1,154 +1,157 @@
 ---
 layout: assignment
 permalink: /Labs/Debugging
-title: "CS173: Intro to Computer Science - Using the Debugger"
-
+title: "CS173: Intro to Computer Science - Debugging a Program"
 
 info:
   coursenum: CS173
   points: 100
+  purpose: "To find and fix bugs with a method (guess, then evidence), using dbg!, panics, and a debugger, and to keep a log of how you found them."
   goals:
     - To use the debugger to identify code bugs
+    - To read compiler errors and runtime panics
+    - To check a guess with evidence before changing code
   rubric:
-    - weight: 8
-      description: "Part 1: Breakpoint and watch"
-      preemerging: "No breakpoint or watch is mentioned or shown."
-      beginning: "A breakpoint is set, but at a different line, or no watch was added."
-      progressing: "A breakpoint at line 25 and a watch are used, but the watch is not on ydiff / xdiff."
-      proficient: "A line breakpoint at line 25 is set, the debugger pauses there, and a watch on ydiff / xdiff shows the value, as described in the README."
-    - weight: 14
-      description: "Part 1: Fix the slope bug"
-      preemerging: "The program still prints 1 for the slope."
-      beginning: "The code was changed but the slope is still wrong."
-      progressing: "The slope is correct for the sample points but the fix is incomplete (for example, still wrong when the values do not divide evenly)."
-      proficient: "The slope is computed correctly (the integer division bug is fixed with a double type or a cast) and prints the true slope."
-    - weight: 8
-      description: "Part 1: Explaining what happened"
-      preemerging: "There is no explanation of the bug."
-      beginning: "The README says there was a bug but not why."
-      progressing: "The watch value and type are reported, and the cause is partly explained."
-      proficient: "The README states the watch value and type, why it did not match what you expected, and what change fixed it."
-    - weight: 18
-      description: "Part 2: Find and fix the DebugSample2 bug"
-      preemerging: "DebugSample2 is not fixed, or was not opened."
-      beginning: "A change was made but the bug remains."
-      progressing: "The error is fixed for the sample input but would fail on other inputs."
-      proficient: "The error in DebugSample2 is found with the debugger and fixed so the program behaves correctly in general."
-    - weight: 6
-      description: "Part 2: Describing how the debugger found it"
-      preemerging: "There is no description of how the bug was found."
-      beginning: "The bug is named but not how the debugger was used."
-      progressing: "The breakpoint or watch used is named, but without the values seen."
-      proficient: "The README names the breakpoint, the watch, and the value that revealed the error."
-    - weight: 12
-      description: "Part 3: Two bugs posted on the discussion board"
-      preemerging: "No bug was posted."
-      beginning: "One bug was posted on the class activities discussion board."
-      progressing: "Two bugs were posted but they are substantially similar."
-      proficient: "At least two unique bugs from your own code were posted on the class activities discussion board."
-    - weight: 6
-      description: "Part 3: Posts describe type, error message and fix"
-      preemerging: "Posts say nothing about the bug."
-      beginning: "Posts say only that something broke."
-      progressing: "Posts say whether each was a syntax or logic error, but lack the message or the fix."
-      proficient: "Each post says whether it was a syntax or logic error, gives the error message, and says how it was fixed."
+    - weight: 10
+      description: "Bug 1: slope (Reproduced and Located)"
+      preemerging: The bug is not described
+      beginning: The wrong output is shown but not the expected one
+      progressing: The wrong and expected outputs are shown, with the cause stated loosely
+      proficient: The wrong output (0), the expected output (about 0.33), and the exact line and expression that caused it are recorded
+    - weight: 10
+      description: "Bug 1: Evidence From dbg! and the Debugger"
+      preemerging: No evidence of looking is given
+      beginning: Only dbg! or only gdb output is shown
+      progressing: Both are used, but the output is not explained
+      proficient: The dbg! output and a gdb session (break, print, next) are recorded, and each value is explained
+    - weight: 10
+      description: "Bug 1: Fix and Why It Works"
+      preemerging: The program still prints 0
+      beginning: The program is changed but still prints a wrong value
+      progressing: The program prints about 0.3333, but the reason is not given
+      proficient: The program prints about 0.3333 using decimal division, and the log says why whole-number division gave 0
+    - weight: 10
+      description: "Bug 2: Celsius to Fahrenheit"
+      preemerging: The bug is not found
+      beginning: The guess is wrong or missing
+      progressing: The bug is found, but the guess was written after the fix
+      proficient: The guess was written first, checked with evidence, and the program prints 104 F for 40 C
+    - weight: 10
+      description: "Bug 3: seats_left"
+      preemerging: The panic is not read
+      beginning: The panic is read but the fix removes the check by wrapping silently
+      progressing: The function handles too many students, with a gap in the explanation
+      proficient: The panic message and backtrace were read, and the function now returns the right thing (using checked_sub or saturating_sub, by your decision) with the decision explained
+    - weight: 10
+      description: Debugging Log Quality
+      preemerging: There is no DEBUGGING.md
+      beginning: The log lists fixes only
+      progressing: The log has guess, evidence, and fix for each bug, with one missing
+      proficient: DEBUGGING.md has, for each bug, a guess, the evidence, the fix, and one sentence on why the fix works
+    - weight: 10
+      description: Tests for the Fixes
+      preemerging: No test exists
+      beginning: A test exists but does not fail on the original code
+      progressing: Tests exist for two of the three bugs
+      proficient: Each fixed function has a test that failed before the fix and passes after, run with cargo test
     - weight: 5
-      description: "Submitted on time"
-      preemerging: "Submitted more than 5 days after the due date, so most of the late penalty applies, or the deliverable had already closed."
-      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)."
-      progressing: "Submitted 1 to 2 days after the due date (10 or 20 percent late penalty)."
-      proficient: "Submitted by the due date, with the final version you meant to hand in."
-    - weight: 4
-      description: "Submission logistics"
-      preemerging: "Submitted in the wrong place or in a format that cannot be opened (a ZIP export of the project, with the README saved before exporting), or no submission can be found."
-      beginning: "Submitted in the right place, but more than one thing is wrong, such as the wrong file type, several competing submissions, or a file that does not open."
-      progressing: "Submitted as directed (a ZIP export of the project, with the README saved before exporting) with one small slip, such as an extra duplicate submission or one file that needed a second try."
-      proficient: "Submitted once, in the right place and format (a ZIP export of the project, with the README saved before exporting), and everything opens without any trouble."
+      description: Submitted On Time
+      preemerging: The work was submitted after the deliverable closed
+      beginning: The work was submitted more than a few days late
+      progressing: The work was submitted late, within the grace period
+      proficient: The work was pushed and submitted by the due date, with the commit time before the deadline
     - weight: 5
-      description: "Documentation"
-      preemerging: "No README and no comments."
-      beginning: "A README exists but does not answer the bolded questions."
-      progressing: "The README answers most bolded questions, and code has some comments."
-      proficient: "The README answers every bolded question and describes what you did, and the fixed code is commented where you changed it."
-    - weight: 4
-      description: "All required files included"
-      preemerging: "Most required items are missing."
-      beginning: "Two or more items are missing, such as one of the two projects."
-      progressing: "One item is missing."
-      proficient: "Both fixed projects (DebugSample and DebugSample2) and the README are present and open."
-    - weight: 4
-      description: "Nothing extraneous"
-      preemerging: "The submission is mostly clutter."
-      beginning: "Several unneeded items, such as build folders or the original downloaded ZIP."
-      progressing: "One unneeded item."
-      proficient: "Only the fixed projects and the README are included; no build output, IDE files or duplicate copies."
-    - weight: 3
-      description: "Organization"
-      preemerging: "There is no structure and indentation is inconsistent."
-      beginning: "Both projects are mixed together."
-      progressing: "Each project is separate, with minor formatting issues."
-      proficient: "Each project is in its own folder, with consistent indentation and spacing."
-    - weight: 3
-      description: "Naming"
-      preemerging: "Names are meaningless."
-      beginning: "Some names follow the Style Guide."
-      progressing: "Most names follow the Style Guide."
-      proficient: "Project, file and variable names follow the Style Guide and make the two projects easy to tell apart."
+      description: "Submission Logistics: All Files Included"
+      preemerging: Several required files are missing, so the work cannot be run or graded
+      beginning: One or two required files are missing, and the grader had to ask for them
+      progressing: All required files are present, with a minor omission (such as the README or a test file)
+      proficient: Every file the instructions list is in the repository, and the repository address was submitted as directed
+    - weight: 5
+      description: "Submission Logistics: Nothing Extraneous"
+      preemerging: The repository holds build output, editor files, secrets, or copied code that is not yours
+      beginning: Build output or stray files (such as target/, __pycache__/, or .DS_Store) are committed
+      progressing: One unneeded file is present
+      proficient: Only the requested files are committed, and build output and editor files are ignored by .gitignore
+    - weight: 5
+      description: Documentation
+      preemerging: There is no README and no comments
+      beginning: The README or the comments are present but do not describe the work
+      progressing: The README describes the work and answers most questions, and comments are present but mostly restate the code
+      proficient: The README describes what was done and how to run it and answers every question, and comments explain non-obvious steps and every function has a doc comment
+    - weight: 5
+      description: Organization and Naming
+      preemerging: Files and folders are named so that their purpose cannot be told
+      beginning: Names are inconsistent, or files are in the wrong folders
+      progressing: Names are clear, with a few that depart from the conventions in the instructions
+      proficient: Files, folders, functions and variables are named as the instructions direct and by Rust conventions, and the repository is easy to navigate
+    - weight: 5
+      description: Code Style
+      preemerging: The code is not formatted and departs significantly from the style guide
+      beginning: The code is only partly formatted
+      progressing: The code is formatted with cargo fmt, with minor departures
+      proficient: The code is formatted with cargo fmt, has no compiler or linter warnings, and follows the course style guide
   readings:
-    - rtitle: "Debugging Activity"
-      rlink: "../Activities/Debugging"
-    - rtitle: "Debugging Video"
-      rlink: "../Modules/Debugger/Module"
-    - rtitle: "NetBeans Debugging Tutorial"
-      rlink: "../NetBeans/Debugging"      
-      
+    - rtitle: "Debugging Walk-Through (LiaScript)"
+      rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-debugging.md"
+    - rtitle: "Testing Walk-Through (LiaScript)"
+      rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-testing.md"
+  questions:
+    - "What is the difference between a compile error and a runtime error?"
+    - "When would you use dbg! and when would you use the debugger?"
+
 tags:
   - debugging
-  
+
 ---
 
-In this lab, you will practice using the debugger to identify and fix a bug in a piece of code.  
+## Purpose
 
-## Part 1: Using the Debugger
+A bug is a gap between what you expected and what the program did. Finding it is a skill with a method, and you get better with practice. In this lab, you will find and fix three bugs, and keep a log of how you found each one. The log matters as much as the fix: it shows how you think.
 
-### Step 1: Download the Sample Project
-Begin by downloading and opening [this NetBeans project](../files/lab-debugging/DebugSample.zip).  Once you open the project, it may be necessary to close and re-open NetBeans to refresh the project files.
+Read the [Debugging walk-through](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-debugging.md) first. The lab gives less help as it goes: Bug 1 is walked through, Bug 2 gives you a table to fill in, and Bug 3 is goal-only.
 
-This code attempts to compute the slope of the line connecting two Cartesian points.  Run the project.  You'll notice that the slope is `1`, although this is incorrect.
+## What to Do
 
-### Step 2: "Breaking" or Pausing the Program at a Certain Point
-Set a Line Breakpoint at line 25 of the code, and start the debugger until it breaks at this line.  **Hint**: you may wish to refer to our [debugger tutorial](../NetBeans/Debugging) for guidance on using the features of the debugger.  
+In your `cs173-labs` repository, make a folder `debugging` with three Cargo projects: `slope`, `celsius`, and `seats`. Start a file `debugging/DEBUGGING.md`, and record each bug as you go with these headings: **What I expected**, **What happened**, **My guess**, **Evidence**, **Fix**, and **Why the fix works**.
 
-### Step 3: Adding a "Watch" to Inspect Variable Values
-When you run the debugger and it pauses ("breaks") somewhere in the code.  A pane appears at the bottom of the window indicating the variable types and values.  Here, you can inspect the values of the variables in your program at this point in the execution.  You can also add new watches.  Click to add a new watch, and enter `ydiff / xdiff` as the watch expression.  Note that you can even watch expressions, not just variables!
+### Bug 1: slope (walked through)
 
-### Step 4: Fix the Bug!
-What is the value of this watch, and what is its type?  Does its value make more sense given the context of its data type?  What happened to cause this program to fail, and what can be done to fix it?  **Hint**: you may wish to refer to our discussion of [Data Types, Operators, and Expressions](../Activities/Expressions).  Fix the data types of the `xdiff` and `ydiff` inputs so that they divide as floating point values, rather than as integers.
+1. Make the project: `cargo new slope`. Type the slope program from the walk-through (the first one, with the comment at the top) into `src/main.rs`, and run it. It prints `The slope is 0`.
+2. Write your guess in the log before you look at anything else.
+3. Add `dbg!` around `ydiff` and `xdiff`, run it, and put the output in the log. Explain what each value tells you.
+4. Run the program in `gdb`: `break src/main.rs:10`, `run`, `print xdiff`, `print ydiff`, `next`, `next`, `print slope`. Paste the session into the log, and explain it.
+5. Fix the program so that it prints about `0.3333`. Remove the `dbg!` calls. Commit with a message that says what you fixed.
 
-Make the needed repair, then stop and re-run the debugger.  Check the watch expression `ydiff / xdiff` again and verify that it is working correctly.
+### Bug 2: Celsius to Fahrenheit (a table to fill in)
 
-If you would like to re-run the debugger from the beginning, you can stop the current debugging session (because it might think you are still paused at a breakpoint!) using the stop toolbar button at the top of your window, as shown below.  Then, you can start the Debugger using the `Debug` menu like before!
+Make `cargo new celsius` and type in the program from the end of the walk-through. For 40 degrees Celsius, the correct answer is 104. Fill in this table in your log:
 
-![]({{ site.baseurl }}/images/netbeans/debugging/debug-stopdebugger.png)
+| Step | Your entry |
+|-|-|
+| Expected | ____ |
+| Actual | ____ |
+| My guess (written before checking) | ____ |
+| The value of `9 / 5` | ____ (print it) |
+| Fix | ____ |
 
-You can submit this project as usual, by adding your README and exporting the project to a ZIP file for submission.
+Fix the program, and add a unit test (see the testing walk-through) that checks 40 C is 104 F and 0 C is 32 F. Move the conversion into a function `to_fahrenheit(celsius: f64) -> f64` so that you can test it. Run `cargo test`.
 
-## Part 2: Debugging to Find a Bug
+### Bug 3: seats_left (goal only)
 
-Now, open [this NetBeans project](../files/lab-debugging/DebugSample2.zip), and use the debugger to find and fix the error in the program!
+Make `cargo new seats` and type in the `seats_left` program from the walk-through. It panics with `attempt to subtract with overflow` when more students are enrolled than seats. Your goal: change the function so that it handles that case, without a panic. There is more than one reasonable answer: return `0`, or return an `Option` (`None` when over capacity). Choose one, and explain in your log why. Write tests for a normal case, the exactly-full case, and the over-capacity case.
 
-## Part 3: Bug Hunt
+## What to Turn In
 
-On the class activities discussion board, post at least two bugs that you've found in your own code.  Let us know whether it was a syntax error (a typo that prevented your program from running) or a logic error (a program that ran but did something you didn't expect).  Let us know the error message you received, what the problem was, and how you fixed it.  Each student that is the first to discover and report a unique bug will receive 3 points of extra credit on this lab, and up to 15 extra points total!
+Push your work to your `cs173-labs` repository and submit its address. It must contain `debugging/slope`, `debugging/celsius`, `debugging/seats`, and `debugging/DEBUGGING.md`, with no `target/` folders. Answer these questions at the end of your log: What is the difference between a compile error and a runtime error? When would you use `dbg!`, and when would you use the debugger?
 
-## Submission
+## How It Is Graded
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  You can submit multiple zip files, so feel free to export all your projects.
+The rubric counts each bug (the cause, the evidence, and the fix), your log, your tests, and the submission practices that apply to every lab: on time, all files, nothing extraneous, documented, named, and organized.
 
-## Trivia
+## Self-Check
 
-The first computer "bug" is attributed to Grace Hopper, when an actual bug was found in the circuitry of a system, causing the program being executed to fail!  Here's a picture from their engineering journal.
-
-<a title="Courtesy of the Naval Surface Warfare Center, Dahlgren, VA., 1988., Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1945.jpg"><img width="512" alt="First Computer Bug, 1945" src="https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/First_Computer_Bug%2C_1945.jpg"></a>
-
-Did you know that the most copied StackOverflow code snippet (as of 2018) [contained a bug that was only fixed 9 years later](https://www.zdnet.com/article/the-most-copied-stackoverflow-java-code-snippet-contains-a-bug/)?
+- [ ] Each bug has a guess in the log that was written before the fix.
+- [ ] `cargo test` passes in `celsius` and `seats`.
+- [ ] The `dbg!` calls are gone from the finished code.
+- [ ] `git status` is clean, and no `target/` is committed.
+- [ ] You can explain each fix in one sentence.

@@ -12,30 +12,90 @@ info:
     - To run cargo test and pytest inside an ephemeral Docker container
     - To write a small Dockerfile that builds and runs a project's tests
   rubric:
-    - weight: 40
-      description: Container Test Runs
-      preemerging: The tests were not run in a container
-      beginning: The Rust tests ran in a container, but the command is missing or does not remove the container afterward
-      progressing: The Rust tests ran in a container with a command that removes it, and a Dockerfile exists, with a minor error in one of them
-      proficient: The Rust tests and the Python tests both ran in throwaway containers, the commands are recorded in the README, and the Dockerfile builds and runs the tests
-    - weight: 30
-      description: Understanding
-      preemerging: The README does not answer the questions
-      beginning: The README answers some of the questions with a statement of what happened but no reason
-      progressing: The README answers the questions, with a minor gap in an explanation of why
-      proficient: The README explains in your own words what is isolated, what is shared with your computer, and why an exit code matters
-    - weight: 20
-      description: Python Tests
-      preemerging: No Python program or test is provided
-      beginning: A Python program and a test are provided, but the test does not run under pytest
-      progressing: Python tests run and pass under pytest, but cover a single case
-      proficient: Python tests cover a normal case and a boundary case, run in a container, and one deliberately failing test showed a non-zero exit code
+    - weight: 5
+      description: Docker Works (Part 1)
+      preemerging: Docker is not installed and no alternative is used
+      beginning: Docker runs, but the commands are not recorded
+      progressing: The hello-world command is recorded, with a minor error
+      proficient: docker --version and the hello-world run are recorded with --rm
     - weight: 10
-      description: Writeup and Submission
-      preemerging: An incomplete submission is provided
-      beginning: The repository address is submitted, but it is missing required files
-      progressing: The repository is submitted according to the directions with a minor omission
-      proficient: The repository is submitted according to the directions, with a README that gives every command you ran
+      description: Isolation Explained (Part 2)
+      preemerging: The isolation demo was not run
+      beginning: The demo was run, but the README does not explain it
+      progressing: The README explains that the file vanished, without saying what is shared
+      proficient: The README explains what a container can and cannot change on your computer, using the demo
+    - weight: 15
+      description: Rust Tests in a Container (Part 3)
+      preemerging: The tests were not run in a container
+      beginning: The tests ran in a container without --rm, or without the folder shared
+      progressing: The tests ran with --rm and the folder shared, with one flag unexplained
+      proficient: The full command is recorded, the tests pass in the container, and each flag is explained
+    - weight: 10
+      description: Exit Codes
+      preemerging: Exit codes are not mentioned
+      beginning: The exit code is shown for a passing run only
+      progressing: Passing and failing exit codes are shown, without an explanation
+      proficient: Both exit codes were observed after a deliberate failure, and the README explains why a program reading the code needs it
+    - weight: 10
+      description: Dockerfile and .dockerignore (Part 4)
+      preemerging: No Dockerfile exists
+      beginning: A Dockerfile exists but does not build
+      progressing: It builds, but the .dockerignore is missing or the container does not run the tests
+      proficient: The Dockerfile builds, runs cargo test, and is paired with a .dockerignore for target/ and .git/
+    - weight: 5
+      description: Volume versus COPY Explained
+      preemerging: The question is not answered
+      beginning: The answer states a fact but not the difference
+      progressing: The difference is described, with one error
+      proficient: The README explains that -v shares live files and COPY bakes a snapshot into the image
+    - weight: 10
+      description: Python Tests (Part 5)
+      preemerging: No Python program exists
+      beginning: fizz_buzz.py exists but has no test file
+      progressing: Tests exist and run, but cover only one case
+      proficient: Tests cover plain, 3, 5 and 15, and pass under pytest
+    - weight: 5
+      description: Cleanup
+      preemerging: Containers or the image were left behind
+      beginning: The image was left behind
+      progressing: Containers were removed, with a minor leftover
+      proficient: docker ps -a is clean and the cs173-tests image was removed
+    - weight: 5
+      description: Submitted On Time
+      preemerging: The work was submitted after the deliverable closed
+      beginning: The work was submitted more than a few days late
+      progressing: The work was submitted late, within the grace period
+      proficient: The work was pushed and submitted by the due date, with the commit time before the deadline
+    - weight: 5
+      description: "Submission Logistics: All Files Included"
+      preemerging: Several required files are missing, so the work cannot be run or graded
+      beginning: One or two required files are missing, and the grader had to ask for them
+      progressing: All required files are present, with a minor omission (such as the README or a test file)
+      proficient: Every file the instructions list is in the repository, and the repository address was submitted as directed
+    - weight: 5
+      description: "Submission Logistics: Nothing Extraneous"
+      preemerging: The repository holds build output, editor files, secrets, or copied code that is not yours
+      beginning: Build output or stray files (such as target/, __pycache__/, or .DS_Store) are committed
+      progressing: One unneeded file is present
+      proficient: Only the requested files are committed, and build output and editor files are ignored by .gitignore
+    - weight: 5
+      description: Documentation
+      preemerging: There is no README and no comments
+      beginning: The README or the comments are present but do not describe the work
+      progressing: The README describes the work and answers most questions, and comments are present but mostly restate the code
+      proficient: The README describes what was done and how to run it and answers every question, and comments explain non-obvious steps and every function has a doc comment
+    - weight: 5
+      description: Organization and Naming
+      preemerging: Files and folders are named so that their purpose cannot be told
+      beginning: Names are inconsistent, or files are in the wrong folders
+      progressing: Names are clear, with a few that depart from the conventions in the instructions
+      proficient: Files, folders, functions and variables are named as the instructions direct and by Rust conventions, and the repository is easy to navigate
+    - weight: 5
+      description: Code Style
+      preemerging: The code is not formatted and departs significantly from the style guide
+      beginning: The code is only partly formatted
+      progressing: The code is formatted with cargo fmt, with minor departures
+      proficient: The code is formatted with cargo fmt, has no compiler or linter warnings, and follows the course style guide
   readings:
     - rtitle: "Testing in Rust with cargo test (LiaScript)"
       rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-testing.md"

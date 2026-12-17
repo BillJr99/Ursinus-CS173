@@ -353,7 +353,7 @@ schedule:
 - week: "3"
   date: "2"
   title: "Debugging"
-  link: "Activities/Debugging"  
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-debugging.md"
   deliverables:
   - dtitle: "Participation: Participation Pre Assessment Due"
     dlink: "./Assignments/Participation/PreAssessment"
@@ -362,7 +362,7 @@ schedule:
 - week: "3"
   date: "3"
   title: "Boolean Logic Expressions"
-  link: "Activities/Boolean"
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-conditionals.md"
   readings:
   - rtitle: "The Rust Book: Control Flow"
     rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
@@ -374,7 +374,7 @@ schedule:
 - week: "4"
   date: "0"   
   title: "Conditionals"   
-  link: "Activities/Conditionals"
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-conditionals.md"
   readings:
   - rtitle: "The Rust Book: if Expressions"
     rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html#if-expressions"
@@ -422,14 +422,14 @@ schedule:
 - week: "4"
   date: "3"
   title: "Functions"
-  link: "Activities/Functions"
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-functions.md"
   readings:
   - rtitle: "The Rust Book: Functions"
     rlink: "https://doc.rust-lang.org/book/ch03-03-how-functions-work.html"
   - rtitle: "The Rust Book: Packages and Crates"
     rlink: "https://doc.rust-lang.org/book/ch07-01-packages-and-crates.html"
   deliverables:
-  - dtitle: "Programming Assignment: MIDI Audio Handed Out"
+  - dtitle: "Programming Assignment: Audio Synthesis with Functions Handed Out"
     dlink: "Assignments/MIDI" 
     points: 100  
     rubricpath: "_pages/Assignments/Functions/asmt-midi.md"
@@ -468,7 +468,7 @@ schedule:
     dlink: "Modules/Problets/Exercise"  
     points: 3   
     submission_types: "noupload"     
-  - dtitle: "Programming Assignment: MIDI Audio First Draft Due"
+  - dtitle: "Programming Assignment: Audio Synthesis with Functions First Draft Due"
     dlink: "Assignments/MIDI"
     points: 9
     rubricpath: "_pages/Assignments/Functions/asmt-midi.md"
@@ -503,7 +503,7 @@ schedule:
     dlink: "Labs/AverageFunction"  
     points: 100  
     rubricpath: "_pages/Labs/Functions/lab-averagingfunctions.md"
-  - dtitle: "Programming Assignment: MIDI Audio Due"
+  - dtitle: "Programming Assignment: Audio Synthesis with Functions Due"
     dlink: "Assignments/MIDI"    
     points: 100
     rubricpath: "_pages/Assignments/Functions/asmt-midi.md"

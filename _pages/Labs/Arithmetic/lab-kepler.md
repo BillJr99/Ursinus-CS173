@@ -12,102 +12,84 @@ info:
     - To implement an arithmetic expression into executable code
     - To map variables to expression parameters
   rubric:
-    - weight: 6
-      description: "Constants M and G declared as final double"
-      preemerging: "The constants are not declared, or are typed in the formula only"
-      beginning: "Only one constant is declared, or the values are wrong"
-      progressing: "Both are final doubles but a capital-letter name or one value is wrong (M is 1.989e30, G is 6.6743015e-11)"
-      proficient: "M is a final double equal to 1.989e30 and G is a final double equal to 6.6743015e-11, with capital-letter constant names"
-    - weight: 6
-      description: "Planet mass m and semi-major axis a from the table"
-      preemerging: "No planet values are used"
-      beginning: "Values are used for fewer than half of the planets, or values do not match the table"
-      progressing: "Values match the table for most planets but one is mistyped"
-      proficient: "Each planet has its own double m and a variable (such as venusM and venusA) with the values from the table"
-    - weight: 7
-      description: "Convert AU to meters with a constant"
-      preemerging: "No conversion is done"
-      beginning: "The conversion is done with the wrong factor or only for some planets"
-      progressing: "The conversion uses 1.49597870700e11 but typed in place instead of a constant, or is missed for one planet"
-      proficient: "The factor 1.49597870700e11 is a declared constant and each planet's a is multiplied by it before use"
-    - weight: 14
-      description: "Implement Kepler's formula T = sqrt(4 pi^2 a^3 / (G(M + m)))"
-      preemerging: "The formula is missing or does not compile"
-      beginning: "The formula is attempted but has a major error, for example a wrong operator or a dropped term"
-      progressing: "The formula is correct for most planets but has one small error (for example, a pow that uses the wrong exponent)"
-      proficient: "The formula is correct and computed in separate named steps (numerator, denominator, quotient and square root) for every planet"
-    - weight: 5
-      description: "Uses Math.sqrt, Math.pow and Math.PI"
-      preemerging: "None of these is used and values are typed in"
-      beginning: "Math.PI is typed as a number, or ^ is used for powers"
-      progressing: "Two of the three are used correctly"
-      proficient: "Math.sqrt, Math.pow and Math.PI are all used correctly, with no ^ operator for powers"
-    - weight: 7
-      description: "Convert T from seconds to days"
-      preemerging: "T is printed in seconds"
-      beginning: "A conversion is done with the wrong factor"
-      progressing: "The factor is right but uses integer division or is typed as one unexplained number"
-      proficient: "T is divided by the seconds in a day (24 times 60 times 60) using double arithmetic, so the result is in Earth days"
     - weight: 10
-      description: "Print the orbital period for every planet"
-      preemerging: "No periods are printed"
-      beginning: "Periods are printed for fewer than half of the planets"
-      progressing: "Periods are printed for most planets but one is missing or unlabeled"
-      proficient: "The program prints a labeled orbital period in days for all nine bodies in the table"
-    - weight: 8
-      description: "Output matches the table"
-      preemerging: "The output is far from the table values (off by more than 10 percent)"
-      beginning: "Some planets are within 1 percent of the table and others are not"
-      progressing: "Most planets are within 1 percent of the table, with one planet off"
-      proficient: "Every printed period is close to the table's approximate length of year (for example, Earth near 365.26 days)"
-    - weight: 12
-      description: "README answers to the written questions"
-      preemerging: "The README has no answers to the bolded or listed questions"
-      beginning: "The README answers fewer than half of the questions, or the answers are one-word guesses; questions: the code for a cubed, Math.PI squared, the denominator and the numerator, and which variables change per planet and which are reused"
-      progressing: "The README answers most of the questions with correct reasoning, but one is missing or incomplete; questions: the code for a cubed, Math.PI squared, the denominator and the numerator, and which variables change per planet and which are reused"
-      proficient: "The README answers every question correctly in full sentences that show your reasoning; questions: the code for a cubed, Math.PI squared, the denominator and the numerator, and which variables change per planet and which are reused"
-    - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted 6 or more days after the due date (after the 10 day window closed), or never submitted"
-      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)"
-      progressing: "Submitted 1 to 2 days after the due date (10 to 20 percent late penalty)"
-      proficient: "Submitted on or before the due date and time"
-    - weight: 3
-      description: "Submission logistics"
-      preemerging: "The submission is in the wrong place or format (for example, a project folder, a screenshot, or a link instead of an exported ZIP) and cannot be opened"
-      beginning: "The submission is in the right place but is not the exported project ZIP, or more than one conflicting submission was made"
-      progressing: "The exported project ZIP was submitted once in the right place, with one minor issue (for example, it was exported before the README was saved, or the ZIP has a different name than the project)"
-      proficient: "One exported project ZIP was submitted in the right place, it opens without errors, and it contains the saved README"
-    - weight: 4
-      description: "All required files included"
-      preemerging: "Two or more required files are missing (for example, no README and no source file)"
-      beginning: "One required file is missing, or a file is present but empty or does not open; expected: the exported project ZIP, the .java source file(s) and the saved README"
-      progressing: "Every required file is present and opens, but one is incomplete (for example, a README that stops partway); expected: the exported project ZIP, the .java source file(s) and the saved README"
-      proficient: "Every required file is present, complete and opens; expected: the exported project ZIP, the .java source file(s) and the saved README"
-    - weight: 3
-      description: "Nothing extraneous"
-      preemerging: "The ZIP is mostly extra material (build output, compiled files, or several old copies of the project)"
-      beginning: "The ZIP contains a large amount of extra material (for example, a build or dist folder, or several copies of the project)"
-      progressing: "The ZIP contains one or two stray items (for example, a compiled .class file, IDE settings folder, or OS file such as .DS_Store)"
-      proficient: "The ZIP contains only the project source, the assignment files and the README, with no build output, compiled files, IDE or OS junk, or duplicate copies"
-    - weight: 3
-      description: "Organization and formatting"
-      preemerging: "Code is not indented or spaced consistently, and the project layout is hard to follow"
-      beginning: "Indentation or spacing is inconsistent in several places, or the code is not in a logical order"
-      progressing: "Indentation and spacing are consistent with a few isolated slips, and the project layout is logical"
-      proficient: "Indentation and spacing are consistent throughout, blocks are in a logical order, and the project layout is clear"
-    - weight: 3
-      description: "Naming"
-      preemerging: "Most names do not follow the course Style Guide (for example, single-letter variable names, or names that do not describe what they hold)"
-      beginning: "Several names break the Style Guide, or required names given on this page are not used; planet variables carry the planet name (for example, venusM and venusA)"
-      progressing: "Names follow the Style Guide and the required names from this page, with one or two exceptions"
-      proficient: "Every class, function and variable name follows the Style Guide (camelCase, descriptive), and every name this page requires is spelled exactly as given; planet variables carry the planet name (for example, venusM and venusA)"
+      description: Constants
+      preemerging: Values are typed into formulas as bare numbers
+      beginning: Some constants are named, but not in capitals or not as f64
+      progressing: All needed constants are named, with a minor inconsistency
+      proficient: M, G, meters per AU, and seconds per day are named constants in capitals, declared once and reused
+    - weight: 10
+      description: Unit Conversions
+      preemerging: Neither conversion is made
+      beginning: One conversion (AU to meters, or seconds to days) is made
+      progressing: Both are made, with one error
+      proficient: The axis is converted from AU to meters and the period from seconds to days, each with a named constant
+    - weight: 15
+      description: Kepler's Formula (Mercury)
+      preemerging: The formula is not implemented
+      beginning: The formula is implemented but the answer is far from 87.97 days
+      progressing: The answer is close, with a minor error
+      proficient: The result is within 0.1 percent of the table for Mercury, computed as separate named steps
+    - weight: 10
+      description: Venus
+      preemerging: Venus is missing
+      beginning: Venus is present but incorrect
+      progressing: Venus is correct, but the variable names collide or are unclear
+      proficient: Venus prints about 224.7 days with clearly named variables
+    - weight: 10
+      description: All Nine Bodies
+      preemerging: Only one or two bodies are printed
+      beginning: Several bodies are printed
+      progressing: Seven or eight of nine are printed correctly
+      proficient: All nine periods are printed and each is close to the table value
     - weight: 5
-      description: "Documentation"
-      preemerging: "There is no README and no comments or Javadoc"
-      beginning: "A README or comments are present but thin: the README does not say how to run the program, or comments only restate the code"
-      progressing: "The README and comments cover most of what is needed, with one gap (for example, a function without a Javadoc comment, or no instructions for running)"
-      proficient: "The README describes what you did, how you did it and how to run the program, and every function has a Javadoc comment with its parameters and return value"
+      description: Readable Steps
+      preemerging: The formula is one long line
+      beginning: Some parts are named
+      progressing: Most parts are named
+      proficient: Numerator, denominator, and quotient each have their own names
+    - weight: 10
+      description: README Questions
+      preemerging: The questions are not answered
+      beginning: One or two are answered
+      progressing: Most are answered
+      proficient: Every question is answered, including which variables change per planet
+    - weight: 5
+      description: Submitted On Time
+      preemerging: The work was submitted after the deliverable closed
+      beginning: The work was submitted more than a few days late
+      progressing: The work was submitted late, within the grace period
+      proficient: The work was pushed and submitted by the due date, with the commit time before the deadline
+    - weight: 5
+      description: "Submission Logistics: All Files Included"
+      preemerging: Several required files are missing, so the work cannot be run or graded
+      beginning: One or two required files are missing, and the grader had to ask for them
+      progressing: All required files are present, with a minor omission (such as the README or a test file)
+      proficient: Every file the instructions list is in the repository, and the repository address was submitted as directed
+    - weight: 5
+      description: "Submission Logistics: Nothing Extraneous"
+      preemerging: The repository holds build output, editor files, secrets, or copied code that is not yours
+      beginning: Build output or stray files (such as target/, __pycache__/, or .DS_Store) are committed
+      progressing: One unneeded file is present
+      proficient: Only the requested files are committed, and build output and editor files are ignored by .gitignore
+    - weight: 5
+      description: Documentation
+      preemerging: There is no README and no comments
+      beginning: The README or the comments are present but do not describe the work
+      progressing: The README describes the work and answers most questions, and comments are present but mostly restate the code
+      proficient: The README describes what was done and how to run it and answers every question, and comments explain non-obvious steps and every function has a doc comment
+    - weight: 5
+      description: Organization and Naming
+      preemerging: Files and folders are named so that their purpose cannot be told
+      beginning: Names are inconsistent, or files are in the wrong folders
+      progressing: Names are clear, with a few that depart from the conventions in the instructions
+      proficient: Files, folders, functions and variables are named as the instructions direct and by Rust conventions, and the repository is easy to navigate
+    - weight: 5
+      description: Code Style
+      preemerging: The code is not formatted and departs significantly from the style guide
+      beginning: The code is only partly formatted
+      progressing: The code is formatted with cargo fmt, with minor departures
+      proficient: The code is formatted with cargo fmt, has no compiler or linter warnings, and follows the course style guide
   readings:
     - rtitle: "Data Types and Variables Walk-Through (LiaScript)"
       rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-types.md"
