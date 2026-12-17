@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/Encodings/Module3
 title: "CS173: Intro to Computer Science - Numerical Encodings (Floating Point)"
+tags:
+  - encodings
 
 
 info:

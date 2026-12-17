@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/Testing/Module
 title: "CS173: Intro to Computer Science - Unit Testing in NetBeans"
+tags:
+  - testing
 
 
 info:

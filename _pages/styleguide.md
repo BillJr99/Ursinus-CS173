@@ -2,12 +2,14 @@
 layout: default-standard
 permalink: /Style-Guide
 title: "CS173: Intro to Computer Science - Style Guide"
+tags:
+  - style
+  - guide
 
 
 ---
-# {{ page.title }}
 
-# Style Guide
+## Style Guide
 
 As we've discussed and experienced, it's possible to write code that
 works, but which is completely unreadable and difficult to debug as a
@@ -23,32 +25,32 @@ Schilling](https://web.archive.org/web/20220815213157/https://www.ursinus.edu/li
 On many assignments, a portion of the grade will depend on adhering to these
 rules.
 
-## All rules:
+### All rules:
 
-* [Indentation/Brackets](#indentation)
-* [Naming Conventions](#naming)
-* [Documentation: Overview](#documentationoverview)
-* [Documentation: Inline Code](#documentationinline)
-* [Documentation: Methods](#documentationmethods)
-* [Appropriate Loop Choices](#loopchoices)
-* [Exiting Appropriately](#exiting)
-* [The Break Command](#breaking)
-* [The GOTO Command](#goto)
-* [Positive Boolean Variable Names](#boolean)
-* [Boolean Variable Comparisons](#booleancompare)
-* [Breaking Up Long Boolean Statements](#booleanbreakup)
-* [Robustness](#robustness)
-* [No Magic Numbers!](#magicnumbers)
-* [Capitalizing Final Variables](#finalcaps)
-* [Methods Returning At The End](#methodsreturn)
-* [Efficiently Written Code](#efficient)
-* [Avoid Compound Method Calls](#compoundmethods)
-* [Text Input Prompts](#textprompts)
-* [Variable Scoping](#variablescoping)
+- [Indentation/Brackets](#indentation)
+- [Naming Conventions](#naming)
+- [Documentation: Overview](#documentationoverview)
+- [Documentation: Inline Code](#documentationinline)
+- [Documentation: Methods](#documentationmethods)
+- [Appropriate Loop Choices](#loopchoices)
+- [Exiting Appropriately](#exiting)
+- [The Break Command](#breaking)
+- [The GOTO Command](#goto)
+- [Positive Boolean Variable Names](#boolean)
+- [Boolean Variable Comparisons](#booleancompare)
+- [Breaking Up Long Boolean Statements](#booleanbreakup)
+- [Robustness](#robustness)
+- [No Magic Numbers!](#magicnumbers)
+- [Capitalizing Final Variables](#finalcaps)
+- [Methods Returning At The End](#methodsreturn)
+- [Efficiently Written Code](#efficient)
+- [Avoid Compound Method Calls](#compoundmethods)
+- [Text Input Prompts](#textprompts)
+- [Variable Scoping](#variablescoping)
 
 <a name="indentation"></a>
 
-# Indentation / Brackets
+## Indentation / Brackets
 
 All code must follow proper indentation and bracket conventions. This
 includes, but is not limited to, conditionals, loops, and methods.
@@ -59,7 +61,7 @@ conditional statement, but before you type anything in it. If you go
 completely off the rails, Netbeans can save you if you click
 `Source->Format`
 
-### Bad Code
+#### Bad Code
 
 First of all, this code is missing brackets around the if statement.
 This makes it easy to have a bug if you decide to add the line, because
@@ -77,7 +79,7 @@ for multiply nested blocks.
                     ]]></script>  
 <a href="https://billjr99.github.io/Ursinus-CS173/viz/#cs173-styleguide-1">Visualize this example</a> <!-- code-viz link -->
 
-### Good Code
+#### Good Code
 
 Here's a better version of the above example, in which brackets are
 applied and aligned properly
@@ -95,7 +97,7 @@ applied and aligned properly
 
 <a name="naming"></a>
 
-# Naming Conventions
+## Naming Conventions
 
 -   Variable and method names should be in [camel
     case](https://en.wikipedia.org/wiki/Camel_case); that is, the first
@@ -109,7 +111,7 @@ applied and aligned properly
 -   Method names should start with a verb (this includes boolean methods
     that start with the verb "is").
 
-### Bad Code
+#### Bad Code
 
 The names of the variables are not descriptive, and the method is not
 written as a verb or in camel case.
@@ -125,7 +127,7 @@ written as a verb or in camel case.
     }
 ]]></script>  
 
-### Good Code
+#### Good Code
 
 The method is now a verb that describes what it does, and its name and
 all variables are written in camel case (assuming "halfstep" is one
@@ -144,7 +146,7 @@ word) and in descriptive language.
 
 <a name="documentationoverview"></a>
 
-# Documentation: Overview
+## Documentation: Overview
 
 All files must have comments near the top of the main program’s file
 containing the following information: Author’s name, Assignment name,
@@ -157,28 +159,28 @@ example, here's a comment at the top of a file
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     /**
-    * The Stack class represents a last-in-first-out stack of objects. 
-    * @author  Chris Tralie CS 173
-    * @version 0.1, January 2020
-    * Note that this version is not thread safe.
+    - The Stack class represents a last-in-first-out stack of objects. 
+    - @author  Chris Tralie CS 173
+    - @version 0.1, January 2020
+    - Note that this version is not thread safe.
     */ 
 ]]></script>
 
 <a name="documentationinline"></a>
 
-# Documentation: Inline code
+## Documentation: Inline code
 
 All variables (except for loop counters) must be documented. Do not
 state the obvious. This clutters up your code and does not convey any
 information to the reader.
 
-### Bad Code
+#### Bad Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     int numCounter;  	//counts numbers
 ]]></script>
 
-### Good Code
+#### Good Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     int numCounter; 	// Keeps track of how many 
@@ -187,7 +189,7 @@ information to the reader.
 
 <a name="documentationmethods"></a>
 
-# Documentation: Methods
+## Documentation: Methods
 
 All methods will have documentation including, but not limited to:
 
@@ -209,19 +211,19 @@ of what it should look like:
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     /**
-     * Returns an Image object that can then be painted on the screen. 
-     * The url argument must specify an absolute {@link URL}. The name
-     * argument is a specifier that is relative to the url argument. 
-     * <p>
-     * This method always returns immediately, whether or not the 
-     * image exists. When this applet attempts to draw the image on
-     * the screen, the data will be loaded. The graphics primitives 
-     * that draw the image will incrementally paint on the screen. 
+     - Returns an Image object that can then be painted on the screen. 
+     - The url argument must specify an absolute {@link URL}. The name
+     - argument is a specifier that is relative to the url argument. 
+     - <p>
+     - This method always returns immediately, whether or not the 
+     - image exists. When this applet attempts to draw the image on
+     - the screen, the data will be loaded. The graphics primitives 
+     - that draw the image will incrementally paint on the screen. 
      *
-     * @param  url  an absolute URL giving the base location of the image
-     * @param  name the location of the image, relative to the url argument
-     * @return      the image at the specified URL
-     * @see         Image
+     - @param  url  an absolute URL giving the base location of the image
+     - @param  name the location of the image, relative to the url argument
+     - @return      the image at the specified URL
+     - @see         Image
      */
     public Image getImage(URL url, String name) {
         Image image = null;
@@ -236,14 +238,14 @@ of what it should look like:
 
 <a name="loopchoices"></a>
 
-# Appropriate Loop Choices
+## Appropriate Loop Choices
 
 Code will be graded on appropriate loop choice. Using a while where a
 for loop is more appropriate will result in a deduction. You should use
 a do while loop where appropriate. Breaking out of a loop for any
 condition aside from the loop control will result in a deduction.
 
-### Bad Code
+#### Bad Code
 
 Since the loop below starts at 0 and stops at 9, a for loop is much more
 appropriate. Furthermore, the code uses a break statement, which can be
@@ -261,7 +263,7 @@ confusing.
     }
 ]]></script>
 
-### Good Code
+#### Good Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     int sum = 0;
@@ -270,7 +272,7 @@ confusing.
     }
 ]]></script>
 
-### Bad Code
+#### Bad Code
 
 As another example, the code below would be better stylistically in a do
 while loop
@@ -282,7 +284,7 @@ while loop
     }
 ]]></script>
 
-### Good Code
+#### Good Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     int choice = -1;
@@ -294,7 +296,7 @@ while loop
 
 <a name="exiting"></a>
 
-# Exiting Appropriately
+## Exiting Appropriately
 
 Ending the program anywhere except for the last line of the main will
 result in a deduction. (In other words, no `exit(0)` in the middle of
@@ -302,14 +304,14 @@ your code)
 
 <a name="breaking"></a>
 
-# The Break Command
+## The Break Command
 
 The `break` command should only appear in a `switch` statement, and not
 in a loop.
 
 <a name="goto"></a>
 
-# The GOTO Command
+## The GOTO Command
 
 Do not use `goto` anywhere in your code! It is an artifact from older
 programming languages and leads to [spaghetti
@@ -317,7 +319,7 @@ code](https://en.wikipedia.org/wiki/Spaghetti_code).
 
 <a name="boolean"></a>
 
-# Positive Boolean Variable Names
+## Positive Boolean Variable Names
 
 To avoid confusion, boolean variable names should convey the positive
 case. In other words `isReady`, `isValid`, `isProperTime` are good
@@ -326,13 +328,13 @@ Boolean variable names. Some not so good names are `readyCheck`,
 
 <a name="booleancompare"></a>
 
-# Boolean Variable Comparisons
+## Boolean Variable Comparisons
 
 Conditional checks must not compare booleans to `true` or `false`.
 
-## Example 1:
+### Example 1:
 
-### Bad Code
+#### Bad Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     if ((isValid == true) || (isReady == false)) {
@@ -340,7 +342,7 @@ Conditional checks must not compare booleans to `true` or `false`.
     }
 ]]></script>
 
-### Good Code
+#### Good Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     if (isValid || !isReady) {
@@ -348,9 +350,9 @@ Conditional checks must not compare booleans to `true` or `false`.
     }
 ]]></script>
 
-## Example 2:
+### Example 2:
 
-### Bad Code
+#### Bad Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     // This code "toggles" a boolean variable
@@ -363,7 +365,7 @@ Conditional checks must not compare booleans to `true` or `false`.
     }
 ]]></script>
 
-### Good Code
+#### Good Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     isToggled = !isToggled;
@@ -371,12 +373,12 @@ Conditional checks must not compare booleans to `true` or `false`.
 
 <a name="booleanbreakup"></a>
 
-# Breaking Up Long Boolean Statements
+## Breaking Up Long Boolean Statements
 
 Long conditionals should not appear as `while` or `if` conditions. Use a
 `boolean` variables for readability and self-documentation
 
-### Bad Code
+#### Bad Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     if ((value <10) || (value >45)) || (response ==”t”) && ((season ==FALL) || (season==SPRING))){
@@ -384,7 +386,7 @@ Long conditionals should not appear as `while` or `if` conditions. Use a
     };
 ]]></script>
 
-### Good Code
+#### Good Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     //check if price is ok, consumer agrees, and time is right
@@ -399,14 +401,14 @@ Long conditionals should not appear as `while` or `if` conditions. Use a
 
 <a name="robustness"></a>
 
-# Robustness
+## Robustness
 
 All input must be checked. Bad input must be handled gracefully; code
 must not crash on any inputs. Bad input must not be handled silently. If
 the user gives bad input, they must be notified and given a choice to
 re-enter or quit the program.
 
-### Bad Code
+#### Bad Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     // Code to convert a fraction to a decimal
@@ -418,7 +420,7 @@ re-enter or quit the program.
     System.out.println(num/denom);
 ]]></script>
 
-### Good Code
+#### Good Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     // Code to convert a fraction to a decimal
@@ -439,13 +441,13 @@ re-enter or quit the program.
 
 <a name="magicnumbers"></a>
 
-# No Magic Numbers!
+## No Magic Numbers!
 
 A "magic number" is a number in the program that should be defined as a
 final constant, especially if it's used more than once, since the
 programmer only has to update it in one place to change all instances.
 
-### Bad Code
+#### Bad Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     double Td = 44100/(440*Math.pow(2, 1/12.0));
@@ -454,7 +456,7 @@ programmer only has to update it in one place to change all instances.
     int N = (int)(Math.round(44100*duration));
 ]]></script>
 
-### Good Code
+#### Good Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     // The sample rate
@@ -472,17 +474,17 @@ programmer only has to update it in one place to change all instances.
 
 <a name="finalcaps"></a>
 
-# Capitalizing Final Variables
+## Capitalizing Final Variables
 
 All final variables must be in all caps.
 
-### Bad Code
+#### Bad Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     public static final int secondsInDay = 24*3600;
 ]]></script>
 
-### Good Code
+#### Good Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     public static final int SECONDS_IN_DAY = 24*3600;
@@ -491,11 +493,11 @@ All final variables must be in all caps.
 
 <a name="methodsreturn"></a>
 
-# Methods Returning At The End
+## Methods Returning At The End
 
 Methods may only return at the end of the method, not in the middle
 
-### Bad Code
+#### Bad Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     public static boolean isEven(int x) {
@@ -506,7 +508,7 @@ Methods may only return at the end of the method, not in the middle
     }
 ]]></script>
 
-### Good Code
+#### Good Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     public static boolean isEven(int x) {
@@ -520,7 +522,7 @@ Methods may only return at the end of the method, not in the middle
 
 <a name="efficient"></a>
 
-# Efficiently Written Code
+## Efficiently Written Code
 
 Code must be efficient as possible without sacrificing readability. This
 includes, but is not limited to chaining your if statements, using the
@@ -530,18 +532,18 @@ smallest data type necessary. For instance, if the user is to answer
 
 <a name="compoundmethods"></a>
 
-# Avoid Compound Method calls
+## Avoid Compound Method calls
 
 Compounding methods and parameters makes your code difficult to read and
 debug, so split up method calls using variables when appropriate.
 
-### Bad Code
+#### Bad Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     int myInt = Integer.parseInt(in.getLine().charAt(2));
 ]]></script>
 
-### Good Code
+#### Good Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     String inputLine = in.getLine();
@@ -551,20 +553,20 @@ debug, so split up method calls using variables when appropriate.
 
 <a name="textprompts"></a>
 
-# Text Input Prompts
+## Text Input Prompts
 
 Prompts must be meaningful and input must appear on the same line as the
 prompt. There must be a space between the prompt and the input the user
 gives.
 
-### Bad Code
+#### Bad Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     System.out.println("Enter something");
     int x = in.nextInt();
 ]]></script>
 
-### Good Code
+#### Good Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     System.out.print("Please enter a prime number: ");
@@ -573,12 +575,12 @@ gives.
 
 <a name="variablescoping"></a>
 
-# Variable Scoping
+## Variable Scoping
 
 All variable declarations must be within the scope of a method unless
 the professor gives permission to put a variable within the class scope.
 
-### Bad Code
+#### Bad Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     int[] refs = {3,28,7,4,9,6,11,8,5,10,7,12};
@@ -598,7 +600,7 @@ the professor gives permission to put a variable within the class scope.
     }
 ]]></script>
 
-### Good Code
+#### Good Code
 
 <script type="syntaxhighlighter" class="brush: cpp"><![CDATA[
     public static int getWeekday(int year, int month, int day) {

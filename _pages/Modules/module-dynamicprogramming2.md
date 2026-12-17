@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/DynamicProgramming/Module2
 title: "CS173: Intro to Computer Science - Dynamic Programming"
+tags:
+  - dynamicprogramming
 
 
 info:

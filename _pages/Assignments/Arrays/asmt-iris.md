@@ -211,11 +211,11 @@ At first glance, this seems like a lot of work!  Before you start writing code, 
 
 Here are a few questions to consider about the data:
 
-* **Which column/feature (i.e., the "sepal length") best separates the `setosa` and the `versicolor` flowers?**
-* **Which column best separates the `setosa` and the `virginica` flowers?  Which column seems the best overall?**  
-* **Do any columns appear to do a poor job separating any of the classes?**  
-* **Which columns would you use for our approach?**  
-* **Based on your findings, which two flowers do you think are most easily distinguished between each other, and why?**
+- **Which column/feature (i.e., the "sepal length") best separates the `setosa` and the `versicolor` flowers?**
+- **Which column best separates the `setosa` and the `virginica` flowers?  Which column seems the best overall?**  
+- **Do any columns appear to do a poor job separating any of the classes?**  
+- **Which columns would you use for our approach?**  
+- **Based on your findings, which two flowers do you think are most easily distinguished between each other, and why?**
 
 Finally, remove the columns you selected based on the Linear Fisher Discriminant, and plot your new classification accuracies for N=1, 5, 10, and the whole dataset like you did in that part.  **Did you sacrifice any classification accuracy (and how much, if so) by removing one or more columns with relatively low LDA score?**
 

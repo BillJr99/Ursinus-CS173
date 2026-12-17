@@ -116,10 +116,10 @@ Here is a [list of all the functions provided by StdDraw](https://introcs.cs.pri
 ## Part 1: Drawing Faces
 Using the `StdDraw` methods and examples above, try drawing a "happy face" at the center of the window.  Recall that the coordinate plane of the window on the x and y axes ranges from 0 to 1, so your coordinates should always be in this range.  Your happy face should have:
 
-* a circle for a face
-* circles for eyes inside the face circle
-* an arc for the nose 
-* an arc for the smile  
+- a circle for a face
+- circles for eyes inside the face circle
+- an arc for the nose 
+- an arc for the smile  
 
 For fun, you can add some eyebrows with arcs, too!
 

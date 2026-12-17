@@ -44,7 +44,7 @@ jobs:
       # STYLE.md rules (Ursinus-Boilerplate-Layouts). --warn-only until this course's pages are
       # converted; remove the flag when the check is clean.
       - name: Check page format
-        run: python3 code/course/format_check.py --warn-only
+        run: python3 code/course/format_check.py
 
       - name: Check the schedule still parses
         run: |

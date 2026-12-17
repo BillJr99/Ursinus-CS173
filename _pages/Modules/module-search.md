@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/Search/Module
 title: "CS173: Intro to Computer Science - Linear Search Dance"
+tags:
+  - search
 
 
 info:

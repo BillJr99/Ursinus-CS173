@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/InsertionSort/Module
 title: "CS173: Intro to Computer Science - Insertion Sort"
+tags:
+  - insertionsort
 
 
 info:

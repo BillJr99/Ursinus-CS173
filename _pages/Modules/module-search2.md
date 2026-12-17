@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/Search/Module2
 title: "CS173: Intro to Computer Science - Binary Search Dance"
+tags:
+  - search
 
 
 info:

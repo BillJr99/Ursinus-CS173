@@ -51,10 +51,10 @@ This activity is adapted from Prof. Mongan's assignments in communications and i
 ## Background: Sending Secrets
 If you had to pass secret messages around the room, but had to do so by passing notes to the people immediately adjacent to you, how could you go about "securing" the messages so that only your partner at the other side of the room could read your note?  You and your partner would have to agree on some encoding for the message.  Many such encodings exist:
 
-* [Caesar Cipher](https://en.wikipedia.org/wiki/Caesar_cipher)
-* [One-Time Pad](https://en.wikipedia.org/wiki/One-time_pad)
-* [Linear Feedback Shift Register](https://en.wikipedia.org/wiki/Linear-feedback_shift_register)
-* [The Enigma Machine](https://en.wikipedia.org/wiki/Enigma_machine)
+- [Caesar Cipher](https://en.wikipedia.org/wiki/Caesar_cipher)
+- [One-Time Pad](https://en.wikipedia.org/wiki/One-time_pad)
+- [Linear Feedback Shift Register](https://en.wikipedia.org/wiki/Linear-feedback_shift_register)
+- [The Enigma Machine](https://en.wikipedia.org/wiki/Enigma_machine)
 
 One limitation is that you and your partner must agree upon the details of the encoding.  But how do you exchange that information?  You'd have to pass it through your neighbors again, and thus would not be a secret.  Public Key Cryptography provides us with mechanisms by which we can generate a key (a basis for an encoding), and make just enough information about it publicly available that others can use it to secure messages to us.  Everyone gets to see this information - it's enough to encrypt a message, but, amazingly, it's not enough to decrypt it!  Often, these cryptosystems are used to generate and send symmetric keys like the ones above, and this is the subject of secure [Key Exchange](https://en.wikipedia.org/wiki/Key_exchange) algorithms.
 

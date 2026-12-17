@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/NetBeans/Module
 title: "CS173: Intro to Computer Science - Installing NetBeans"
+tags:
+  - netbeans
 
 
 info:

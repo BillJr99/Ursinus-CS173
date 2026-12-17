@@ -60,10 +60,10 @@ final double VARIABLE_NAME = 123.456;
 
 (note the use of the `final` keyword, which means that the assigned value cannot be changed, and the capital letters for the variable name, which quickly indicates to a programmer that the value is indeed a constant).
 
-* <span>\\(M = 1.989 \times 10^{30} kg\\)</span> 
-    * This is represented in Java as 1.989e30
-* <span>\\(G = 6.6743015 \times 10^{-11} \frac{meters^{3}}{kg \times sec^{2}}\\)</span> 
-    * This is represented in Java as 6.6743015e-11
+- <span>\\(M = 1.989 \times 10^{30} kg\\)</span> 
+    - This is represented in Java as 1.989e30
+- <span>\\(G = 6.6743015 \times 10^{-11} \frac{meters^{3}}{kg \times sec^{2}}\\)</span> 
+    - This is represented in Java as 6.6743015e-11
 
 The following table provides your inputs for the planetary mass and semi-major axis length, as well as an approximate length of the year on that planet in Earth Days (to help you check your output).  These are approximations, so your values might be a little different because we're rounding some values, but this should give you a rough idea of the values you'll get.
 
@@ -113,15 +113,15 @@ Just as you converted Astronomical Units (AU) to meters, Kepler's formula yields
 ## What To Do
 I strongly suggest computing the portions of this formula one item at a time, rather than implementing the entire formula as a single line of code.  Thus, I would compute the numerator separately from the denominator, then compute the square root of the quotient.  You might even compute the division first and then separately take the square root of it.  This keeps your code short and your arithmetic concise, and each of these makes your code easier to read, understand, and fix!
 
-* First, begin by declaring a `final double` variable `M`, and setting it to the value `1.989e30`.
-* Next, declare another `final double` variable `G`, with the value `6.6743015e-11`.
-* Then, using the table above, declare `double` variables `m` and `a`, equal to the values in the table for one of the planets.  If you choose Venus, I suggest naming the variables `venusM` and `venusA`, so that you will know which ones are which later when computing the rest of the planetary orbits!
-* Multiply `a` by `1.49597870700e11` to convert it from AU to meters.  Create a constant variable to represent the value `1.49597870700e11`, so that you can re-use this for each planet later.
-* Implement Kepler's Formula to compute `T`, the orbital period in seconds.  I recommend computing each part of the formula as a separate variable to make the code easier to write (and to read!).  For example, you might create a variable whose value is `M + m` first, and then multiply that by `G`.  Another variable could hold the numerator, which you might set to `4` before multiplying itself by `Math.PI` squared, and multiply that again by a "cubed."  Then you can divide those two variables as a new variable, and take the square root of that resulting variable.  There are many correct ways of doing this, though, so you don't have to follow this plan exactly!  This is just one approach that you are welcome to use.
-* Convert `T` from seconds to days by dividing by the number of seconds in a day.  If you'd like, you can do this by dividing by the number of seconds in a minute, then dividing that by the number of minutes in an hour, and then dividing that by the number of hours in a day.
-* Print `T`, the orbital period in days.  You can check your work using the table above, which provides the approximate period in days for each planet.  Note that you should print the variable, so no quotes are used inside the print statement (otherwise it would just print the name of the variable as text!).  See the reading links at the top of this lab for an example of how to print!
-* Repeat this process for the remaining planets, such that your program prints out all of the orbital periods when you run it.  For now, you can copy and paste your code and modify the variable values to do this, but we'll learn an easier way soon!
-* Don't forget to comment your code to describe what you are doing using `//`, and write up a README describing what you have done to accompany your submission.  You can save your README file in your project directory.  
-* When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  
+- First, begin by declaring a `final double` variable `M`, and setting it to the value `1.989e30`.
+- Next, declare another `final double` variable `G`, with the value `6.6743015e-11`.
+- Then, using the table above, declare `double` variables `m` and `a`, equal to the values in the table for one of the planets.  If you choose Venus, I suggest naming the variables `venusM` and `venusA`, so that you will know which ones are which later when computing the rest of the planetary orbits!
+- Multiply `a` by `1.49597870700e11` to convert it from AU to meters.  Create a constant variable to represent the value `1.49597870700e11`, so that you can re-use this for each planet later.
+- Implement Kepler's Formula to compute `T`, the orbital period in seconds.  I recommend computing each part of the formula as a separate variable to make the code easier to write (and to read!).  For example, you might create a variable whose value is `M + m` first, and then multiply that by `G`.  Another variable could hold the numerator, which you might set to `4` before multiplying itself by `Math.PI` squared, and multiply that again by a "cubed."  Then you can divide those two variables as a new variable, and take the square root of that resulting variable.  There are many correct ways of doing this, though, so you don't have to follow this plan exactly!  This is just one approach that you are welcome to use.
+- Convert `T` from seconds to days by dividing by the number of seconds in a day.  If you'd like, you can do this by dividing by the number of seconds in a minute, then dividing that by the number of minutes in an hour, and then dividing that by the number of hours in a day.
+- Print `T`, the orbital period in days.  You can check your work using the table above, which provides the approximate period in days for each planet.  Note that you should print the variable, so no quotes are used inside the print statement (otherwise it would just print the name of the variable as text!).  See the reading links at the top of this lab for an example of how to print!
+- Repeat this process for the remaining planets, such that your program prints out all of the orbital periods when you run it.  For now, you can copy and paste your code and modify the variable values to do this, but we'll learn an easier way soon!
+- Don't forget to comment your code to describe what you are doing using `//`, and write up a README describing what you have done to accompany your submission.  You can save your README file in your project directory.  
+- When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  
 
 [^1]: Developed by [Prof. Chris Tralie](https://www.ctralie.com/)

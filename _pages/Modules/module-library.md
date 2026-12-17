@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/Library/Module
 title: "CS173: Intro to Computer Science - External Library Support"
+tags:
+  - library
 
 
 info:

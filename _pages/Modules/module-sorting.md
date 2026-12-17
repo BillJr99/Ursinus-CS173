@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/Sorting/Module
 title: "CS173: Intro to Computer Science - Insertion Sort Dance"
+tags:
+  - sorting
 
 
 info:

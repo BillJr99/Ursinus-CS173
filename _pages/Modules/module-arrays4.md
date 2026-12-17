@@ -3,6 +3,8 @@ layout: module
 permalink: /Modules/Arrays/Module4
 
 title: "CS173: Intro to Computer Science - Arrays"
+tags:
+  - arrays
 
 info:
   next: "./Exercise"

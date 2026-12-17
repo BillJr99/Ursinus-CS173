@@ -72,15 +72,15 @@ In this lab \[[^1]\], you will practice with `if` statements and `if`/`else` sta
 
 A non-governmental organization got a large donation to help families in need, but they have so many families to help that they need a program to help automate calculating the amount of financial assistance for each family. The amount of aid depends both on the annual household income and the number of children in the family. The rules are as follows:
 
-* If the annual household income is greater than $40,000, then no aid is provided.
-* If the annual household income is between $30,000 (inclusive) and $40,000 (inclusive), then apply the following rules:
-    * If the household has three or more children, provide $1,000 per child.
-    * If the household has two or fewer children, provide $500 per child.
-* If the annual household income is from $20,000 (inclusive) to $30,000 (not inclusive), then apply the following rules:
-    * If the household has at least two children, then provide $1,500 per child.
-    * If the household has only one child (don't forget to use `==` for this!), then provide $2,000 total.
-    * If the household has no children, then no aid is provided.
-* If the annual household income is less than $20,000, then provide $2,100 per child.
+- If the annual household income is greater than $40,000, then no aid is provided.
+- If the annual household income is between $30,000 (inclusive) and $40,000 (inclusive), then apply the following rules:
+    - If the household has three or more children, provide $1,000 per child.
+    - If the household has two or fewer children, provide $500 per child.
+- If the annual household income is from $20,000 (inclusive) to $30,000 (not inclusive), then apply the following rules:
+    - If the household has at least two children, then provide $1,500 per child.
+    - If the household has only one child (don't forget to use `==` for this!), then provide $2,000 total.
+    - If the household has no children, then no aid is provided.
+- If the annual household income is less than $20,000, then provide $2,100 per child.
 
 **Hint**: remember that numeric values in Java do not include the commas; these are only there for your reading convenience!  Also, make sure you don't return a negative value for aid if someone mistakenly reports a negative number of children (how can you check for this, and what should you calculate as the aid amount instead?)!
 

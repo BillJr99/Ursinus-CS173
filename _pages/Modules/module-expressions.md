@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/Expressions/Module
 title: "CS173: Intro to Computer Science - Introduction to Primitive Data Types and Expressions"
+tags:
+  - expressions
 
 
 info:

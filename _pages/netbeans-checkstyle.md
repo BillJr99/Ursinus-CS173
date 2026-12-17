@@ -2,10 +2,11 @@
 layout: default-standard
 permalink: /NetBeans/CheckStyle
 title: "CS173: Intro to Computer Science - NetBeans CheckStyle Plugin"
+tags:
+  - checkstyle
 
     
 ---
-# {{ page.title }}
 
 This guide has been adapted from [Professor Tralie](https://www.ctralie.com/).
 

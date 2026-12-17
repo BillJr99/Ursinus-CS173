@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/Functions/Module
 title: "CS173: Intro to Computer Science - Functions Study Guide"
+tags:
+  - functions
 
 
 info:

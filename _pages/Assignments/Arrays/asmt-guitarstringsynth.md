@@ -251,10 +251,10 @@ It is also possible for the halfstep to be negative, in which case the formula y
 Your first task is to implement this equation in the `getPeriod(int halfStep)` method in `GuitarString.java`. You should round the period you return to the nearest integer.
 
 #### Hints
-* Use halfStep for the variable h in the formula
-* Be sure you're using the correct types here, and cast if you have to! In particular, `halfStep/12` should be a decimal number.  If `halfStep` and `12` are both integers, you'll hear the same sound over and over because the frequency keeps rounding to the same value!
-* Use the `Math.pow()` function to raise a number to a power.
-* Use the `Math.round()` function to round to the nearest integer.
+- Use halfStep for the variable h in the formula
+- Be sure you're using the correct types here, and cast if you have to! In particular, `halfStep/12` should be a decimal number.  If `halfStep` and `12` are both integers, you'll hear the same sound over and over because the frequency keeps rounding to the same value!
+- Use the `Math.pow()` function to raise a number to a power.
+- Use the `Math.round()` function to round to the nearest integer.
 
 ### Part 2: Random Samples (25%)
 The next step of the algorithm consists of coming up with some "random noise," which sounds like static. In the context of the Karplus Strong algorithm, this can be thought of as randomly stimulating the string with a pluck. To do this, you will complete the method:
@@ -287,8 +287,8 @@ If you were to plot the first 2000 samples of the array, they would look somethi
 ![First 2000 samples of the audio file array of random noise](../images/asmt-guitarstringsynth/noise.svg)
 
 #### Hints
-* You can make use of Java's function `Math.random()`, which returns a random number between 0.0 and 1.0.
-* How can you manipulate this random number to become a value between 0.0 and 2.0?  Then, you can further manipulate the value to be a number between -1.0 and 1.0.
+- You can make use of Java's function `Math.random()`, which returns a random number between 0.0 and 1.0.
+- How can you manipulate this random number to become a value between 0.0 and 2.0?  Then, you can further manipulate the value to be a number between -1.0 and 1.0.
 
 ### Part 3: The Final Plucked Sound (50%)
 
@@ -334,7 +334,7 @@ By default, the `main` function in `GuitarString.java` plays the first 24 halfst
 </p>
 
 #### Hints
-* Do you only hear a very short sound, or no sound at all?  Check the length of your `samples` array - if you rounded the time to an integer, you might round from a small number like 0.5 seconds down to 0, and after multiplying by the sampling rate FS, you end up with 0!  Do the multiplication first, and then round down.
+- Do you only hear a very short sound, or no sound at all?  Check the length of your `samples` array - if you rounded the time to an integer, you might round from a small number like 0.5 seconds down to 0, and after multiplying by the sampling rate FS, you end up with 0!  Do the multiplication first, and then round down.
 
 ### Extra Credit (25 Points)
 As extra credit, you should fill in the method `playFile`, which loads in and plays a bunch of notes in sequence from a text file. The text file contains a bunch of lines with comma separated values for `halfstep,duration,decay`. For example, the "Happy Birthday" song contains the following sequence of 25 notes:
@@ -374,8 +374,8 @@ playFile("HappyBirthday.txt");
 ```
 
 #### Hints
-* If you have a String `s` of comma-separated values, then `s.split(",")` will return an array of Strings that are on either side of the commas. For instance, `"11,12,13".split(",")` will return the array `{"11", "12", "13"}`. You will then need to convert each to the correct type. The function `Integer.parseInt(string)` will convert a string to an integer, and the function `Double.parseDouble(string)` will convert a string to a double.
-* Then, from within `playFile`, you can call `getPluckedSound` and pass these three values as parameters to play each note of the song!
+- If you have a String `s` of comma-separated values, then `s.split(",")` will return an array of Strings that are on either side of the commas. For instance, `"11,12,13".split(",")` will return the array `{"11", "12", "13"}`. You will then need to convert each to the correct type. The function `Integer.parseInt(string)` will convert a string to an integer, and the function `Double.parseDouble(string)` will convert a string to a double.
+- Then, from within `playFile`, you can call `getPluckedSound` and pass these three values as parameters to play each note of the song!
 
 ## Finishing Touches and Writeup 
 

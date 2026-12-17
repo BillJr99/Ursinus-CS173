@@ -111,9 +111,9 @@ for(int i = 0; i < values.length; i++) {
 ### Step 3: Play the Game
 Prompt the user to enter an `x` and `y` position on the board.  Don't actually show the user the board contents!  Instead, print out a grid as follows:
 
-* A star character for an unknown square
-* For each uncovered square, print out a number representing how many adjacent squares contain a treasure tile
-* A letter X for an uncovered tile that contains a treasure
+- A star character for an unknown square
+- For each uncovered square, print out a number representing how many adjacent squares contain a treasure tile
+- A letter X for an uncovered tile that contains a treasure
 
 Each time the user uncovers a treasure tile, award the user 100 points.  Each time the user uncovers a blank tile, award them 1 point.  The goal is to finish the game with as few points as possible (that is, lower scores are better!).
 

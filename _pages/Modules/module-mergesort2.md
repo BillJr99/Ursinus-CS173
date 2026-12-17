@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/MergeSort/Module2
 title: "CS173: Intro to Computer Science - Merge Sort"
+tags:
+  - mergesort
 
 
 info:

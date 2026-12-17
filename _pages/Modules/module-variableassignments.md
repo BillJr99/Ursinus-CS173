@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/Variables/Module
 title: "CS173: Intro to Computer Science - Variables and Assignments"
+tags:
+  - variables
 
 
 info:

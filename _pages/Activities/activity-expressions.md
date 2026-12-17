@@ -2,6 +2,8 @@
 layout: activity
 permalink: /Activities/Expressions
 title: "CS173: Intro to Computer Science - Expressions"
+tags:
+  - expressions
 
 
 info:
@@ -165,7 +167,7 @@ info:
         - Suppose you had to divide two integers, but you want the result to be stored as a floating point value.  How could you ensure that this happens (there are several possibilities!)?
         
   additional_reading:
-    - link: https://runestone.academy/runestone/books/published/csawesome/Unit1-Getting-Started/topic-1-4-assignment.html	
+    - link: https://runestone.academy/runestone/books/published/csawesome/Unit1-Getting-Started/topic-1-4-assignment.html
       title: Expressions and Assignments
       
   additional_practice: 

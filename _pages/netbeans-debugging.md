@@ -2,12 +2,13 @@
 layout: default-standard
 permalink: /NetBeans/Debugging
 title: "CS173: Intro to Computer Science - Debugging in the NetBeans Software Environment"
+tags:
+  - debugging
 
     
 ---
-# {{ page.title }}
 
-# Create a Project
+## Create a Project
 
 First, create a project as you normally would.  I've pre-populated some code with a bug in it.
 
@@ -17,7 +18,7 @@ We can see that the output is incorrect.  I've tried to double the value `5`, an
 
 ![]({{ site.baseurl }}/images/netbeans/debugging/debug-output.png)
 
-## Unit Testing
+### Unit Testing
 **If you have already been provided with code that has a known bug in it, you can skip directly to the <a href="#debugger">"Using the Debugger"</a> Step**
 
 Although not specifically required for debugging, it's a good practice to create test cases to expose bugs.  Even if our output above was correct, we might have bugs that would cause our code to fail on other inputs.  It's a great idea to create a series of test cases that test a variety of values.  It's impossible to test every conceivable value, but "boundary cases" are often a good place to start (negative numbers, positive numbers, `1`, `-1`, `0`, very large numbers, very small numbers, and so on).
@@ -40,7 +41,7 @@ import static org.junit.Assert.*;
 ```
 
 <a name="debugger"></a>
-## Using the Debugger
+### Using the Debugger
 Now that we have a failed test case, let's create a `Breakpoint` that will cause our program to pause its execution at a certain point, and allow us to inspect our variables and the state of the program.  This allows us to confirm at various parts of the program that things are executing the way we expect.  Thus, we can use a `Breakpoint` to narrow down where in the code our program is failing.
 
 <!--
@@ -64,10 +65,10 @@ Notice the program pauses at the `doubleIt` method, and highlights in green the 
 
 We have several options for how we wish to proceed from here.  The `Debug` menu allows us to `Pause` (we are currently paused), `Continue` (which runs the program until the next breakpoint, or until the end if there are no more breakpoints), and a series of `Step` menu options.  These include:
 
-* **Step Over**: Run the next line of code only and then break.  However, treat a function call as if it is a single line of code (that is, call the entire function without stepping through that function one line at a time).
-* **Step Into**: Run the next line of code only and then break.  If that line is a function call, drill into that function and begin stepping into the lines of code within that function.
-* **Step Out**: Continue executing until the end of the current function, and then break again.
-* **Run to Cursor**: You can set your own new breakpoint on-the-fly, by placing your cursor somewhere in the program and selecting this option.  The debugger will run through the code until reaching this point, and then break again.
+- **Step Over**: Run the next line of code only and then break.  However, treat a function call as if it is a single line of code (that is, call the entire function without stepping through that function one line at a time).
+- **Step Into**: Run the next line of code only and then break.  If that line is a function call, drill into that function and begin stepping into the lines of code within that function.
+- **Step Out**: Continue executing until the end of the current function, and then break again.
+- **Run to Cursor**: You can set your own new breakpoint on-the-fly, by placing your cursor somewhere in the program and selecting this option.  The debugger will run through the code until reaching this point, and then break again.
 
 ![]({{ site.baseurl }}/images/netbeans/debugging/debug-stepmenu.png)
 

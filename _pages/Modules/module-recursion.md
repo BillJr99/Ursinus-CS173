@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/Recursion/Module
 title: "CS173: Intro to Computer Science - Recursion"
+tags:
+  - recursion
 
 
 info:

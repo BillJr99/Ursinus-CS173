@@ -24,12 +24,12 @@ An important consideration is that we are often called to develop software for a
 
 Here are the cases \[[^1]\]:
 
-* [Sensitive Health Data and Privacy](../files/lab-ethics/Sensitive Health Data and Privacy.pdf)
-* [Bringing a Product to Market](../files/lab-ethics/Taking a Product to Market.pdf)
-* [Using Sensitive Data Purposefully](../files/lab-ethics/UsingSensitiveDataPurposefully.pdf)
-* [An Algorithm Discriminates](../files/lab-ethics/An algorithm discriminates.pdf)
-* [Data Validity as an Ethical Issue](../files/lab-ethics/Data Validity as an Ethical Issue.pdf)
-* [Choosing Between Detection Speed and Accuracy](../files/lab-ethics/ChoosingBetweenDetectionSpeedandAccuracy.pdf)
+- [Sensitive Health Data and Privacy](../files/lab-ethics/Sensitive Health Data and Privacy.pdf)
+- [Bringing a Product to Market](../files/lab-ethics/Taking a Product to Market.pdf)
+- [Using Sensitive Data Purposefully](../files/lab-ethics/UsingSensitiveDataPurposefully.pdf)
+- [An Algorithm Discriminates](../files/lab-ethics/An algorithm discriminates.pdf)
+- [Data Validity as an Ethical Issue](../files/lab-ethics/Data Validity as an Ethical Issue.pdf)
+- [Choosing Between Detection Speed and Accuracy](../files/lab-ethics/ChoosingBetweenDetectionSpeedandAccuracy.pdf)
 
 This lab does not have a programming component; instead, you should develop a brief (5-10 minute) discussion summarizing your case study and your thoughts on the professional responsibilities held by the characters involved.  Answer the questions from the case study, but don't reveal them in your presentation; instead, you will help moderate the class discussion on all of these cases.
 

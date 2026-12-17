@@ -80,8 +80,8 @@ tags:
 
 In this assignment we will restrict ourselves to DNA bases A, C, G, and T.  Each of these bases has a complement, as follows:
 
-* The complement of A is T (and vice-versa)
-* The complement of C is G (and vice-versa)
+- The complement of A is T (and vice-versa)
+- The complement of C is G (and vice-versa)
 
 A substring of DNA bases (for example, ACTG) might appear later in the chain in the form of its complement, in reverse.  That is, the complement of ACTG is TGAC (the A became a T, the C became a G, the T became an A, and the C became a G).  In this example, ACTG is referred to as a sense, and its reversed complement is called an antisense.  When we reverse TGAC, we obtain CAGT, and this is the antisense of the sense ACTG.  A DNA chain with this sense/antisense pattern might be represented as ACTG...CAGT (with zero or more additional bases occurring in the middle).
 

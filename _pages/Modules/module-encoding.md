@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/Encodings/Module
 title: "CS173: Intro to Computer Science - Numerical Encodings (ASCII)"
+tags:
+  - encodings
 
 
 info:

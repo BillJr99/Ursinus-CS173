@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/Debugger/Module
 title: "CS173: Intro to Computer Science - Using the NetBeans Debugger"
+tags:
+  - debugger
 
 
 info:

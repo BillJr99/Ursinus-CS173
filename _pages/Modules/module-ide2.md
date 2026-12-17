@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/IDE/Module2
 title: "CS173: Intro to Computer Science - Exporting a NetBeans Project"
+tags:
+  - ide
 
 
 info:

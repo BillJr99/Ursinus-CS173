@@ -2,10 +2,11 @@
 layout: default-standard
 permalink: /NetBeans/JUnit
 title: "CS173: Intro to Computer Science - Unit Testing with the NetBeans Software Environment"
+tags:
+  - junit
 
     
 ---
-# {{ page.title }}
 
 This guide has been adapted from [Professor Tralie](https://www.ctralie.com/).
 

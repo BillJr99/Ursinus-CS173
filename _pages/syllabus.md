@@ -2,6 +2,9 @@
 layout: syllabus
 permalink: /
 title: "CS173: Intro to Computer Science"
+tags:
+  - intro
+  - syllabus
 
 info:
   course_number: CS173
@@ -958,19 +961,19 @@ university:
     kdisplay: false
   spring:
   - kname: "Add Deadline"
-    kdate: "2022/02/1"
+    kdate: "2022/02/01"
     kdisplay: true
   - kname: "Mid Semester Grades Posted"
-    kdate: "2021/03/4"
+    kdate: "2021/03/04"
     kdisplay: false    
   - kname: "Drop with a W Deadline"
     kdate: "2022/03/23"
     kdisplay: true
   - kname: "Designated Thursday Schedule"
-    kdate: "2022/05/4"
+    kdate: "2022/05/04"
     kdisplay: false     
   - kname: "Reading Day"
-    kdate: "2022/05/5"
+    kdate: "2022/05/05"
     kdisplay: false    
   - kname: "Finals Week Begins"
     kdate: "2022/05/06"
@@ -997,11 +1000,11 @@ university:
   springholidays:
   - date: "2022/01/17"  
   - date: "2022/01/18"
-  - date: "2022/03/5"  
-  - date: "2022/03/6"  
-  - date: "2022/03/7"  
-  - date: "2022/03/8"  
-  - date: "2022/03/9"  
+  - date: "2022/03/05"  
+  - date: "2022/03/06"  
+  - date: "2022/03/07"  
+  - date: "2022/03/08"  
+  - date: "2022/03/09"  
   - date: "2022/03/10"  
   - date: "2022/03/11"  
   - date: "2022/03/12"  
@@ -1012,10 +1015,10 @@ university:
 ## Overview
 Computer science is the study of how machines interact with data and the way in which machines can be used to solve problems. It is a mathematical discipline, but one which is often much more "hands on" than most fields of math. One important aspect of computer science is computer programming, or the process of writing code, or instructions for a computer to execute in a language a computer can understand. With programming languages, we can tell the computer how to automate calculations that are tedious and slow for humans to do by hand, and how to translate algorithms (recipes to solve problems) into code. In this course, we will learn one such language called Java, and we will use this language to explore an interdisciplinary array of computer science problems, including but not limited to:
 
-* How to encrypt data and hide information.
-* How to make computer generated art and music.
-* How to efficiently store and manipulate records.
-* How to make simple video games.
+- How to encrypt data and hide information.
+- How to make computer generated art and music.
+- How to efficiently store and manipulate records.
+- How to make simple video games.
 
 The course will gradually build up skills by providing "skeleton code" or other scaffolding that students fill in to do more complicated tasks, but by the end of the course, students will be able to write programs from scratch with multiple interlocking components.
 
@@ -1038,11 +1041,11 @@ Inevitably, you will fall into this trap. So don't beat yourself up too much whe
 
 When you've been working on a problem for a while and you've tried everything you know how to do (for example, using the step debugger, and looking at the line of code reported by the error's line number to understand what it might be telling you), it's a good idea to get help from the TA or the instructor.  When you do this, bring a few things with you to make our session more productive!  For example, please have ready:
 
-* The error itself
-* What line of your code caused the error
-* What you tried so far (the debugger, for example), and what you observed
-* What inputs you used on the program to trigger the error
-* What you exepcted to happen, and how your observed result differs
+- The error itself
+- What line of your code caused the error
+- What you tried so far (the debugger, for example), and what you observed
+- What inputs you used on the program to trigger the error
+- What you exepcted to happen, and how your observed result differs
 
 ## Homework
 
@@ -1065,10 +1068,10 @@ As part of embracing bugs in the class, students will keep a running tab of synt
 
 Classroom activities are intended to directly benefit you as you practice with the material from the class.  However, participating in these activities also provides you an opportunity to develop interpersonal and collaborative skills by working with others!  Some ways to help your fellow classmates in class are as follows:
 
-* Helping to teach a student a topic during office hours.
-* Certain calls for participation in class
-* Particularly helpful or insightful messages on Microsoft Teams
-* Finding mistakes in the book or on the assigned homework and labs
+- Helping to teach a student a topic during office hours.
+- Certain calls for participation in class
+- Particularly helpful or insightful messages on Microsoft Teams
+- Finding mistakes in the book or on the assigned homework and labs
 
 ### Group Work \[[^1]\]
 In addition to ordinary participation that follows the natural rhythm of a lecture, on many days there will be at least one followup problem, which is a question that follows on the heels of newly presented material. Students will split into small groups and try to write some code to address a particular problem. When a group of students believe they have figured out the answer, they raise their hand. The other students can continue to work while I verify that the answer is correct. If the answer is correct, and the students present the answer to the class. If the group is not correct upon my checking, then the groups continue this process until one gets it correct.
@@ -1076,8 +1079,8 @@ In addition to ordinary participation that follows the natural rhythm of a lectu
 ### Classroom Etiquette \[[^1]\]
 For classroom attendance, the following rules apply:
 
-* Please be attentive during class. There will be class exercises that involve coding, but class time should be used for learning computer science. It is imperative that technology be used for this purpose during our class time together. **Alternatively, please try to think of this as a safe space away from social media.** We could all use a break, and we are fortunate to have a good excuse to make that space.
-* Please follow common courtesy. For instance, you can bring food and drink as long as it's not distracting, but please clean up after yourself if you do. Our janitorial staff deserves the utmost respect and help with their job.
-* In-class exercises and "low stakes" activities will take place individually and in groups to assess our progress together.  These exercises will be given both synchronously (for example, in-class activities, pair programming exercises) and asynchronously (for example, pre-lab exercises, peer code reviews, book surveys) and will be graded on a participation basis.  
+- Please be attentive during class. There will be class exercises that involve coding, but class time should be used for learning computer science. It is imperative that technology be used for this purpose during our class time together. **Alternatively, please try to think of this as a safe space away from social media.** We could all use a break, and we are fortunate to have a good excuse to make that space.
+- Please follow common courtesy. For instance, you can bring food and drink as long as it's not distracting, but please clean up after yourself if you do. Our janitorial staff deserves the utmost respect and help with their job.
+- In-class exercises and "low stakes" activities will take place individually and in groups to assess our progress together.  These exercises will be given both synchronously (for example, in-class activities, pair programming exercises) and asynchronously (for example, pre-lab exercises, peer code reviews, book surveys) and will be graded on a participation basis.  
 
 [^1]: This introduction is adapted from Dr. Tralie's CS173 [Course Syllabus](http://www.ctralie.com/Teaching/CS173_S2020/index.html).

@@ -2,6 +2,8 @@
 layout: module
 permalink: /Modules/IDE/Module
 title: "CS173: Intro to Computer Science - Introduction to NetBeans"
+tags:
+  - ide
 
 
 info:

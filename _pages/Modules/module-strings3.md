@@ -3,6 +3,8 @@ layout: module
 permalink: /Modules/Strings/Module3
 
 title: "CS173: Intro to Computer Science - Strings"
+tags:
+  - strings
 
 info:
   next: "./Module4"
