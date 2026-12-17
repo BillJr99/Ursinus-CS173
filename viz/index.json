@@ -1,7 +1,7 @@
 {
  "course": "cs173",
  "site": "https://billjr99.github.io/Ursinus-CS173",
- "built": "2026-12-17 22:34",
+ "built": "2026-12-17 23:18",
  "examples": [
   {
    "id": "cs173-activity-2darrays-1",
@@ -13,8 +13,7 @@
    "error": null,
    "steps": 16,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -27,8 +26,7 @@
    "error": null,
    "steps": 93,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -41,8 +39,7 @@
    "error": null,
    "steps": 12,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -55,8 +52,7 @@
    "error": null,
    "steps": 47,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -69,8 +65,7 @@
    "error": null,
    "steps": 4,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -83,8 +78,7 @@
    "error": null,
    "steps": 4,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -97,8 +91,7 @@
    "error": null,
    "steps": 6,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -111,8 +104,7 @@
    "error": null,
    "steps": 5,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -125,8 +117,7 @@
    "error": null,
    "steps": 4,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -139,8 +130,7 @@
    "error": null,
    "steps": 3,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -153,8 +143,7 @@
    "error": null,
    "steps": 12,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -167,8 +156,7 @@
    "error": null,
    "steps": 38,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -181,8 +169,7 @@
    "error": null,
    "steps": 3,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -195,8 +182,7 @@
    "error": null,
    "steps": 7,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -209,8 +195,7 @@
    "error": null,
    "steps": 8,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -223,8 +208,7 @@
    "error": null,
    "steps": 11,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -237,8 +221,7 @@
    "error": null,
    "steps": 23,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -251,8 +234,7 @@
    "error": null,
    "steps": 93,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -265,8 +247,7 @@
    "error": null,
    "steps": 7,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -279,8 +260,7 @@
    "error": null,
    "steps": 30,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -293,8 +273,7 @@
    "error": null,
    "steps": 37,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -307,8 +286,7 @@
    "error": null,
    "steps": 15,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -321,8 +299,7 @@
    "error": null,
    "steps": 7,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -387,8 +364,7 @@
    "error": null,
    "steps": 219,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   },
   {
@@ -401,8 +377,7 @@
    "error": null,
    "steps": 219,
    "modes": [
-    "run",
-    "explain"
+    "run"
    ]
   }
  ]
