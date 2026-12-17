@@ -265,7 +265,6 @@ schedule:
     rlink: "https://doc.rust-lang.org/book/ch03-02-data-types.html"
   - rtitle: "Rust By Example: Primitives"
     rlink: "https://doc.rust-lang.org/rust-by-example/primitives.html"
-  deliverables:
 - week: "1"
   date: "3"
   title: "Expressions and Variables"       
