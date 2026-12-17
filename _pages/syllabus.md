@@ -227,7 +227,6 @@ schedule:
   - dtitle: "Programming Assignment: Warmup Handed Out"    
     dlink: "Assignments/Warmup"
     points: 20
-    submission_types: "onpaper"
 - week: "0"
   date: "3"
   title: "Course Overview Continued"   
@@ -246,7 +245,6 @@ schedule:
   - dtitle: "Programming Assignment: Warmup Due"    
     dlink: "Assignments/Warmup"  
     points: 20
-    submission_types: "onpaper"
   - dtitle: "Programming Assignment: Intro to NetBeans Handed Out"
     dlink: "Assignments/NetBeans"
     points: 50

@@ -10,7 +10,7 @@ info:
   class_notebook: "https://ursinuscollege365-my.sharepoint.com/personal/wmongan_ursinus_edu/Documents/Class%20Notebooks/CS173%20Spring%202022"
   class_notebook_name: "OneNote"
   chatname: "Microsoft Teams"
-  submission: "We will complete this assignment using Teams, so there is no need to write up any documentation (as we will in future programming assignments) nor is it necessary to submit anything to Canvas.  It is fine to just follow the directions in each part and send me messages as appropriate!"
+  submission: "Submit this assignment in Canvas: your survey answers, your answers to the syllabus questions, and the Syllabus Quiz. There is no need to write up any documentation. You may also message me on Microsoft Teams if you have a question or want to say hello, but that is optional."
   testproject:
     ziplink: "../files/asmt-warmup/HW0-master.zip"
     zipfilename: "HW0-master.zip"
@@ -27,7 +27,7 @@ The purpose of this assignment is to get us set up for the course, both by getti
 
 ## Personal Survey (5 Pts)
 
-I gave a couple of fun facts about myself in the class, but I want to get to know you all better. So please submit answers to the following questions as a private message to me on {{ page.info.chatname }}.
+I gave a couple of fun facts about myself in the class, but I want to get to know you all better. So please submit answers to the following questions in your Canvas submission for this assignment.  You may also send me a private message on {{ page.info.chatname }}, but that is optional.
 
 1.  Your Name, Your Nickname (if applicable) / Preferred Pronouns
 2.  What is your reason for taking the course? (Blunt honesty is perfectly fine here, if applicable)
@@ -38,7 +38,7 @@ I gave a couple of fun facts about myself in the class, but I want to get to kno
 8.  What are you the most worried about in this course?
 9.  A fun fact about yourself
 10.  Anything else you think I should know?
-11.  Please attach **a headshot** picture to your message. I will use this to help get to know your name, but we will also use this in class to arrange groups.
+11.  Please attach **a headshot** picture to your Canvas submission. I will use this to help get to know your name, but we will also use this in class to arrange groups.
 12. Please post a short introduction and a hello to the class on the Canvas Introductions discussion forum.  There is also a Water Cooler discussion group that you can use for social discussions as well!
 13. Please post a reply to at least one person's introduction that does not yet have a response.  If everyone has at least one reply, feel free to reply to anyone!
 14.  We will be sharing work with each other through electronic means.  To protect your privacy, you are welcome to use a pseudonym on your work in lieu of your name.  Let me know if you'd like to use a pseudonym on your assignments, and what name you'll use.
@@ -64,7 +64,7 @@ Next, expand `Source Packages -> hw0` and double click on `GoodCode.java`. Once 
 
 ![]({{ site.baseurl }}/images/asmt-warmup/GoodCode.png)
 
-Once you click run, the code will run, and it will print a "magic number" inside of a terminal at the botton of the Netbeans window. **Please send me a new message letting me know the value of the magic number (5 pts)**. If you are having any trouble, please post to {{ page.info.chatname }}.
+Once you click run, the code will run, and it will print a "magic number" inside of a terminal at the botton of the Netbeans window. **Please include the value of the magic number in your Canvas submission (5 pts)**. If you are having any trouble, please post to {{ page.info.chatname }}.
 
 ## Class Resources
 
@@ -84,7 +84,7 @@ If you are not a commuter student, please skip this step!
 
 ## Syllabus (10 Pts)
 
-Please take a moment to familiarize yourself with [the course syllabus]({{ site.baseurl }}). Then, **please send me a third and final message on {{ page.info.chatname }} with the answers to the following questions**
+Please take a moment to familiarize yourself with [the course syllabus]({{ site.baseurl }}). Then, **please include your answers to the following questions in your Canvas submission**
 
 1.  True/False: If you choose to work with a buddy, you are allowed to look at your buddy's code and show them your code during labs
 2.  True/False: If you choose to work with a buddy, you are allowed to look at your buddy's code and show them your code for regular assignments.
@@ -98,3 +98,31 @@ Please take a moment to familiarize yourself with [the course syllabus]({{ site.
 10.  How many slack days do you have to use throughout the semester for extensions?
 <!--11.  What happens if you show up after the lecture has already started?-->
 <!--12.  Extra credit (+2) Send me a selfie of yourself inside of the help room.-->
+
+### Syllabus Quiz
+
+Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so read the parts about late work, when assignments close, the On-Time Submissions category, and final exams week first.  These are the questions it asks about those policies, and you will pick your answers in Canvas:
+
+1.  How much is taken off a late deliverable for each day it is late?
+    - a) 5% per day
+    - b) 15% per day
+    - c) 20% per day
+    - d) 10% per day
+
+2.  When does a deliverable close, so that Canvas no longer accepts it?
+    - a) 10 days after its due date, or the last class day if that comes first
+    - b) The day after it is due
+    - c) It never closes, so I can submit at any time
+    - d) 15 days after its due date
+
+3.  How does the On-Time Submissions category affect my grade?
+    - a) It is worth 20% of the final grade, and it only counts missed deliverables
+    - b) It is worth 10% of the final grade, and each late item takes 1 point off it
+    - c) It is extra credit and cannot lower my grade
+    - d) It is worth 10% of the final grade, and each late item takes 5 points off it
+
+4.  Will work be accepted during final exams week or after the final class meeting?
+    - a) Yes, with the usual late penalty
+    - b) No. Nothing is accepted then, even with a late penalty or an accommodation
+    - c) Yes, if I email the instructor first
+    - d) Only during final exams week, not after it
