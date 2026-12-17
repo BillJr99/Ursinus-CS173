@@ -219,7 +219,7 @@ A computer cannot flip a coin. It follows steps, so it can only make numbers tha
 
 ## Do
 
-Rust's standard library has no random numbers, so for this course we use a short formula that you can read (a *linear congruential generator*). Copy it as it is:
+Rust's standard library has no random numbers. In the Monte Carlo lab you will use the `rand` crate, a library from the Rust community. To see what such a library does inside, here is a short formula that you can read (a *linear congruential generator*). Copy it as it is:
 
 ```rust
 /// Return the next pseudo-random decimal number in [0, 1), and update the seed.

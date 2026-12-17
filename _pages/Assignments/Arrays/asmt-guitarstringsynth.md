@@ -147,7 +147,7 @@ A computer stores sound as a list of *samples*, numbers for the air pressure at 
 
 ## What to Do
 
-In your `cs173-labs` repository, make `arrays/guitar` with `guitar.py` and `test_guitar.py`. Write each test before its function.
+In your `cs173-labs` repository, make `arrays/guitar` with `guitar.py` and `test_guitar.py`. Make a virtual environment, and run `pip install numpy matplotlib pytest ruff`. Write each test before its function. The libraries `numpy` (arrays of numbers) and `matplotlib` (plots) are the same tools that scientists and engineers use for sound and data; the standard `random`, `wave`, and `collections` modules are already in Python.
 
 ### Part 1: The period (formula given)
 
@@ -174,15 +174,19 @@ The Karplus-Strong algorithm turns noise into a string sound. Keep a ring of `ge
 2. Compute `0.996` times the average of that sample and the new front sample.
 3. Add the result to the back of the ring.
 
-Averaging neighbors smooths the noise, and `0.996` makes the sound fade. Use a `collections.deque` for the ring, because `popleft()` and `append()` are fast. Write `pluck(half_step, seconds, decay=0.996, seed=None)` that returns `seconds * 44100` samples. Test the length, that the end is quieter than the start, and that with `decay=1.0` the signal repeats about every period.
+Averaging neighbors smooths the noise, and `0.996` makes the sound fade. Use a `collections.deque` for the ring, because `popleft()` and `append()` are fast. Write `pluck(half_step, seconds, decay=0.996, seed=None)` that returns `seconds * 44100` samples as a `numpy` array (`np.array(your_list)`). Test the length, that the end is quieter than the start, and that with `decay=1.0` the signal repeats about every period.
 
 ### Part 4: Save a song (goal only)
 
-Write `save_wav(path, samples)` with the standard `wave` module: one channel, 2 bytes per sample, 44,100 frames per second. Multiply each sample by 32,767 and pack it with `struct.pack("<h", value)`. Join at least four plucked notes with `+`, save them as `song.wav`, and list your half steps in the README. Then play it!
+Write `save_wav(path, samples)` with the standard `wave` module: one channel, 2 bytes per sample, 44,100 frames per second. Turn the samples into 16-bit integers with `(np.clip(samples, -1, 1) * 32767).astype("<i2")`, and write `data.tobytes()` with `writeframes`. Join at least four plucked notes with `np.concatenate`, save them as `song.wav`, and list your half steps in the README. Then play it!
+
+### Part 5: Plot it (goal only)
+
+Use `matplotlib` to plot the first 500 samples of a note, and then the last 500 samples. Save the plot as `wave.png` with `plt.savefig`. In your README, say what you see, and relate it to the period you computed in Part 1. (`matplotlib.use("Agg")` lets this work without a screen.)
 
 ## What to Turn In
 
-Push your work to your `cs173-labs` repository and submit its address. It must contain `arrays/guitar/guitar.py`, `test_guitar.py`, `song.wav` (under 1 MB), and `README.md` with your answers to the questions below. No `.venv/` or `__pycache__/`.
+Push your work to your `cs173-labs` repository and submit its address. It must contain `arrays/guitar/guitar.py`, `test_guitar.py`, `song.wav` (under 1 MB), `wave.png`, `requirements.txt` (from `pip freeze`), and `README.md` with your answers to the questions below. No `.venv/` or `__pycache__/`.
 
 **First draft:** a plan and a working start (see the scoring guide above) are due on the first draft date.
 
@@ -194,6 +198,7 @@ The rubric lists each function and the sound, and the submission practices for e
 
 - [ ] `pytest` passes, and `ruff check .` reports nothing.
 - [ ] `song.wav` plays and sounds like plucked notes that fade.
+- [ ] `wave.png` shows the repeating shape and the fading, and `requirements.txt` lists `numpy` and `matplotlib`.
 - [ ] The ring is a `deque`, and you can say why.
 - [ ] `git status` is clean.
 

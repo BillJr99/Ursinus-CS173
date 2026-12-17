@@ -18,6 +18,7 @@ You know one language. Learning a second one is faster than the first, because t
 - Translate a short Rust program into Python, and the reverse.
 - Explain what Python does differently: indentation, no declared types, no compile step.
 - Make a virtual environment, and install a package with `pip`.
+- Use the standard library, and `numpy` and `matplotlib`.
 - Check your code's style with `ruff`, and read its messages.
 
 > Every Python program on this page was run in a fresh Python container before it was published. Run a program with `python3 file.py`.
@@ -56,7 +57,7 @@ Ada says the total is 55
 What changed:
 
 - **No `fn main`.** A Python file runs from the top.
-- **No `let`, no `mut`, and no types.** You make a variable by assigning to it, and every variable can be changed. Python checks types *while the program runs*, not before. (You can write them, as `total: int = 0`, as notes to yourself and to tools.)
+- **No `let`, no `mut`, and no types.** You make a variable by assigning to it, and every variable can be changed. Python is *interpreted*: it reads and carries out your program as it runs, with no separate compile step and no executable file, so it checks types *while the program runs*, not before, and a mistake on line 50 shows up only when line 50 runs. (You can write them, as `total: int = 0`, as notes to yourself and to tools.)
 - **Indentation is the syntax.** Rust uses `{ }` to group lines; Python uses a colon `:` and the *indentation* (four spaces) of the lines below it. Lines that are indented the same belong together.
 - **`range(1, 11)`** stops *before* 11, like Rust's `1..11`. There is no `..=`.
 - **`print(f"...{x}...")`** is Python's `println!`. The `f` before the quote makes an *f-string*, where `{x}` is replaced by the value.
@@ -205,7 +206,101 @@ A Docker container gives you a whole private computer in the same spirit, but he
 [( )] `.venv/`
 [(X)] `requirements.txt`
 
-# Part 6: Style with PEP 8 and ruff
+# Part 6: Libraries
+
+## Discuss
+
+In Rust, you added the `rand` crate to get random numbers. Python programmers use libraries all the time. What do you gain by using someone else's tested code, and what do you have to check before you trust it?
+
+## Do
+
+Python comes with a large *standard library*, ready to use with `import`. These are the ones you will use in this course:
+
+```python
+import csv
+import json
+import math
+import random
+import statistics
+from collections import Counter, deque
+from pathlib import Path
+
+print(math.sqrt(2), math.pi)
+print(statistics.mean([90, 100, 80]), statistics.median([1, 5, 9, 2]))
+print(Counter("banana").most_common(1))
+random.seed(7)
+print(random.randint(1, 6) in range(1, 7))
+print(json.dumps({"name": "Ada", "scores": [90, 95]}))
+print(Path("notes") / "week1.txt")
+ring = deque([1, 2, 3])
+ring.rotate(1)
+print(list(ring))
+```
+
+```
+1.4142135623730951 3.141592653589793
+90 3.5
+[('a', 3)]
+True
+{"name": "Ada", "scores": [90, 95]}
+notes/week1.txt
+[3, 1, 2]
+```
+
+- `math` has `sqrt`, `pi`, and `sin`. `statistics` has `mean` and `median`. `random` makes pseudo-random numbers, and `random.seed` makes them repeatable.
+- `collections` has `Counter` (counting things) and `deque` (a list that is fast at both ends).
+- `json` and `csv` read and write common data formats, and `pathlib.Path` builds file paths that work on every operating system.
+- Read about any of them at [docs.python.org/3/library](https://docs.python.org/3/library/), as you read docs.rs for Rust.
+
+Other libraries are *packages* that you install with `pip` into your virtual environment. Two that you will use are `numpy` (fast math on whole lists of numbers at once) and `matplotlib` (plots):
+
+```bash
+(.venv) $ pip install numpy matplotlib
+```
+
+```python
+import numpy as np
+
+scores = np.array([90, 100, 80, 95])
+print(scores.mean(), scores.max())
+print(scores * 0.5)
+t = np.arange(5) / 4
+print(np.sin(2 * np.pi * t).round(2))
+```
+
+```
+91.25 100
+[45.  50.  40.  47.5]
+[ 0.  1.  0. -1. -0.]
+```
+
+`scores * 0.5` multiplies *every* item without a loop. This is how audio and image programs work with thousands of numbers quickly. To make a plot, with the `Agg` setting that works without a screen:
+
+```python
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+plt.plot([1, 2, 3, 4], [1, 4, 9, 16], marker="o")
+plt.xlabel("n")
+plt.ylabel("n squared")
+plt.savefig("squares.png")
+print("saved")
+```
+
+```
+saved
+```
+
+Open `squares.png` to see your plot. Before you rely on a package, look at its documentation, how recently it was updated, and how many people use it. Add what you installed to `requirements.txt` (`pip freeze > requirements.txt`), so that other people can install the same versions.
+
+Which of these comes with Python, and which do you install?
+
+[( )] `numpy` comes with Python, and `random` is installed with `pip`
+[(X)] `random` comes with Python, and `numpy` is installed with `pip`
+
+# Part 7: Style with PEP 8 and ruff
 
 ## Discuss
 

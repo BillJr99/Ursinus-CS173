@@ -6,7 +6,7 @@ title: "CS173: Intro to Computer Science - Estimating Pi with Monte Carlo Simula
 info:
   coursenum: CS173
   points: 100
-  purpose: "To use loops and random numbers to estimate pi, and to see how the answer improves as the number of points grows."
+  purpose: "To use loops and a library of random numbers to estimate pi, and to see how the answer improves as the number of points grows."
   goals:
     - To use iteration to solve problems while avoiding the need to write duplicate code
     - To use random numbers in a simulation
@@ -34,8 +34,8 @@ info:
       description: estimate_pi Function
       preemerging: There is no function
       beginning: The function exists, but it prints instead of returning
-      progressing: The function returns the estimate, but the seed is global or the points are fixed
-      proficient: estimate_pi(points, seed) returns 4 times the fraction inside, and is called for every size
+      progressing: The function returns the estimate, but the number of points is fixed
+      proficient: estimate_pi(points) returns 4 times the fraction inside, and is called for every size
     - weight: 10
       description: Table of Estimates
       preemerging: No results are shown
@@ -47,7 +47,7 @@ info:
       preemerging: No analysis
       beginning: The README says the estimate changes
       progressing: The README says it improves with more points, without evidence
-      proficient: The README uses your table to say how the estimate and the error change as the number of points grows, and what the seed does
+      proficient: The README uses your table to say how the estimate and the error change as the number of points grows, and why each run differs
     - weight: 10
       description: Test
       preemerging: No test exists
@@ -124,29 +124,42 @@ So <span>\\(\pi \approx 4 \times \frac{\text{points inside the circle}}{\text{to
 
 In your `cs173-labs` repository, make `cargo new montecarlo` inside a folder `iteration`.
 
-### Step 1: The random number function (given in full)
+### Step 1: Add a library (given in full)
 
-Put this function in your program (it is explained in the walk-through):
+Rust programs use libraries called *crates*. Rust's standard library has no random numbers, so you will use the popular `rand` crate. In your project folder, run:
+
+```
+cargo add rand
+```
+
+This adds a line to the `[dependencies]` section of `Cargo.toml`, such as `rand = "0.10"`. The next `cargo build` downloads and compiles the crate for you. Then find out how to use it, which is a skill that you will use for the rest of your career: open [docs.rs/rand](https://docs.rs/rand), and read the front page. Find the function `rand::rng()` and the method `random()`. Use them like this:
 
 ```rust
-/// Return the next pseudo-random decimal number in [0, 1), and update the seed.
-fn next_random(seed: &mut u64) -> f64 {
-    *seed = seed.wrapping_mul(6364136223846793005).wrapping_add(1442695040888963407);
-    (*seed >> 11) as f64 / (1u64 << 53) as f64
+use rand::RngExt;
+
+fn main() {
+    let mut rng = rand::rng();
+    let x: f64 = rng.random(); // a random decimal from 0 up to (not including) 1
+    println!("{}", x);
 }
 ```
 
+Run it a few times. The number changes each time. In the iteration walk-through, you saw why: a *pseudo-random* generator makes numbers from a formula, and `rand` seeds it from your computer for you.
+
 ### Step 2: Estimate with a loop (blanks)
 
-Fill in the blanks. Call `next_random(seed)` twice per point, once for `x` and once for `y`:
+Fill in the blanks. Call `rng.random()` twice per point, once for `x` and once for `y`:
 
 ```rust
+use rand::RngExt;
+
 /// Estimate pi by dropping `points` random points into the unit square.
-fn estimate_pi(points: u32, seed: &mut u64) -> f64 {
+fn estimate_pi(points: u32) -> f64 {
+    let mut rng = rand::rng();
     let mut inside = 0;
     for _ in 0..______ {
-        let x = next_random(seed);
-        let y = ______;
+        let x: f64 = rng.random();
+        let y: f64 = ______;
         let dx = x - 0.5;
         let dy = y - 0.5;
         if (dx * dx + dy * dy).sqrt() <= ______ {
@@ -161,9 +174,9 @@ Call it with 10 points, print the result, and commit.
 
 ### Step 3: The experiment (goal only)
 
-Your goal: print a table of the estimate for 10, 100, 1,000, 10,000, 100,000, and 1,000,000 points, using **one loop** over those sizes (no copied calls). Copy the table into your README. Then answer: how does the estimate change as the number of points grows? What happens if you change the seed? **Why is the estimate never exactly pi?**
+Your goal: print a table of the estimate for 10, 100, 1,000, 10,000, 100,000, and 1,000,000 points, using **one loop** over those sizes (no copied calls). Copy the table into your README. Then answer: how does the estimate change as the number of points grows? Why does the answer change every time you run it? **Why is the estimate never exactly pi?**
 
-Write one test that checks that one million points estimate pi to within 0.01. Explain in your README why the bound is 0.01 and not 0.000001.
+Write one test that checks that one million points estimate pi to within 0.01 (the test is random, so the bound must be loose enough to pass every time). Explain in your README why the bound is 0.01 and not 0.000001.
 
 ## What to Turn In
 

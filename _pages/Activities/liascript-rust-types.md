@@ -53,6 +53,54 @@ Have a great day.
 
 What do you think happens if you leave out a semicolon? Try it, and read the compiler's message. In Rust the message is usually a helpful hint, not an insult.
 
+## Compiling and Running
+
+Your computer's processor understands only machine instructions, not Rust. Two common ways to bridge that gap are:
+
+- **Compiling** translates your whole program into machine code *before* it runs, and saves it as a file. Rust is compiled. `rustc hello.rs` makes an executable file called `hello`, and `cargo build` does the same for a Cargo project (`cargo run` builds, then runs). You can give the file to a friend, and it runs without Rust installed.
+- **Interpreting** reads your program and carries it out line by line *while it runs*, with no separate file made. Python is interpreted: `python3 hello.py` starts the interpreter, which reads your file as it goes. You will use Python in the second half of the course.
+
+This changes *when* you find your mistakes. Rust finds many of them at **compile time**, before your program runs even once. Try this program:
+
+```rust
+fn main() {
+    let count: i32 = "five";
+    println!("{}", count);
+}
+```
+
+```
+error[E0308]: mismatched types
+ --> bad.rs:2:22
+  |
+2 |     let count: i32 = "five";
+  |                ---   ^^^^^^ expected `i32`, found `&str`
+  |                |
+  |                expected due to this
+```
+
+The compiler caught that you put text in a number variable, and no executable was made. Some mistakes can only show up at **run time**, when the program does something impossible with real values:
+
+```rust
+fn main() {
+    let numbers = [10, 20, 30];
+    let position = numbers.len() + 2;
+    println!("{}", numbers[position]);
+}
+```
+
+```
+thread 'main' panicked at run.rs:4:20:
+index out of bounds: the len is 3 but the index is 5
+```
+
+This one compiles, because the compiler cannot know the value of `position` in general, and fails when it runs. Python would find even the first mistake only when it reached that line. Finding errors early is why many large programs use compiled languages, and it is why the Rust compiler's messages are worth reading closely.
+
+Which kind of error stops the program from being built at all?
+
+[( )] A run time error
+[(X)] A compile time error
+
 # Part 2: Everything Is Bits
 
 ## Discuss

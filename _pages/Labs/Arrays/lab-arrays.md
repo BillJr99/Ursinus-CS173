@@ -95,6 +95,7 @@ info:
       rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-lists.md"
   questions:
     - "What would you have had to rewrite if you had used one variable per grade?"
+    - "Why do programmers test their own code against a trusted library?"
 
 tags:
   - lists
@@ -142,9 +143,13 @@ Loop over the positions of `averages`, and add `averages[i] * weights[i]` to a r
 
 Write a program that makes a list of grades for each part of the syllabus, finds each average with `compute_equal_average`, and combines them with `compute_weighted_average` and the syllabus weights. Print each average and the final grade, with labels. Then add a grade to one list, and check that nothing else has to change. **What would you have had to rewrite if you had used one variable per grade?**
 
+### Step 4: Check with libraries (goal only)
+
+Python's standard `statistics` module has `mean`, and `numpy` has `np.average(values, weights=weights)`. Do not use them to replace your functions (the point of the lab is to write them). Instead, add two tests that compare your answers to theirs on a list of grades. Run `pip install numpy pytest` in your virtual environment first. **Why do programmers test their own code against a trusted library?**
+
 ## What to Turn In
 
-Push your work to your `cs173-labs` repository and submit its address. It must contain `arrays/grades/grades.py`, `test_grades.py`, and `README.md` with the answer to the bolded question and your program's output. No `.venv/` or `__pycache__/`.
+Push your work to your `cs173-labs` repository and submit its address. It must contain `arrays/grades/grades.py`, `test_grades.py`, and `README.md` with the answers to the bolded questions and your program's output. No `.venv/` or `__pycache__/`.
 
 ## How It Is Graded
 
@@ -155,4 +160,5 @@ The rubric lists each function, your use of lists, and your tests, and the submi
 - [ ] `pytest` passes, and `ruff check .` reports nothing.
 - [ ] The weights add up to 1 and match the syllabus.
 - [ ] Adding a grade to a list changes only that list.
+- [ ] Your answers agree with `statistics.mean` and `np.average`.
 - [ ] `git status` is clean.
