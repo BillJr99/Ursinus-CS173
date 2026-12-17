@@ -297,7 +297,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc09141b
 DTSTAMP:20220218T000000Z
 DTSTART;VALUE=DATE:20220218
-SUMMARY:CS173 Intro to Computer Science: Programming Assignment: MIDI Audio Handed Out
+SUMMARY:CS173 Intro to Computer Science: Programming Assignment: Audio Synthesis with Functions Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -360,7 +360,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc091422
 DTSTAMP:20220222T000000Z
 DTSTART;VALUE=DATE:20220222
-SUMMARY:CS173 Intro to Computer Science: Programming Assignment: MIDI Audio First Draft Due
+SUMMARY:CS173 Intro to Computer Science: Programming Assignment: Audio Synthesis with Functions First Draft Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -387,7 +387,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc091425
 DTSTAMP:20220228T000000Z
 DTSTART;VALUE=DATE:20220228
-SUMMARY:CS173 Intro to Computer Science: Programming Assignment: MIDI Audio Due
+SUMMARY:CS173 Intro to Computer Science: Programming Assignment: Audio Synthesis with Functions Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
