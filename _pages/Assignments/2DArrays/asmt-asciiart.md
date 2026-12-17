@@ -128,10 +128,10 @@ info:
       proficient: "Indentation and spacing are consistent everywhere, the code is split into short methods in a logical order, and it substantially follows the course Style Guide"
     - weight: 3
       description: "Naming"
-      preemerging: "Names mostly ignore what the assignment specifies, and other names are single letters or give no clue to their purpose"
+      preemerging: "Names mostly ignore what the assignment specifies, and the others are single letters or give no clue to their purpose"
       beginning: "Some required names are wrong or missing (the ASCIIArt.java file and the block average and closest character methods), or the other names follow no consistent convention"
       progressing: "Required names are exact, and other names are clear and mostly consistent, with a few unclear or inconsistent ones"
-      proficient: "Every required name is exact (the ASCIIArt.java file and the block average and closest character methods), and all other names are meaningful and follow one reasonable convention of your choosing, applied consistently, including the names of the files you submit"
+      proficient: "Every required name is exact (the ASCIIArt.java file and the block average and closest character methods), and every other name is meaningful and follows one convention you chose, applied consistently, including your file names"
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
@@ -327,10 +327,10 @@ In your README, in addition to the standard questions, please also indicate if y
 
 ## What to Turn In
 
-1. One exported NetBeans project ZIP (this page does not set a name, so name it clearly and use the same convention for every file you submit). Upload it once on the Canvas submission page for this assignment.
+1. Upload one exported NetBeans project ZIP, once, on the Canvas submission page for this assignment. This page does not set file names, so name your files clearly and use the same convention throughout.
 2. Inside the ZIP: `src/ASCIIArt.java` with your block average and closest character methods, and the rest of the skeleton project as you received it.
-3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
-4. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
+3. A `README`, saved before you export, that answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
+4. Leave out compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
 
 ## Finishing Touches and Writeup 
 

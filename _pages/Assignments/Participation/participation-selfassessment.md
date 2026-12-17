@@ -113,6 +113,6 @@ The grade you assign should be based on your ability to speak to the considerati
 
 ## What to Turn In
 
-1. One written Canvas submission for each check, typed in the text box or uploaded as a single document (PDF or Word) (this page does not set a name, so name it clearly, using the same convention for both checks).
+1. One written Canvas submission for each check, typed in the text box or uploaded as a single document (PDF or Word). This page does not set a file name, so name it clearly and use the same convention for both checks.
 2. Your evaluation of the areas you named in your pre-assessment, the other considerations listed above, and a grade for yourself out of the points given for the check, justified from a third-person perspective.
 3. One page is fine. Submit once for each check. Leave out anything not asked for here.

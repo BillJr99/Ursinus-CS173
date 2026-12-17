@@ -218,7 +218,7 @@ Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so r
 
 Everything goes in one Canvas submission for this assignment. There is no ZIP and no documentation to write.
 
-1. Your answers to the 15 survey questions, typed in the text box or in one attached document (this page does not set a name, so name files clearly and use the same convention throughout).
+1. Your answers to the 15 survey questions, typed in the text box or in one attached document. This page does not set file names, so name your files clearly and use the same convention throughout.
 2. Your headshot, attached as an image file such as `headshot.jpg`.
 3. The output of `rustc --version`, `cargo --version` and `python3 --version`, pasted as text, with each command shown above its output.
 4. Your answers to syllabus questions 1 to 10, and a completed Syllabus Quiz (taken in Canvas).

@@ -111,10 +111,10 @@ info:
       proficient: "Indentation and spacing are consistent everywhere, the code is split into short methods in a logical order, and it substantially follows the course Style Guide"
     - weight: 3
       description: "Naming"
-      preemerging: "Names mostly ignore what the assignment specifies, and other names are single letters or give no clue to their purpose"
+      preemerging: "Names mostly ignore what the assignment specifies, and the others are single letters or give no clue to their purpose"
       beginning: "Some required names are wrong or missing (the places and moves maps, the currentRoom variable, and the contains function), or the other names follow no consistent convention"
       progressing: "Required names are exact, and other names are clear and mostly consistent, with a few unclear or inconsistent ones"
-      proficient: "Every required name is exact (the places and moves maps, the currentRoom variable, and the contains function), and all other names are meaningful and follow one reasonable convention of your choosing, applied consistently, including the names of the files you submit"
+      proficient: "Every required name is exact (the places and moves maps, the currentRoom variable, and the contains function), and every other name is meaningful and follows one convention you chose, applied consistently, including your file names"
   readings:
     - rtitle: "Strings Activity"
       rlink: "../../Activities/Strings"  
@@ -316,11 +316,11 @@ You can check these values inside your loop as well, and learn which room you ha
 
 ## What to Turn In
 
-1. One exported NetBeans project ZIP (this page does not set a name, so name it clearly and use the same convention for every file you submit). Upload it once on the Canvas submission page for this lab.
+1. Upload one exported NetBeans project ZIP, once, on the Canvas submission page for this lab. This page does not set file names, so name your files clearly and use the same convention throughout.
 2. Inside the ZIP: your Java file. The graph of your rooms and moves (a drawing or text) goes in the README, not in a separate file.
-3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
-4. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
-5. If you worked with a buddy, each of you submits your own ZIP, and your README names your buddy. Your submissions must still be substantially your own.
+3. A `README`, saved before you export, that answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
+4. Leave out compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
+5. If you worked with a buddy, each of you submits your own ZIP, and your README names your buddy. Each submission must still be substantially your own.
 
 ## Finishing Touches and Writeup 
 

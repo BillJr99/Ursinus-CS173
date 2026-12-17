@@ -149,4 +149,4 @@ In summary, your submission should include:
 4. The revisions you made to your project
 5. Your revised project
 
-Submit these once, as one exported NetBeans project ZIP (this page does not set a name, so name it clearly) on the Canvas submission page for this lab. The ZIP holds your revised project and a saved `README` with items 1 to 4, and your report for each partner is a separate file whose name makes clear which partner it is for. Leave out your partners' projects, compiled `.class` files, the `build/` and `dist/` folders, and IDE and operating system files. Each of you submits your own ZIP.
+Submit these once, as one exported NetBeans project ZIP on the Canvas submission page for this lab. This page does not set file names, so name your files clearly. The ZIP holds your revised project and a saved `README` with items 1 to 4, and your report for each partner is a separate file whose name makes clear which partner it is for. Leave out your partners' projects, compiled `.class` files, the `build/` and `dist/` folders, and IDE and operating system files. Each of you submits your own ZIP.

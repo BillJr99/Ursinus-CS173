@@ -113,8 +113,8 @@ info:
       description: Organization and Naming
       preemerging: Files and folders are named so that their purpose cannot be told
       beginning: Names are inconsistent, or files are in the wrong folders
-      progressing: Names are clear, with a few that depart from the conventions in the instructions
-      proficient: Files, folders, functions and variables are named as the instructions direct and by Python conventions, and the repository is easy to navigate
+      progressing: Names are clear, with a few that depart from the convention used elsewhere in your project or from names the instructions give
+      proficient: Files, folders, functions and variables use the names the instructions give, and any other names are clear and follow one reasonable convention of your choosing (Python conventions are a good choice but are not required), and the repository is easy to navigate
     - weight: 5
       description: Code Style
       preemerging: The code is not formatted and departs significantly from the style guide

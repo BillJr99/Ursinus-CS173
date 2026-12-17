@@ -142,10 +142,10 @@ info:
       proficient: "Structure follows the directions (source code in the project source folder and data in a data subdirectory); indentation, spacing and ordering of code are appropriate and consistent throughout."
     - weight: 3
       description: "Naming"
-      preemerging: "Names mostly ignore what the assignment specifies, and other names are single letters or give no clue to their purpose"
+      preemerging: "Names mostly ignore what the assignment specifies, and the others are single letters or give no clue to their purpose"
       beginning: "Some required names are wrong or missing (function, variable and class names such as readCSV and commaSeparate), or the other names follow no consistent convention"
       progressing: "Required names are exact, and other names are clear and mostly consistent, with a few unclear or inconsistent ones"
-      proficient: "Every required name is exact (function, variable and class names such as readCSV and commaSeparate), and all other names are meaningful and follow one reasonable convention of your choosing, applied consistently, including the names of the files you submit"
+      proficient: "Every required name is exact (function, variable and class names such as readCSV and commaSeparate), and every other name is meaningful and follows one convention you chose, applied consistently, including your file names"
     - weight: 3
       description: "Code quality"
       preemerging: "Prior code quality feedback and Style Guide standards are not reflected in the submitted code to a great extent."
@@ -336,10 +336,10 @@ Finally, remove the columns you selected based on the Linear Fisher Discriminant
 
 ## What to Turn In
 
-1. One exported NetBeans project ZIP (this page does not set a name, so name it clearly and use the same convention for every file you submit). Upload it once on the Canvas submission page for this assignment.
+1. Upload one exported NetBeans project ZIP, once, on the Canvas submission page for this assignment. This page does not set file names, so name your files clearly and use the same convention throughout.
 2. Inside the ZIP: your Java source files (including the `readCSV` function) and the data file at `data/iris.data`.
-3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
-4. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
+3. A `README`, saved before you export, that answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
+4. Leave out compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
 
 ## Finishing Touches and Writeup 
 

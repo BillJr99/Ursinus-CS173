@@ -100,10 +100,10 @@ info:
       proficient: "Indentation, spacing and blank lines are consistent, code follows a logical order, and the project folders are clear"
     - weight: 4
       description: "Naming and Style Guide"
-      preemerging: "Names mostly ignore what the assignment specifies, and other names are single letters or give no clue to their purpose"
+      preemerging: "Names mostly ignore what the assignment specifies, and the others are single letters or give no clue to their purpose"
       beginning: "Some required names are wrong or missing (the file, class and method names the assignment gives, such as readFile), or the other names follow no consistent convention"
       progressing: "Required names are exact, and other names are clear and mostly consistent, with a few unclear or inconsistent ones"
-      proficient: "Every required name is exact (the file, class and method names the assignment gives, such as readFile), and all other names are meaningful and follow one reasonable convention of your choosing, applied consistently, including the names of the files you submit"
+      proficient: "Every required name is exact (the file, class and method names the assignment gives, such as readFile), and every other name is meaningful and follows one convention you chose, applied consistently, including your file names"
   readings:
     - rtitle: "Iteration with the while Loop"
       rlink: "../Activities/Iteration/While"
@@ -440,11 +440,11 @@ One of the challenges associated with producing visualizations is that they may 
 
 ## What to Turn In
 
-1. One exported NetBeans project ZIP (this page does not set a name, so name it clearly and use the same convention for every file you submit). Upload it once on the Canvas submission page for this assignment.
+1. Upload one exported NetBeans project ZIP, once, on the Canvas submission page for this assignment. This page does not set file names, so name your files clearly and use the same convention throughout.
 2. Inside the ZIP: your Java source files and the data files your program reads, kept in a `data` folder (the county coordinates file and the election results files you use).
-3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
-4. The `algs4.jar` library is NOT included in the ZIP. Your README says where `algs4.jar` must be added to the project. If your data files are very large, say in the README where to download them instead of including them.
-5. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
+3. A `README`, saved before you export, that answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
+4. Do not include the `algs4.jar` library. Your README tells where it must be added to the project. If your data files are very large, tell in the README where to download them instead of including them.
+5. Leave out compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
 
 ## Finishing Touches and Writeup 
 

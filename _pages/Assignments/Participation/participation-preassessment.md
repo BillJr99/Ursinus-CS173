@@ -80,6 +80,6 @@ Please refer to the [Self-Assessment](./SelfAssessment) that you will complete l
 
 ## What to Turn In
 
-1. One written Canvas submission for this assignment, typed in the text box or uploaded as a single document (PDF or Word) (this page does not set a name, so name it clearly).
+1. One written Canvas submission for this assignment, typed in the text box or uploaded as a single document (PDF or Word). This page does not set a file name, so name it clearly.
 2. The ways you are most comfortable contributing, at least two areas where you plan to emphasize your contributions, and one area you plan to develop with the professor.
 3. Submit once. Leave out anything not asked for here.

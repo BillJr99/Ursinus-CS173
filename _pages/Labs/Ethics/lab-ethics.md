@@ -123,7 +123,7 @@ You should submit your writeup of your ethical case that summarizes your assigne
 
 Following the group discussion, please submit a paragraph reflection (as a comment on the submission page) in which you discuss your engagement with the class in the discussion.  Specifically, how did you bring yourself to the discussion, and how well prepared did you feel to contribute to conversations and to start new discussion points?  How did you contribute to the class' learning?
 
-1. One writeup per group on the Canvas submission page for this lab, (this page does not set a name, so name it clearly and include the case), uploaded once as a single document (PDF or Word) that lists every group member. It holds your case summary, your answers to the questions in the case, the professional responsibilities of the people involved, and at least 3 moderating questions with your initial thoughts at the end.
+1. One writeup per group on the Canvas submission page for this lab, uploaded once as a single document (PDF or Word) that lists every group member. This page does not set a file name, so name it clearly and include the case. It holds your case summary, your answers to the questions in the case, the professional responsibilities of the people involved, and at least 3 moderating questions with your initial thoughts at the end.
 2. Each member also posts their own paragraph reflection as a comment on that submission page.
 3. Leave out copies of the case PDF, drafts and unrelated files.
 
