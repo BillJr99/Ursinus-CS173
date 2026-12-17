@@ -270,6 +270,11 @@ schedule:
     dlink: "Modules/IDE/Module"    
     points: 3     
     submission_types: "onpaper"      
+  - dtitle: "Programming Assignment: Intro to NetBeans First Draft Due"
+    dlink: "Assignments/NetBeans"
+    points: 9
+    rubricpath: "_pages/Assignments/Warmup/asmt-netbeans.md"
+    rubricsection: first_draft
 - week: "1"
   date: "3"
   title: "Expressions and Variables"       
@@ -480,6 +485,11 @@ schedule:
     dlink: "Modules/Problets/Exercise"  
     points: 3   
     submission_types: "noupload"     
+  - dtitle: "Programming Assignment: MIDI Audio First Draft Due"
+    dlink: "Assignments/MIDI"
+    points: 9
+    rubricpath: "_pages/Assignments/Functions/asmt-midi.md"
+    rubricsection: first_draft
 - week: "5"
   date: "2"
   title: "Functions"    
@@ -551,6 +561,11 @@ schedule:
     dlink: "Modules/Problets/Exercise"  
     points: 3   
     submission_types: "noupload"  
+  - dtitle: "Programming Assignment: Drawing Faces First Draft Due"
+    dlink: "Assignments/Faces"
+    points: 9
+    rubricpath: "_pages/Assignments/Functions/asmt-faces.md"
+    rubricsection: first_draft
 - week: "6"
   date: "3"
   title: "Strings"  
@@ -632,6 +647,11 @@ schedule:
     dlink: "Labs/FinancialAidCalculator"  
     points: 100   
     rubricpath: "_pages/Labs/Testing/lab-financialaidcalculator.md"    
+  - dtitle: "Programming Assignment: Mini Crypto First Draft Due"
+    dlink: "Assignments/MiniCrypto"
+    points: 9
+    rubricpath: "_pages/Assignments/Iteration/asmt-minicrypto.md"
+    rubricsection: first_draft
 - week: "9"
   date: "1"
   title: "Lab: Iteration" 
@@ -705,6 +725,11 @@ schedule:
     dlink: "Modules/Strings/Exercise2"
     points: 3 
     submission_types: "onpaper"    
+  - dtitle: "Programming Assignment: DNA Mutations First Draft Due"
+    dlink: "Assignments/DNAMutations"
+    points: 9
+    rubricpath: "_pages/Assignments/Strings/asmt-dnamutations.md"
+    rubricsection: first_draft
 - week: "10"
   date: "3"
   title: "File I/O"
@@ -786,6 +811,11 @@ schedule:
     dlink: "./Assignments/Participation/SelfAssessment"
     points: 10
     submission_types: "written"    
+  - dtitle: "Programming Assignment: Guitar String Synthesis First Draft Due"
+    dlink: "Assignments/GuitarStringSynth"
+    points: 9
+    rubricpath: "_pages/Assignments/Arrays/asmt-guitarstringsynth.md"
+    rubricsection: first_draft
 - week: "12"
   date: "1"
   title: "Lab: Words with Classmates Continued"
@@ -848,6 +878,11 @@ schedule:
     dlink: "Projects/Final"    
     points: 10   
     submission_types: "written"     
+  - dtitle: "Programming Assignment: ASCII Art First Draft Due"
+    dlink: "Assignments/ASCIIArt"
+    points: 9
+    rubricpath: "_pages/Assignments/2DArrays/asmt-asciiart.md"
+    rubricsection: first_draft
 - week: "13"
   date: "3" 
   title: "Arrays Workshop"  
@@ -900,6 +935,11 @@ schedule:
       dlink: "Modules/InsertionSort/Module"  
       points: 3 
       submission_types: "onpaper"      
+    - dtitle: "Programming Assignment: Iris Dataset First Draft Due"
+      dlink: "Assignments/Iris"
+      points: 9
+      rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"
+      rubricsection: first_draft
 - week: "14"
   date: "3"
   title: "Algorithms: Sorting"
