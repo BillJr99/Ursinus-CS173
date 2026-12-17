@@ -3,13 +3,14 @@ layout: assignment
 permalink: /Assignments/ASCIIArt
 title: "CS173: Intro to Computer Science - ASCII Art"
 
-
 info:
   coursenum: CS173
   points: 100
+  purpose: "To use nested loops over a grid of pixels, and to build a program from small tested functions."
   goals:
-    - To traverse and manipulate a 2-dimensional array
-    - To compute weights from data features
+    - To store an image as a list of lists
+    - To write nested loops that stay inside the grid
+    - To parameterize a program by block size
   first_draft:
     description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
     rubric:
@@ -43,305 +44,158 @@ info:
         three: "Your required names (the ASCIIArt.java file and any methods written so far) are right, and your other names are meaningful and follow one consistent convention."
   rubric:
     - weight: 10
-      description: "Computes each pixel individually: finds the index of the greyscale value nearest to the pixel and retrieves the matching character"
-      preemerging: "Pixels are not converted to characters, or the program does not compile or run"
-      beginning: "Characters print, but they do not come from the nearest value in GRAYSCALE_VALUES (for example the array index is used directly)"
-      progressing: "The nearest character is chosen for most pixels, with a wrong result on a few pixels such as pure black or pure white"
-      proficient: "Every pixel maps to the character whose GRAYSCALE_VALUES entry is nearest, checked on dark, middle and light pixels"
-    - weight: 9
-      description: "Finds the closest value in an array by tracking the smallest difference seen so far"
-      preemerging: "No search of the array is present, or the loop does not finish"
-      beginning: "A search runs, but it tracks the smallest value instead of the smallest difference, or it starts from a bad initial key"
-      progressing: "The smallest difference is tracked correctly, with a minor error such as ties or the last array element"
-      proficient: "The smallest difference is tracked from a large initial key, updated in the loop, and returns the right index for every grayscale value from 0 to 1"
-    - weight: 8
-      description: "Prints each row of text and a line break at the end of each row of blocks"
-      preemerging: "Nothing prints, or all characters print on a single line"
-      beginning: "Rows print, but line breaks are missing or in the wrong place so the picture is skewed"
-      progressing: "The picture prints in rows, with a stray extra line or a missing final break"
-      proficient: "One character per block prints across each row, with a line break after each row of blocks and none inside a row"
-    - weight: 8
-      description: "Block width and height are variables and function parameters, not hard coded"
-      preemerging: "Block size is fixed at one pixel and cannot be changed"
-      beginning: "The block size is a constant in the code, so changing it means editing several lines"
-      progressing: "Width and height are parameters, but one loop or helper still uses a hard coded number"
-      proficient: "Width and height are parameters used by every loop and helper, and 4 by 2, 8 by 4, and 2 by 1 blocks each produce a correct picture"
+      description: read_pgm
+      preemerging: No function
+      beginning: The file opens, but the rows are wrong
+      progressing: Rows are right, with brightness not scaled to 0-1
+      proficient: read_pgm returns a list of rows of 0.0 to 1.0 values, using the width, height, and maximum from the file header
     - weight: 10
-      description: "Averages the greyscale values of every non-overlapping rectangular block, then picks the closest character"
-      preemerging: "No averaging is done, or the average is computed over the whole image"
-      beginning: "Averages are computed, but blocks overlap, skip pixels, or the block is not twice as tall as it is wide in the sample calls"
-      progressing: "Blocks are averaged correctly on the sample images, with one small error such as a wrong divisor"
-      proficient: "Each non-overlapping block is averaged with the right divisor, and the closest character is printed for it, matching the example renderings"
-    - weight: 8
-      description: "Does not run out of bounds at the right and bottom edges, where blocks are smaller"
-      preemerging: "The program crashes with an out of bounds error on the sample images"
-      beginning: "It runs on some images but crashes when the image size is not a multiple of the block size"
-      progressing: "Edge blocks work, but they are averaged with the wrong divisor"
-      proficient: "Edge blocks are cut to the pixels that exist and averaged by their real count, with no crash on any image or block size"
-    - weight: 6
-      description: "Uses helper methods, such as one for the average of a block and one for the closest character"
-      preemerging: "All code is in one method with no helpers"
-      beginning: "One helper exists but it repeats work done in main or the loop"
-      progressing: "Both helpers exist, with one that mixes two jobs or prints from inside"
-      proficient: "A block average method and a closest character method each do one job, are called from the block loop, and return their result without printing"
-    - weight: 6
-      description: "Answers the written questions in the README (the character closest to 0.1 and the block positions question)"
-      preemerging: "No answers to the questions are in the README"
-      beginning: "One question is answered, or both are answered without showing how you got there"
-      progressing: "Both are answered with a correct result, and the reasoning for one is thin"
-      proficient: "Both are answered correctly and show how you got the answer, including the x location of the next and last block in the row"
-    - weight: 4
-      description: "Submitted on time"
-      preemerging: "Submitted more than 5 days after the due date, not submitted before the 10 day lock, or turned in during finals week"
-      beginning: "Submitted 2 to 5 days after the due date, so the 10% per day late penalty applies"
-      progressing: "Submitted within one day after the due date, so one 10% late penalty applies"
-      proficient: "Submitted on or before the due date and time"
-    - weight: 3
-      description: "Submission logistics"
-      preemerging: "You submitted nothing in the place the directions name, or your file cannot be opened"
-      beginning: "You submitted in the wrong place or form (for example a loose .java file instead of the exported project ZIP, or several separate uploads), or you had to fix a link or file that would not open"
-      progressing: "You submitted in the right place and form, with one small slip: your ZIP has an extra wrapper folder, or you needed a second upload"
-      proficient: "You submitted once, in the right place and form: one exported project ZIP on the course submission page"
+      description: char_for
+      preemerging: No function
+      beginning: Returns a fixed character
+      progressing: Chooses by brightness, with an off-by-one at an end
+      proficient: char_for maps 0.0 to the darkest character and 1.0 to the lightest, with the character list as a named constant
+    - weight: 15
+      description: block_average
+      preemerging: No function
+      beginning: Averages a block that is always full size
+      progressing: Averages most blocks, but fails at the right or bottom edge
+      proficient: block_average averages any block, stops at the edges, and divides by the number of pixels actually used
+    - weight: 15
+      description: to_ascii Loops
+      preemerging: No loops over blocks
+      beginning: One character per pixel
+      progressing: Blocks are used, with the size written into the loops
+      proficient: Nested loops visit every non-overlapping block, and the block height and width are parameters (default 8 and 4)
+    - weight: 10
+      description: Correct Output
+      preemerging: No output
+      beginning: Output is distorted or cut off
+      progressing: Output is right for one image
+      proficient: The sample image and one image of your own come out recognizable at the right proportions
+    - weight: 10
+      description: Tests
+      preemerging: No tests
+      beginning: One test
+      progressing: Tests with no edge cases
+      proficient: Tests for char_for at both ends, block_average at an edge, the output size, and read_pgm with a tiny file made in the test
     - weight: 5
-      description: "Documentation"
-      preemerging: "You included no README and your functions have no comments"
-      beginning: "Your README does not describe the program or how to run it, or only a few functions have comments"
-      progressing: "Your README describes what you did and how to use the program, and most functions have javadoc style comments, with one gap"
-      proficient: "Your README describes what you did, how you did it, and how to use the program, and every function has a javadoc style comment that says what it does, its parameters, and what it returns; your README says how to run the program and which block size it uses"
-    - weight: 3
-      description: "All required files included"
-      preemerging: "Most of the items under What to Turn In are missing, or your submission does not open"
-      beginning: "You included about half of the required items: ASCIIArt.java, the README, and the exported project"
-      progressing: "You included every required item except one, or one required item is empty or will not open"
-      proficient: "You included every required item, and each one opens: ASCIIArt.java, the README, and the exported project"
-    - weight: 3
-      description: "Nothing extraneous"
-      preemerging: "Your submission is mostly clutter: compiled .class files, build or dist output, OS or editor files, or other projects, or several old copies of your work"
-      beginning: "You included several unrelated items: compiled .class files, build or dist output, OS or editor files, or other projects"
-      progressing: "You included one stray item (for example one duplicate, one OS or editor file, or one build folder)"
-      proficient: "You submitted only the required items: no compiled .class files, build or dist output, OS or editor files, or other projects, no duplicate or old copies, and no passwords or keys"
-    - weight: 4
-      description: "Organization"
-      preemerging: "Your code is hard to read: indentation and spacing are mostly missing or inconsistent, and the project has no clear layout"
-      beginning: "Your indentation and spacing are mostly appropriate with several inconsistencies, and one method does most of the work"
-      progressing: "Your indentation and spacing are consistent with one or two exceptions, and your code follows the Style Guide with a few areas to improve"
-      proficient: "Your indentation and spacing are consistent everywhere, your code is split into short methods in a logical order, and it follows the course Style Guide"
-    - weight: 3
-      description: "Naming"
-      preemerging: "Your names mostly ignore what the assignment specifies, and the rest are single letters or give no clue to their purpose"
-      beginning: "Some of your required names are wrong or missing (the ASCIIArt.java file and the block average and closest character methods), or the other names follow no consistent convention"
-      progressing: "Your required names are exact, and your other names are descriptive and mostly consistent, with a few unclear ones"
-      proficient: "Every one of your required names is exact (the ASCIIArt.java file and the block average and closest character methods), and every other name is meaningful and follows one convention you chose, applied consistently, including your file names"
-    - weight: 10
-      description: "Use of first-draft feedback"
-      preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
-      beginning: "The feedback is mentioned, but the revision changes little."
-      progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
-      proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
+      description: Submitted On Time
+      preemerging: The work was submitted after the deliverable closed
+      beginning: The work was submitted more than a few days late
+      progressing: The work was submitted late, within the grace period
+      proficient: The work was pushed and submitted by the due date, with the commit time before the deadline
+    - weight: 5
+      description: "Submission Logistics: All Files Included"
+      preemerging: Several required files are missing, so the work cannot be run or graded
+      beginning: One or two required files are missing, and the grader had to ask for them
+      progressing: All required files are present, with a minor omission (such as the README or a test file)
+      proficient: Every file the instructions list is in the repository, and the repository address was submitted as directed
+    - weight: 5
+      description: "Submission Logistics: Nothing Extraneous"
+      preemerging: The repository holds build output, editor files, secrets, or copied code that is not yours
+      beginning: Build output or stray files (such as target/, __pycache__/, or .DS_Store) are committed
+      progressing: One unneeded file is present
+      proficient: Only the requested files are committed, and build output and editor files are ignored by .gitignore
+    - weight: 5
+      description: Documentation
+      preemerging: There is no README and no comments
+      beginning: The README or the comments are present but do not describe the work
+      progressing: The README describes the work and answers most questions, and comments are present but mostly restate the code
+      proficient: The README describes what was done and how to run it and answers every question, and comments explain non-obvious steps and every function has a doc comment
+    - weight: 5
+      description: Organization and Naming
+      preemerging: Files and folders are named so that their purpose cannot be told
+      beginning: Names are inconsistent, or files are in the wrong folders
+      progressing: Names are clear, with a few that depart from the conventions in the instructions
+      proficient: Files, folders, functions and variables are named as the instructions direct and by Python conventions, and the repository is easy to navigate
+    - weight: 5
+      description: Code Style
+      preemerging: The code is not formatted and departs significantly from the style guide
+      beginning: The code is only partly formatted
+      progressing: The code is formatted with ruff, with minor departures
+      proficient: The code is formatted with ruff, has no compiler or linter warnings, and follows the course style guide
   readings:
-    - rtitle: "Arrays Activity"
-      rlink: "../Activities/Arrays"
-    - rtitle: "Iteration Activity"
-      rlink: "../Activities/Iteration/For"
-    - rtitle: "Conditionals Activity"
-      rlink: "../Activities/Conditionals"  
+    - rtitle: "Lists and Dictionaries Walk-Through (LiaScript)"
+      rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-lists.md"
   questions:
-    - "What character is closest to pixel value 0.1?  How did you figure that out?"
-    - "Suppose there are 20 pixels per row for an image that you're reading, your block size is 8 pixels wide, and you are reading the top row.  The upper left corner is pixel (0, 0).  What is the x pixel location for the next block that you read, and for the last block that you'll read in that row?"  
-      
+    - "What happens to your picture if you use a block that is 4 tall and 4 wide, and why?"
+
 tags:
-  - math
-  - arrays
-  - 2darrays
-  
+  - grids
+  - python
+
 ---
 
-In this assignment \[[^1]\], you will work with with 2D arrays in Java with a concrete, visual application. Students will write a program to automatically generate ["ASCII Art"](https://en.wikipedia.org/wiki/ASCII_art), which is text that approximates a given image. An example is given below with the UC logo. In this assignment, we will restrict ourselves to characters in the ASCII subset of UTF-8, including lowercase letters, uppercase letters, and some special characters; hence the name "ASCII Art."
+## Purpose
 
-Please [download](../files/asmt-asciiart/ASCIIArt_master.zip) the skeleton code for this assignment. You will be editing `src/ASCIIArt.java`.
+An image is a grid of numbers, and a grid of numbers is a list of lists. In this assignment \[[^1]\], you will turn an image into text: *ASCII art*, in which characters that use more ink stand for darker parts of the picture. You will practice nested loops, grids, and writing a program in small, tested functions.
 
-## Part 1: Grayscale Images and Text
+Read the [Lists and Dictionaries walk-through](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-lists.md) (the grids part) first. The help fades as you go: two functions are given, one has a signature, and the main function is goal-only.
 
-As we discussed in our 2D arrays module, a 2D array is a natural data structure for image data, since an image is a two dimensional object with both an x and y coordinate for each pixel. In this assignment, we will be dealing with grayscale images, in which each pixel goes from black (0) to white (1). We usually treat the outer array index as a row (y coordinate) and the inner array index as a column (x coordinate). For instance, let's run the following code, using the methods provided in the assignment:
+## Background
 
-```java
-Picture picture = new Picture("Examples/ursinus.png");
-double[][] image = getGrayscaleArray(picture);
+A *grayscale* image stores one number per pixel, from 0 (black) to 255 (white). We scale it to 0.0 to 1.0. Row 0 is the top of the image, so `image[r][c]` is the pixel in row `r` and column `c`. A text character is about twice as tall as it is wide, so we use one character for each block of pixels that is 8 tall and 4 wide. The average brightness of the block chooses the character: a dense character like `@` for dark, and a space for white.
+
+## What to Do
+
+In your `cs173-labs` repository, make `grids/ascii` with `ascii_art.py` and `test_ascii_art.py`. Download [`sample.pgm`]({{ site.baseurl }}/files/asmt-asciiart-py/sample.pgm) into the folder. It is a *PGM* image in text form: the first line is `P2`, then the width and height, then the maximum value, then every pixel.
+
+### Part 1: Read the image and choose a character (given in full)
+
+Type these in, run them in the Python prompt, and read each line. Write a test for each (the PGM test can write a tiny file with `tmp_path`).
+
+```python
+CHARS = "@%#*+=-:. "  # darkest to lightest
+
+
+def read_pgm(path):
+    """Return a PGM (P2 text) image as a list of rows of values from 0.0 (black) to 1.0 (white)."""
+    with open(path) as f:
+        tokens = f.read().split()
+    width, height, top = int(tokens[1]), int(tokens[2]), int(tokens[3])
+    values = [int(t) / top for t in tokens[4:]]
+    return [values[r * width:(r + 1) * width] for r in range(height)]
+
+
+def char_for(brightness):
+    """Return the character whose darkness best matches a brightness from 0.0 to 1.0."""
+    index = round(brightness * (len(CHARS) - 1))
+    return CHARS[index]
 ```
 
-This code will load in the Ursinus image at the top of this page as a grayscale image. The figure below shows an example of how to index three different pixels in this image, as well as their value in the array. As you can see, pixels which are darker have a value closer to 0, and pixels which are lighter have a value closer to 1.
+### Part 2: Average a block (signature given)
 
-![Three Ursinus Bears in greyscale with sample pixels identified](../images/asmt-asciiart/Pixels.png)
-
-To turn this into text, we observe that certain characters are "darker" than others if we squint our eyes; that is, certain characters require more ink than others to draw in the same area. Our goal, therefore, will be to print out darker characters for darker images in the region, and lighter characters for lighter regions. Let's consider using all of the character below, for example:
-
-```
-@#BW8gMN6&9RQqE0d$DbpmOa5AH2GZeKPS3X4U%kwohFVyzIsCu{xfn}tJTi17c=jYL?l[]v<>+|)r(/\*_!;^~":,-'.`
+```python
+def block_average(image, top, left, height, width):
+    """Return the average of the pixels in a block, stopping at the image edge."""
 ```
 
-This can be represented as a constant string `GRAYSCALE_CHARS`, and can be found in the sample code provided. If you look closely, you will see that these characters have been sorted roughly in order from darkest to lightest. Assuming you're using the default font in Netbeans's console, the image below shows these characters blown up, along with the percentage of the canvas taken up by their ink:
+Use two nested loops over the rows `top` up to `top + height`, and the columns `left` up to `left + width`. **Stop at the edge of the image**: the rightmost and bottommost blocks are often smaller than the rest, and `image[r][c]` outside the grid is an error. Count the pixels that you add, and divide by that count, not by `height * width`. Test a full block and an edge block of a 2 by 2 image.
 
-![Grayscale characters with their relative ink weights, in descending order by their weight](../images/asmt-asciiart/sorted.png)
+### Part 3: The picture (goal only)
 
-A constant array called `GRAYSCALE_VALUES` has also been provided, which is parallel to the array `GRAYSCALE_CHARS`, and which holds a 0 for the darkest one and a 1 for the lightest one. For instance:
+Write `to_ascii(image, block_height=8, block_width=4)` that returns the whole picture as one string, with one line of characters for each row of blocks, using your two functions. The block sizes must be parameters, not numbers in the loops. Print `to_ascii(read_pgm("sample.pgm"))`. You should see a bright circle, with a dark ring around it, on a background that brightens to the right. **What happens to your picture if you use a block that is 4 tall and 4 wide, and why?** Write tests for the output size, and for an all-white image.
 
-```java
-System.out.print(GRAYSCALE_CHARS.charAt(2) + " ");
-System.out.print(GRAYSCALE_VALUES[2]);
-```
+### Extension
 
-prints out `B 0.08205`. This indicates that a `B` is a darker character, with a grayscale value of only about `0.08`.
-
-### Finding the Smallest Item in an Array
-To find any particular item in an array, you can iterate over the array and use a conditional to check its value.
-
-![Searching an array](../files/manim/output/ArraySearch.gif)
-
-Searching for the smallest item in an array is similar to searching an array, except that you don't have a specific key that you're looking for.  Instead, keep track of the smallest key value you've seen in the array so far, and update it if the current array item is smaller.  Choose an initial value for `key` that is so large that even the first item will seem smaller.
-
-![Searching an array](../files/manim/output/ArraySearchLowest.gif)
-
-## Part 2: Rectangular Averaging
-At this point, we could simply print out a row of text for each row in the grayscale image, and print out the character at the index of `GRAYSCALE_VALUES` with the closest grayscale value. However, not only would this print out way too many characters, but the characters are only printed out half as wide as they are tall, so this would end up printing out an image that's stretched out by a factor of 2 vertically (the "aspect ratio" would be wrong). To address both of these problems, we can output a single character per block of pixels. In particular, we can average all of the grayscale values in a rectangular block that's twice as tall as it is wide, and print out a single character for this block. To see an example, let's consider taking a block that's 8 pixels tall and 4 pixels wide in different parts of an image of an Ursinus flag.
-
-If we take a block in a bright region, the average grayscale is very high, so it ends up getting a single quote, which has very little ink.
-
-![Ursinus flag with a bright pixel in the upper right region highlighted](../images/asmt-asciiart/Flag_24_48.png)
-
-If we take a dark region in the tree, the average is quite low, and it gets an uppercase B, which is one of the characters that uses the most ink.
-
-![Ursinus flag with a dark pixel in the upper right region highlighted](../images/asmt-asciiart/Flag_48_24.png)
-
-If we take a block that's one one of the bricks, it's somewhere in between, so the average is about middle gray, which ends up getting a lowercase c, which uses a medium amount of ink.
-
-![Ursinus flag with a medium-dark pixel in the upper right region highlighted](../images/asmt-asciiart/Flag_280_32.png)
-
-When you do this, you should take all non-overlapping blocks in the image that you can. So, for instance, the above image is `466x466` pixels. This means that if we use a block that's 8 tall and 4 wide, we can fit 59 blocks from top to bottom and 117 blocks from left to right. For instance, the block that started at row 28 and column 32 in the above image is 35 rows down and 8 columns over.
-
-**Be careful not to run out of bounds when taking pixels in a block.** The rightmost and bottommost blocks won't actually have 8x4 pixels in them, because you'll run out of space.  Below is an example on traversing subpixels in a 2-dimensional array (the graphic!).
-
-![Manim animation of traversing subsquares in a 2D array](../files/manim/output/SubMatrixExample1.gif)
-
-## Code to Write
-You should fill in `ASCIIArt.java` to print out rows of text to create ASCII art following the above procedure. You will have to come up with your own methods and way of organizing the code, but you should do the following steps at some point:
-
-- Begin by computing each pixel individually (that is, a width and height of 1).  Find the index of the greyscale value nearest to your pixel, and retrieve the corresponding index from the greyscale characters array.  This is the character that most closely resembles your pixel.
-- Print that pixel to the screen as you move across the row of pixels.  Print line breaks at the end of each row of blocks.
-- Now, modify this program to specify a width and height of a block.  For example, if your width is 4 and your height is 8, you will iterate over the first 8 rows, and the first 4 columns, computing the average greyscale value in the image.  You would then consider the first 8 rows and the next set of 4 columns, and so on.  When you reach the end of the row, repeat this process for the next set of 8 rows.  Your function and loop should not hard code the width and height: they should be variables and function parameters!
-- For each non-overlapping block, average the greyscale values in that block, find the character with the closest grayscale value according to `GRAYSCALE_VALUES`, and print that character out, like you did before.
-
-## Hints
-- In the Horstmann book, example 6.3.2 is a helpful reference for finding averages, and example 6.3.3 is a helpful example for finding the closest value to another value when you're converting from brightness to a character.  This is similar to finding the minimum value in a list - except that you are now finding the minimum difference from your greyscale value (how can you compute this?).
-- You'll have to come up with your own way of organizing the code, but it may be a good idea to make a separate method to compute the average grayscale value in a block, and to call this method within a loop that loops through all blocks. You may also want to make a method that finds the character that's closest to a particular grayscale value.
-- As usual, a part of your grade will be on style. So, among other things, be sure you're naming your variables and methods appropriately.
-- Be careful not to go out of bounds when extracting blocks. Blocks at the edges may be smaller than other blocks since you'll run out of space.
-- When you look at the text printed to the console, you will probably have to make the font size very small to see the full picture. `CTRL DOWN` makes the console text smaller and `CTRL UP` makes the text larger
-
-## Examples
-Below are some examples of ASCII art generated with a working implementation.
-
-### Ursinus Bear Logo
-The following image has been provided in the starter code `Examples/` directory.
-
-![Ursinus Bear Logo](../images/asmt-asciiart/ursinus.png)
-
-You can load this in with the following code
-
-```java
-Picture picture = new Picture("Examples/ursinus.png");
-double[][] image = getGrayscaleArray(picture);
-```
-
-Using blocks with 4 rows tall and 2 columns wide, we get the following ASCII art image:
-
-![Ursinus Bear Logo ASCII Rendering](../images/asmt-asciiart/ursinus_4_2_text.png)
-
-### Parker's Pumpkin
-The following image has been provided in the starter code `Examples/` directory. It was created by Parker Fairchild in CS 476.
-
-![Parker's Pumpkin](../images/asmt-asciiart/pumpkin.png)
-
-You can load this in with the following code
-
-```java
-Picture picture = new Picture("Examples/pumpkin.png");
-double[][] image = getGrayscaleArray(picture);
-```
-
-Using blocks with 4 rows tall and 2 columns wide, we get the following ASCII art image:
-
-![Parker's Pumpkin ASCII Rendering](../images/asmt-asciiart/pumpkin_4_2_text.png)
-
-### Mona Lisa
-The following image has been provided in the starter code `Examples/` directory. 
-
-![Mona Lisa](../images/asmt-asciiart/MonaLisa.png)
-
-You can load this in with the following code
-
-```java
-Picture picture = new Picture("Examples/MonaLisa.png");
-double[][] image = getGrayscaleArray(picture);
-```
-
-Using blocks with 4 rows tall and 2 columns wide, we get the following ASCII art image:
-
-![Mona Lisa ASCII Rendering](../images/asmt-asciiart/MonaLisa_4_2_text.png)
-
-### R2 D2
-The following image has been provided in the starter code `Examples/` directory. 
-
-![R2 D2](../images/asmt-asciiart/r2d2.png)
-
-You can load this in with the following code
-
-```java
-Picture picture = new Picture("Examples/r2d2.png");
-double[][] image = getGrayscaleArray(picture);
-```
-
-Using blocks with 8 rows tall and 4 columns wide, we get the following ASCII art image:
-
-![R2 D2 ASCII Rendering](../images/asmt-asciiart/r2d2_8_4_text.png)
-
-### Ursinus Flag
-The following image has been provided in the starter code `Examples/` directory. 
-
-![Ursinus Flag](../images/asmt-asciiart/ursinusFlag.png)
-
-You can load this in with the following code
-
-```java
-Picture picture = new Picture("Examples/ursinusFlag.png");
-double[][] image = getGrayscaleArray(picture);
-```
-
-Using blocks with 2 rows tall and 1 column wide, we get the following ASCII art image:
-
-![Ursinus Flag ASCII Rendering](../images/asmt-asciiart/ursinusFlag_2_1_text.png)
-
-## Extra Credit: Art Contest
-As an optional part of this assignment, students may create a submission as part of an art contest. Any submission whatsoever will receive 7.5% extra credit points, and the winner will receive an additional 7.5% extra cedit points.
-
-In your README, in addition to the standard questions, please also indicate if you have a submission for the art contest. If so, do you give your permission to post publicly on the class web site? What name/pseudonym should I use when posting?
+Make or find a small PGM image of your own (many image programs can save PGM, or the `numpy` library can help you write one), and convert it. Try a different character list. Say in your README what you changed and what you saw.
 
 ## What to Turn In
 
-1. Upload one exported NetBeans project ZIP, once, on the Canvas submission page for this assignment. This page does not set file names, so name your files clearly and use the same convention throughout.
-2. Inside the ZIP: `src/ASCIIArt.java` with your block average and closest character methods, and the rest of the skeleton project as you received it.
-3. A `README`, saved before you export, that answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
-4. Leave out compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
+Push your work to your `cs173-labs` repository and submit its address. It must contain `grids/ascii/ascii_art.py`, `test_ascii_art.py`, the images you used, and `README.md` with your answers, and the output from your program for at least one image. No `.venv/` or `__pycache__/`.
 
-## Finishing Touches and Writeup 
+**First draft:** a plan and a working start (see the scoring guide above) are due on the first draft date.
 
-Don't forget to test your program with several different inputs to help verify that things work the way you expect!  Think in terms of trying to break your program; if it's really hard to "trick" your program into getting the wrong answer, you've probably done a good job making your code robust.  
+## How It Is Graded
 
-Also, check the [Style Guide](../Style-Guide) to make sure that you've written high quality code; make sure your code is "readable," well indented, uses good variable names, and includes good comments throughout the program.
+The rubric lists each function, your output, and your tests, and the submission practices for every assignment: on time, all files, nothing extraneous, documented, named, and organized.
 
-When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  **In your README, answer any bolded questions presented on this page.**  In addition, write a few paragraphs describing what you did, how you did it, and how to use your program.  If your program requires the user to type something in, describe that here.  If you wrote functions to help solve your problem, what are they, and what do they do?  Imagine that you are giving your program to another student in the class, and you want to explain to them how to use it.  What would you tell them?  Imagine also that another student had given you the functions that you wrote for your program: what would you have wished that you knew about how to call those functions?
+## Self-Check
 
-### Exporting your Project for Submission
+- [ ] `pytest` passes, and `ruff check .` reports nothing.
+- [ ] No out-of-range error at the image edges.
+- [ ] Changing the block size changes the picture, and nothing else in your code.
+- [ ] `git status` is clean.
 
-Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  **Be sure to save your README file before exporting the project, so that your work is included in the submission!**
-
-[^1]: Developed by [Prof. Chris Tralie](https://www.ctralie.com/)  
+[^1]: Developed by [Prof. Chris Tralie](https://www.ctralie.com/) and adapted from a Java version.

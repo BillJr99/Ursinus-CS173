@@ -697,7 +697,7 @@ schedule:
 - week: "10"
   date: "1"    
   title: "Python Strings and Iteration Workshop"
-  link: "Activities/Iteration/Strings/Workshop"
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-strings.md"
   readings:
   - rtitle: "Python Tutorial: Strings"
     rlink: "https://docs.python.org/3/tutorial/introduction.html#text"
@@ -709,7 +709,7 @@ schedule:
 - week: "10"
   date: "2"
   title: "Iteration over Strings in Python"
-  link: "Activities/Iteration/Strings"    
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-strings.md"
   deliverables:
   - dtitle: "Exercise: Strings Revisited"
     dlink: "Modules/Strings/Exercise2"
@@ -723,14 +723,14 @@ schedule:
 - week: "10"
   date: "3"
   title: "File I/O"
-  link: "Activities/FileIO"  
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-files.md"
   readings:
   - rtitle: "Python Tutorial: Reading and Writing Files"
     rlink: "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files"
 - week: "11"
   date: "0"
   title: "Lists"
-  link: "Activities/Arrays"  
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-lists.md"
   deliverables:
   - dtitle: "Exercise: Epplets - Loops - for loop puzzles"
     dlink: "Modules/Problets/Exercise"  
@@ -774,7 +774,7 @@ schedule:
 - week: "11"
   date: "3"
   title: "Dictionaries (Maps)"
-  link: "Activities/ArrayList"
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-lists.md"
   readings:
   - rtitle: "Python Tutorial: Dictionaries"
     rlink: "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
@@ -818,7 +818,7 @@ schedule:
 - week: "12"
   date: "2"  
   title: "Nested Lists and Grids"
-  link: "Activities/2DArrays"  
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-lists.md"
   readings:
   - rtitle: "Python Tutorial: Nested List Comprehensions"
     rlink: "https://docs.python.org/3/tutorial/datastructures.html#nested-list-comprehensions"
@@ -831,7 +831,7 @@ schedule:
 - week: "13"
   date: "0"
   title: "Lists Workshop"
-  link: "Activities/Arrays/Workshop"        
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-lists.md"
   deliverables:
   - dtitle: "Exercise: Epplets - Loops - do-while loop puzzles"
     dlink: "Modules/Problets/Exercise"  
@@ -882,10 +882,14 @@ schedule:
     dlink: "Modules/FourInARow/Exercise"  
     points: 3
     submission_types: "onpaper"  
+  - dtitle: "Lab: Code Review Handed Out"
+    dlink: "Labs/CodeReview"
+    points: 100
+    rubricpath: "_pages/Labs/CodeStyle/lab-codereview.md"
 - week: "14"
   date: "0"
   title: "Algorithms: Searching"
-  link: "Activities/Searching"   
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-lists.md"
   readings:
   - rtitle: "Python std: bisect"
     rlink: "https://docs.python.org/3/library/bisect.html"
@@ -895,6 +899,10 @@ schedule:
     points: 10
     submission_types: "written"  
     rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
+  - dtitle: "Lab: Dropping the Lowest Score Handed Out"
+    dlink: "Labs/DropLowest"
+    points: 100
+    rubricpath: "_pages/Labs/Searching/lab-droplow.md"
 - week: "14"
   date: "1"
   title: "Workshop: Iris Dataset Assignment"  
@@ -907,10 +915,14 @@ schedule:
     dlink: "Assignments/Iris"      
     points: 100
     rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"     
+  - dtitle: "Lab: Code Review Due"
+    dlink: "Labs/CodeReview"
+    points: 100
+    rubricpath: "_pages/Labs/CodeStyle/lab-codereview.md"
 - week: "14"
   date: "2"
   title: "Records and Data Types: The Road to CS174"
-  link: "Activities/Classes"    
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-records.md"
   readings:
   - rtitle: "Python Tutorial: Classes"
     rlink: "https://docs.python.org/3/tutorial/classes.html"
@@ -929,16 +941,21 @@ schedule:
 - week: "14"
   date: "3"
   title: "Algorithms: Sorting"
-  link: "Activities/Sorting"
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-lists.md"
   readings:
   - rtitle: "Python HOWTO: Sorting"
     rlink: "https://docs.python.org/3/howto/sorting.html"
   - rtitle: "Interactive Demo of Insertion Sort"
     rlink: "https://web.archive.org/web/20191118190346/https://mhyfritz.com/blog/2014/09/22/interactive-insertion-sort/"    
+  deliverables:
+  - dtitle: "Lab: Dropping the Lowest Score Due"
+    dlink: "Labs/DropLowest"
+    points: 100
+    rubricpath: "_pages/Labs/Searching/lab-droplow.md"
 - week: "15"
   date: "0"
   title: "Algorithms: Recursion" 
-  link: "Activities/Recursion"
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-recursion.md"
   readings:
   - rtitle: "Python Tutorial: Defining Functions"
     rlink: "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
