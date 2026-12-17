@@ -173,9 +173,7 @@ grade_breakdown:
 - category: "Programming Assignments"
   weight: "31.5%"
 - category: "Labs"
-  weight: "22.5%"
-- category: "Pre-Lab Exercises"
-  weight: "18%"
+  weight: "40.5%"
 - category: "Quizzes"
   weight: "4.5%"
 - category: "Engagement"
@@ -622,7 +620,7 @@ schedule:
   title: "Iteration over Strings in Python"
   link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-strings.md"
   deliverables:
-  - dtitle: "Exercise: Strings Revisited"
+  - dtitle: "Lab: Strings in Python (Slicing Exercise)"
     dlink: "Modules/Python/Slice/Exercise"
     points: 3 
     submission_types: "onpaper"    
@@ -744,7 +742,7 @@ schedule:
     dlink: "Labs/Words"  
     points: 100
     rubricpath: "_pages/Labs/Strings/lab-words.md" 
-  - dtitle: "Exercise: Iteration Revisited"
+  - dtitle: "Lab: Iteration in Python (3x+1 Exercise)"
     dlink: "Modules/Python/Iteration/Exercise"
     points: 3    
     submission_types: "onpaper"        
@@ -971,11 +969,8 @@ When you've been working on a problem for a while and you've tried everything yo
 
 ## Homework
 
-### Pre-Lab Exercises
-Roughly once every week, students will be expected to engage with pre-lab material.  These are videos we've produced or curated to help introduce concepts that we'll be going over in-class.  It is expected that you will read the readings for the class and complete the pre-lab exercises by 10:59PM the night before class. Sometimes, these exercises may include a "book survey" of questions or reflective prompts based on topics covered in your background reading.  Class exercises will offer tutorials and background to prepare you for and enhance our in-class activities, and also will provide me with a pre-assessment as I plan our class agenda.  Full credit will be given as long as a reasonable attempt is made at every question, as part of the class participation grade.  It is not so important that you answer every question of every exercise correctly, but it is critically imortant that you participate and engage meaningfully with the exercises before our class sessions.
-
 ### Labs
-Every week, we will have a lab session where students get a chance to practice concepts we just learned in a safe and [collaborative](#collaboration) environment. Tasks will be given that serve as warm-ups for the larger assignments, and final submissions will be graded on a scale from 0 to 2. Students will have a chance to refine their submissions until the Friday of every week, and there will be help from the Lab T.A.s listed above.
+Every week, we will have a lab session where students get a chance to practice concepts we just learned in a safe and [collaborative](#collaboration) environment. Labs include short exercises, and each deck has a self-check for you to try before class. Tasks will be given that serve as warm-ups for the larger assignments, and final submissions will be graded on a scale from 0 to 2. Students will have a chance to refine their submissions until the Friday of every week, and there will be help from the Lab T.A.s listed above.
 
 ### Assignments
 The bulk of the grade in the course will be earned by completing labs and individual programming assignments. Be sure to start them early! Note that [collaboration and sharing rules](#collaboration) differ slightly for labs and assignments.
