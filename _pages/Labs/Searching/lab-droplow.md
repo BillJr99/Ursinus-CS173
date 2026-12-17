@@ -96,10 +96,10 @@ info:
       proficient: "Indentation and spacing are consistent throughout, blocks are in a logical order, and the project layout is clear"
     - weight: 3
       description: "Naming"
-      preemerging: "Most names do not follow the course Style Guide (for example, single-letter variable names, or names that do not describe what they hold)"
-      beginning: "Several names break the Style Guide, or required names given on this page are not used; the function name generateRandomArray is spelled exactly as given"
-      progressing: "Names follow the Style Guide and the required names from this page, with one or two exceptions"
-      proficient: "Every class, function and variable name follows the Style Guide (camelCase, descriptive), and every name this page requires is spelled exactly as given; the function name generateRandomArray is spelled exactly as given"
+      preemerging: "Names mostly ignore what the assignment specifies, and other names are single letters or give no clue to their purpose"
+      beginning: "Some required names are wrong or missing (the function name generateRandomArray), or the other names follow no consistent convention"
+      progressing: "Required names are exact, and other names are clear and mostly consistent, with a few unclear or inconsistent ones"
+      proficient: "Every required name is exact (the function name generateRandomArray), and all other names are meaningful and follow one reasonable convention of your choosing, applied consistently, including the names of the files you submit"
     - weight: 5
       description: "Documentation"
       preemerging: "There is no README and no comments or Javadoc"
@@ -173,7 +173,7 @@ Write unit tests to verify that your program works!
 
 ## What to Turn In
 
-1. One exported NetBeans project ZIP, named `droplow-<lastname>.zip` (This page does not set a name, so use the pattern `<assignment>-<lastname>`). Upload it once on the Canvas submission page for this lab.
+1. One exported NetBeans project ZIP (this page does not set a name, so name it clearly and use the same convention for every file you submit). Upload it once on the Canvas submission page for this lab.
 2. Inside the ZIP: your `.java` source files, your unit test file, and your plot of iterations against array size, either as the Excel file or as an image of the graph.
 3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
 4. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.

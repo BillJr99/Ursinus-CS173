@@ -82,10 +82,10 @@ info:
       proficient: "Covers the pre-assessment areas and the listed items in a clear order, about one page or more, in plain, correct writing"
     - weight: 3
       description: "Naming"
-      preemerging: "No name, or a name that cannot be matched to you"
+      preemerging: "The submission has no name or title that can be matched to you"
       beginning: "A name is present but the file or title is generic"
-      progressing: "The file or title has your name, with no check number"
-      proficient: "The file or title includes your name and which check (first or second) it is"
+      progressing: "The file or title identifies you, but not which check it is for"
+      proficient: "Your name is on the submission, and any file or title is clear about which check (first or second) it is, in a convention of your choosing"
   
 tags:
   - participation
@@ -113,6 +113,6 @@ The grade you assign should be based on your ability to speak to the considerati
 
 ## What to Turn In
 
-1. One written Canvas submission for each check, typed in the text box or uploaded as a single document (PDF or Word) named `selfassessment-<lastname>-first` or `selfassessment-<lastname>-second` (this page does not set a name, so use the pattern `<assignment>-<lastname>`).
+1. One written Canvas submission for each check, typed in the text box or uploaded as a single document (PDF or Word) (this page does not set a name, so name it clearly, using the same convention for both checks).
 2. Your evaluation of the areas you named in your pre-assessment, the other considerations listed above, and a grade for yourself out of the points given for the check, justified from a third-person perspective.
 3. One page is fine. Submit once for each check. Leave out anything not asked for here.

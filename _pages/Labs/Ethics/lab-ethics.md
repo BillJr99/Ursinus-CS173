@@ -95,8 +95,8 @@ info:
       description: "Naming"
       preemerging: "The file or document has no name or case title"
       beginning: "A name is present but the file or title is generic"
-      progressing: "The file or title has the case name or your name but not both"
-      proficient: "The file or title includes the case name and your name or group"
+      progressing: "The file or title has the case name or your name or group, but not clearly"
+      proficient: "The file or title is clear and identifies the case and your name or group, in a convention of your choosing"
       
 tags:
   - ethics
@@ -123,7 +123,7 @@ You should submit your writeup of your ethical case that summarizes your assigne
 
 Following the group discussion, please submit a paragraph reflection (as a comment on the submission page) in which you discuss your engagement with the class in the discussion.  Specifically, how did you bring yourself to the discussion, and how well prepared did you feel to contribute to conversations and to start new discussion points?  How did you contribute to the class' learning?
 
-1. One writeup per group on the Canvas submission page for this lab, named `ethics-<casename>` (this page does not set a name, so use the pattern `<assignment>-<casename>`), uploaded once as a single document (PDF or Word) that lists every group member. It holds your case summary, your answers to the questions in the case, the professional responsibilities of the people involved, and at least 3 moderating questions with your initial thoughts at the end.
+1. One writeup per group on the Canvas submission page for this lab, (this page does not set a name, so name it clearly and include the case), uploaded once as a single document (PDF or Word) that lists every group member. It holds your case summary, your answers to the questions in the case, the professional responsibilities of the people involved, and at least 3 moderating questions with your initial thoughts at the end.
 2. Each member also posts their own paragraph reflection as a comment on that submission page.
 3. Leave out copies of the case PDF, drafts and unrelated files.
 

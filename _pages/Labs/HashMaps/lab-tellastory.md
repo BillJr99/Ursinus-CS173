@@ -111,10 +111,10 @@ info:
       proficient: "Indentation and spacing are consistent everywhere, the code is split into short methods in a logical order, and it substantially follows the course Style Guide"
     - weight: 3
       description: "Naming"
-      preemerging: "Names mostly do not follow the assignment or the Style Guide (single letters, no case convention)"
-      beginning: "Some required names are wrong or missing (the places and moves maps, the currentRoom variable, and the contains function), and variable names are often unclear"
-      progressing: "Required names are exact, with a few variables or methods whose names are unclear or use inconsistent case"
-      proficient: "Every required name is exact (the places and moves maps, the currentRoom variable, and the contains function), and variables and methods have meaningful names in consistent camelCase, with the ZIP and README named as the directions ask"
+      preemerging: "Names mostly ignore what the assignment specifies, and other names are single letters or give no clue to their purpose"
+      beginning: "Some required names are wrong or missing (the places and moves maps, the currentRoom variable, and the contains function), or the other names follow no consistent convention"
+      progressing: "Required names are exact, and other names are clear and mostly consistent, with a few unclear or inconsistent ones"
+      proficient: "Every required name is exact (the places and moves maps, the currentRoom variable, and the contains function), and all other names are meaningful and follow one reasonable convention of your choosing, applied consistently, including the names of the files you submit"
   readings:
     - rtitle: "Strings Activity"
       rlink: "../../Activities/Strings"  
@@ -316,7 +316,7 @@ You can check these values inside your loop as well, and learn which room you ha
 
 ## What to Turn In
 
-1. One exported NetBeans project ZIP, named `hashmaps-tellastory-<lastname>.zip` (This page does not set a name, so use the pattern `<assignment>-<lastname>`). Upload it once on the Canvas submission page for this lab.
+1. One exported NetBeans project ZIP (this page does not set a name, so name it clearly and use the same convention for every file you submit). Upload it once on the Canvas submission page for this lab.
 2. Inside the ZIP: your Java file. The graph of your rooms and moves (a drawing or text) goes in the README, not in a separate file.
 3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
 4. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.

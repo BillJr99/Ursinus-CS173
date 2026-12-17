@@ -40,9 +40,9 @@ info:
         two: "Most files are present but the layout is messy, or there is build output or an old copy mixed in."
         three: "The files the directions ask for are present (the source code and a short README), neatly laid out, with nothing extra."
       - description: "Naming"
-        one: "Names are meaningless throughout."
-        two: "Some names follow the Style Guide and some do not."
-        three: "Functions, variables and files follow the Style Guide and the directions."
+        one: "Names ignore what the assignment specifies or are mostly single letters."
+        two: "Some required names are right, but other names are unclear or inconsistent."
+        three: "Required names (the functions and files the directions name) are right, and other names are meaningful and follow one consistent convention."
   rubric:
     - weight: 8
       description: "Step 1: Reading the CSV file"
@@ -142,10 +142,10 @@ info:
       proficient: "Structure follows the directions (source code in the project source folder and data in a data subdirectory); indentation, spacing and ordering of code are appropriate and consistent throughout."
     - weight: 3
       description: "Naming"
-      preemerging: "Names are missing or meaningless (for example, single letters or default names such as Main2) throughout."
-      beginning: "Many names break the directions or the Style Guide (function, variable and class names such as readCSV and commaSeparate), or capitalization is inconsistent."
-      progressing: "Names follow the directions and the Style Guide (function, variable and class names such as readCSV and commaSeparate) with a few weak or inconsistent names."
-      proficient: "Every name follows the directions and the Style Guide (function, variable and class names such as readCSV and commaSeparate), is consistently capitalized, and says what the thing is or does."
+      preemerging: "Names mostly ignore what the assignment specifies, and other names are single letters or give no clue to their purpose"
+      beginning: "Some required names are wrong or missing (function, variable and class names such as readCSV and commaSeparate), or the other names follow no consistent convention"
+      progressing: "Required names are exact, and other names are clear and mostly consistent, with a few unclear or inconsistent ones"
+      proficient: "Every required name is exact (function, variable and class names such as readCSV and commaSeparate), and all other names are meaningful and follow one reasonable convention of your choosing, applied consistently, including the names of the files you submit"
     - weight: 3
       description: "Code quality"
       preemerging: "Prior code quality feedback and Style Guide standards are not reflected in the submitted code to a great extent."
@@ -336,7 +336,7 @@ Finally, remove the columns you selected based on the Linear Fisher Discriminant
 
 ## What to Turn In
 
-1. One exported NetBeans project ZIP, named `iris-<lastname>.zip` (This page does not set a name, so use the pattern `<assignment>-<lastname>`). Upload it once on the Canvas submission page for this assignment.
+1. One exported NetBeans project ZIP (this page does not set a name, so name it clearly and use the same convention for every file you submit). Upload it once on the Canvas submission page for this assignment.
 2. Inside the ZIP: your Java source files (including the `readCSV` function) and the data file at `data/iris.data`.
 3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
 4. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.

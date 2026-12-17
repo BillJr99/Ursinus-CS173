@@ -101,7 +101,7 @@ info:
       preemerging: "Files and reports have no identifying names."
       beginning: "Some files are named, but it is unclear which report is for which partner."
       progressing: "Files are named by partner, with an inconsistent naming style."
-      proficient: "Reports are named for the partner they are from or to, and names in the revised project follow the Style Guide."
+      proficient: "Reports are named so it is clear which partner each is from or to, and names in the revised project follow one consistent convention."
 
 tags:
   - testing
@@ -149,4 +149,4 @@ In summary, your submission should include:
 4. The revisions you made to your project
 5. Your revised project
 
-Submit these once, as one exported NetBeans project ZIP named `codereview-<lastname>.zip` (this page does not set a name, so use the pattern `<assignment>-<lastname>`) on the Canvas submission page for this lab. The ZIP holds your revised project and a saved `README` with items 1 to 4, and your report for each partner is a separate file named for the partner (such as `review-for-<partner>`). Leave out your partners' projects, compiled `.class` files, the `build/` and `dist/` folders, and IDE and operating system files. Each of you submits your own ZIP.
+Submit these once, as one exported NetBeans project ZIP (this page does not set a name, so name it clearly) on the Canvas submission page for this lab. The ZIP holds your revised project and a saved `README` with items 1 to 4, and your report for each partner is a separate file whose name makes clear which partner it is for. Leave out your partners' projects, compiled `.class` files, the `build/` and `dist/` folders, and IDE and operating system files. Each of you submits your own ZIP.

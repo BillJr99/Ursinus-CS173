@@ -103,10 +103,10 @@ info:
       proficient: "Indentation and spacing are consistent everywhere, and the files are in a clear project layout"
     - weight: 3
       description: "Naming"
-      preemerging: "Names do not follow the Style Guide and are mostly unclear"
-      beginning: "Some names are meaningful, but case is inconsistent across the project"
+      preemerging: "Names are mostly unclear or single letters"
+      beginning: "Some names are meaningful, but the style is inconsistent across the project"
       progressing: "Names are meaningful and consistent, with a few exceptions"
-      proficient: "Variables and functions have meaningful names in consistent case, and files and classes are named for what they hold"
+      proficient: "Variables and functions have meaningful names in one reasonable convention of the team's choosing, applied consistently, and files and classes are named for what they hold"
   contract:
     a: 
     - "Each item required for a grade of B is included"
@@ -152,7 +152,7 @@ Should a member of the team fail to participate to the standards set in the prop
 
 ## What to Turn In
 
-1. One submission for the whole team on the Canvas submission page for the final project, listing every member (2 or 3). Only one member uploads it. It is a ZIP of your project named `finalproject-<lastname1>-<lastname2>` (this page does not set a name, so use the pattern `<assignment>-<lastnames>`), or a link to a repository the instructor can open.
+1. One submission for the whole team on the Canvas submission page for the final project, listing every member (2 or 3). Only one member uploads it. It is a ZIP of your project (this page does not set a name, so name it clearly), or a link to a repository the instructor can open.
 2. Inside: the project code (your `main` class and at least one more class), the text input file the program reads, your JUnit tests, and a `README` that says what the project does, how it works, how to run it, and what each member did.
 3. Slides are not a graded file. If you use slides for the live presentation, include them as a PDF in the ZIP.
 4. Leave out compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files, other projects, and old copies. If you submit a repository, keep these out of it with a `.gitignore` file, and do not link a private repository.

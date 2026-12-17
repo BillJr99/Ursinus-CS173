@@ -40,9 +40,9 @@ info:
         two: "Some comments or a short README, or the files are present but disorganized."
         three: "A short README and comments explain what runs so far, the files are in the exported project, and the code is indented and spaced consistently."
       - description: "Naming"
-        one: "Names do not follow the assignment or are mostly single letters."
-        two: "Some required names are right and some variables are unclear."
-        three: "Functions are named for what they do, and variables are meaningful."
+        one: "Names ignore what the assignment specifies or are mostly single letters."
+        two: "Some required names are right, but other names are unclear or inconsistent."
+        three: "Required names (the functions written so far) are right, and other names are meaningful and follow one consistent convention."
   rubric:
     - weight: 8
       description: "Part 1: computes the percentage difference of two chains character by character, counting the difference in length, as a double"
@@ -136,10 +136,10 @@ info:
       proficient: "Indentation and spacing are consistent everywhere, the code is split into short methods in a logical order, and it substantially follows the course Style Guide"
     - weight: 3
       description: "Naming"
-      preemerging: "Names mostly do not follow the assignment or the Style Guide (single letters, no case convention)"
-      beginning: "Some required names are wrong or missing (the insert, remove, complement, reverse and detectAntisense functions and their test methods), and variable names are often unclear"
-      progressing: "Required names are exact, with a few variables or methods whose names are unclear or use inconsistent case"
-      proficient: "Every required name is exact (the insert, remove, complement, reverse and detectAntisense functions and their test methods), and variables and methods have meaningful names in consistent camelCase, with the ZIP and README named as the directions ask"
+      preemerging: "Names mostly ignore what the assignment specifies, and other names are single letters or give no clue to their purpose"
+      beginning: "Some required names are wrong or missing (the insert, remove, complement, reverse and detectAntisense functions and their test methods), or the other names follow no consistent convention"
+      progressing: "Required names are exact, and other names are clear and mostly consistent, with a few unclear or inconsistent ones"
+      proficient: "Every required name is exact (the insert, remove, complement, reverse and detectAntisense functions and their test methods), and all other names are meaningful and follow one reasonable convention of your choosing, applied consistently, including the names of the files you submit"
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
@@ -256,7 +256,7 @@ Write unit tests for each part of this assignment.  You will need more than one 
 
 ## What to Turn In
 
-1. One exported NetBeans project ZIP, named `dnamutations-<lastname>.zip` (This page does not set a name, so use the pattern `<assignment>-<lastname>`). Upload it once on the Canvas submission page for this assignment.
+1. One exported NetBeans project ZIP (this page does not set a name, so name it clearly and use the same convention for every file you submit). Upload it once on the Canvas submission page for this assignment.
 2. Inside the ZIP: the Java file with your insert, remove, complement, reverse and `detectAntisense` functions, and the JUnit test file for Part 5.
 3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
 4. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.

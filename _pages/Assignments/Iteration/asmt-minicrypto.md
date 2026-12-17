@@ -39,9 +39,9 @@ info:
         two: "Most files are present but the layout is messy, or there is build output or an old copy mixed in."
         three: "The files the directions ask for are present (the source code and a short README), neatly laid out, with nothing extra."
       - description: "Naming"
-        one: "Names are meaningless throughout."
-        two: "Some names follow the Style Guide and some do not."
-        three: "Functions, variables and files follow the Style Guide and the directions."
+        one: "Names ignore what the assignment specifies or are mostly single letters."
+        two: "Some required names are right, but other names are unclear or inconsistent."
+        three: "Required names are right, and other names are meaningful and follow one consistent convention."
   rubric:
     - weight: 8
       description: is_prime
@@ -117,10 +117,10 @@ info:
       proficient: The README describes what was done and how to run it and answers every question, and comments explain non-obvious steps and every function has a doc comment
     - weight: 5
       description: Organization and Naming
-      preemerging: Files and folders are named so that their purpose cannot be told
-      beginning: Names are inconsistent, or files are in the wrong folders
-      progressing: Names are clear, with a few that depart from the conventions in the instructions
-      proficient: Files, folders, functions and variables are named as the instructions direct and by Rust conventions, and the repository is easy to navigate
+      preemerging: "Files and folders are named so that their purpose cannot be told"
+      beginning: "Names are inconsistent, or files are in the wrong folders"
+      progressing: "Names are clear, with a few that depart from the convention used elsewhere in your project or from names the instructions give"
+      proficient: "Files, folders, functions and variables use the names the instructions give, and any other names are clear and follow one reasonable convention of your choosing (Rust conventions are a good choice but are not required), and the repository is easy to navigate"
     - weight: 5
       description: Code Style
       preemerging: The code is not formatted and departs significantly from the style guide

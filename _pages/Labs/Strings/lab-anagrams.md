@@ -96,10 +96,10 @@ info:
       proficient: "Indentation and spacing are consistent everywhere, the code is split into short methods in a logical order, and it substantially follows the course Style Guide"
     - weight: 3
       description: "Naming"
-      preemerging: "Names mostly do not follow the assignment or the Style Guide (single letters, no case convention)"
-      beginning: "Some required names are wrong or missing (the anagram and puzzle functions and their test methods), and variable names are often unclear"
-      progressing: "Required names are exact, with a few variables or methods whose names are unclear or use inconsistent case"
-      proficient: "Every required name is exact (the anagram and puzzle functions and their test methods), and variables and methods have meaningful names in consistent camelCase, with the ZIP and README named as the directions ask"
+      preemerging: "Names mostly ignore what the assignment specifies, and other names are single letters or give no clue to their purpose"
+      beginning: "Some required names are wrong or missing (the anagram and puzzle functions and their test methods), or the other names follow no consistent convention"
+      progressing: "Required names are exact, and other names are clear and mostly consistent, with a few unclear or inconsistent ones"
+      proficient: "Every required name is exact (the anagram and puzzle functions and their test methods), and all other names are meaningful and follow one reasonable convention of your choosing, applied consistently, including the names of the files you submit"
   readings:
     - rtitle: "File I/O Activity and Examples"
       rlink: "../Activities/FileIO"    
@@ -141,7 +141,7 @@ When you save the dictionary file to your computer, you can go to NetBeans and c
 
 ## What to Turn In
 
-1. One exported NetBeans project ZIP, named `anagrams-<lastname>.zip` (This page does not set a name, so use the pattern `<assignment>-<lastname>`). Upload it once on the Canvas submission page for this lab.
+1. One exported NetBeans project ZIP (this page does not set a name, so name it clearly and use the same convention for every file you submit). Upload it once on the Canvas submission page for this lab.
 2. Inside the ZIP: the Java file with your anagram and puzzle functions, and the JUnit test file.
 3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
 4. The dictionary file `words_alpha.txt` is NOT included in the ZIP, because it is large. Your README says where to download it and where to save it in the project folder (your program reads it with `new File("words_alpha.txt")`).

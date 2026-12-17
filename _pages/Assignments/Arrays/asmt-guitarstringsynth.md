@@ -40,9 +40,9 @@ info:
         two: "The project opens, but there are extra files or an unclear layout"
         three: "The project opens, has only the files needed, and is laid out clearly"
       - description: "Naming"
-        one: "Names are single letters or not what the assignment asks"
-        two: "Required names are right, but variable names are unclear"
-        three: "Required names are right and variable names are descriptive"
+        one: "Names ignore what the assignment specifies or are mostly single letters."
+        two: "Some required names are right, but other names are unclear or inconsistent."
+        three: "Required names (the required file and method names) are right, and other names are meaningful and follow one consistent convention."
   rubric:
     - weight: 14
       description: "Part 1: getPeriod(int halfStep) implements the period equation and rounds to the nearest integer"
@@ -130,10 +130,10 @@ info:
       proficient: "Indentation, spacing and blank lines are consistent, code follows a logical order, and the project folders are clear"
     - weight: 4
       description: "Naming and Style Guide"
-      preemerging: "Names are single letters or misleading, files and classes are not named as the assignment asks, and prior style feedback is not reflected"
-      beginning: "Some names are descriptive and several Style Guide standards are met, with required names off in one or two places"
-      progressing: "Required file, class and method names are correct, and variable names are descriptive with a few exceptions"
-      proficient: "Required file, class and method names match the assignment exactly, variables and methods are descriptive and in camelCase, and the code conforms to the course Style Guide"
+      preemerging: "Names mostly ignore what the assignment specifies, and other names are single letters or give no clue to their purpose"
+      beginning: "Some required names are wrong or missing (the GuitarString.java file and the getPeriod and getPluckedSound methods), or the other names follow no consistent convention"
+      progressing: "Required names are exact, and other names are clear and mostly consistent, with a few unclear or inconsistent ones"
+      proficient: "Every required name is exact (the GuitarString.java file and the getPeriod and getPluckedSound methods), and all other names are meaningful and follow one reasonable convention of your choosing, applied consistently, including the names of the files you submit"
     - weight: 10
       description: "Use of first-draft feedback"
       preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
@@ -476,7 +476,7 @@ playFile("HappyBirthday.txt");
 
 ## What to Turn In
 
-1. One exported NetBeans project ZIP, named `guitarstring-<lastname>.zip` (This page does not set a name, so use the pattern `<assignment>-<lastname>`). Upload it once on the Canvas submission page for this assignment.
+1. One exported NetBeans project ZIP (this page does not set a name, so name it clearly and use the same convention for every file you submit). Upload it once on the Canvas submission page for this assignment.
 2. Inside the ZIP: `src/guitarstring/GuitarString.java` with your `getPeriod`, noise and `getPluckedSound` methods, and the rest of the skeleton project as you received it (including the `ArrayUtils` class).
 3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
 4. The `algs4.jar` library is NOT included in the ZIP. Your README says where `algs4.jar` must be added to the project.

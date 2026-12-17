@@ -58,10 +58,10 @@ info:
       proficient: "Clear paragraphs follow the order of the prompt (comfort, areas to emphasize, area to develop) in plain, correct writing"
     - weight: 4
       description: "Naming"
-      preemerging: "No name, or a name that cannot be matched to you"
+      preemerging: "The submission has no name or title that can be matched to you"
       beginning: "A name is present but the file or title is generic"
-      progressing: "The file or title has your name, with no assignment name"
-      proficient: "The file or title includes your name and the assignment name"
+      progressing: "The file or title identifies you or the assignment, but the name is unclear"
+      proficient: "Your name is on the submission, and any file or title is clear and follows a convention of your choosing"
   
 tags:
   - participation
@@ -80,6 +80,6 @@ Please refer to the [Self-Assessment](./SelfAssessment) that you will complete l
 
 ## What to Turn In
 
-1. One written Canvas submission for this assignment, typed in the text box or uploaded as a single document (PDF or Word) named `preassessment-<lastname>` (this page does not set a name, so use the pattern `<assignment>-<lastname>`).
+1. One written Canvas submission for this assignment, typed in the text box or uploaded as a single document (PDF or Word) (this page does not set a name, so name it clearly).
 2. The ways you are most comfortable contributing, at least two areas where you plan to emphasize your contributions, and one area you plan to develop with the professor.
 3. Submit once. Leave out anything not asked for here.

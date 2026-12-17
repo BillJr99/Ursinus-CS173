@@ -100,10 +100,10 @@ info:
       proficient: "Indentation, spacing and blank lines are consistent, code follows a logical order, and the project folders are clear"
     - weight: 4
       description: "Naming and Style Guide"
-      preemerging: "Names are single letters or misleading, files and classes are not named as the assignment asks, and prior style feedback is not reflected"
-      beginning: "Some names are descriptive and several Style Guide standards are met, with required names off in one or two places"
-      progressing: "Required file, class and method names are correct, and variable names are descriptive with a few exceptions"
-      proficient: "Required file, class and method names match the assignment exactly, variables and methods are descriptive and in camelCase, and the code conforms to the course Style Guide"
+      preemerging: "Names mostly ignore what the assignment specifies, and other names are single letters or give no clue to their purpose"
+      beginning: "Some required names are wrong or missing (the file, class and method names the assignment gives, such as readFile), or the other names follow no consistent convention"
+      progressing: "Required names are exact, and other names are clear and mostly consistent, with a few unclear or inconsistent ones"
+      proficient: "Every required name is exact (the file, class and method names the assignment gives, such as readFile), and all other names are meaningful and follow one reasonable convention of your choosing, applied consistently, including the names of the files you submit"
   readings:
     - rtitle: "Iteration with the while Loop"
       rlink: "../Activities/Iteration/While"
@@ -440,7 +440,7 @@ One of the challenges associated with producing visualizations is that they may 
 
 ## What to Turn In
 
-1. One exported NetBeans project ZIP, named `purpleamerica-<lastname>.zip` (This page does not set a name, so use the pattern `<assignment>-<lastname>`). Upload it once on the Canvas submission page for this assignment.
+1. One exported NetBeans project ZIP (this page does not set a name, so name it clearly and use the same convention for every file you submit). Upload it once on the Canvas submission page for this assignment.
 2. Inside the ZIP: your Java source files and the data files your program reads, kept in a `data` folder (the county coordinates file and the election results files you use).
 3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
 4. The `algs4.jar` library is NOT included in the ZIP. Your README says where `algs4.jar` must be added to the project. If your data files are very large, say in the README where to download them instead of including them.
