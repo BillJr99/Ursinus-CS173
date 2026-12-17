@@ -1,7 +1,7 @@
 {
  "course": "cs173",
  "site": "https://billjr99.github.io/Ursinus-CS173",
- "built": "2026-12-17 20:39",
+ "built": "2026-12-17 20:59",
  "examples": [
   {
    "id": "cs173-activity-2darrays-1",
@@ -361,7 +361,7 @@
    "line": 82,
    "page_url": "https://billjr99.github.io/Ursinus-CS173/Activities/activity-testing",
    "error": null,
-   "steps": 15,
+   "steps": 17,
    "modes": [
     "run",
     "explain"
@@ -386,7 +386,7 @@
    "viz": "java",
    "lang": "java",
    "page": "_pages/styleguide.md",
-   "line": 72,
+   "line": 74,
    "page_url": "https://billjr99.github.io/Ursinus-CS173/styleguide",
    "error": null,
    "steps": 219,
@@ -400,7 +400,7 @@
    "viz": "java",
    "lang": "java",
    "page": "_pages/styleguide.md",
-   "line": 86,
+   "line": 88,
    "page_url": "https://billjr99.github.io/Ursinus-CS173/styleguide",
    "error": null,
    "steps": 219,
