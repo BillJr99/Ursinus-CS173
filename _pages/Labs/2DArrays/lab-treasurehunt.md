@@ -191,6 +191,14 @@ Then, when you print your board, you can just look at your scoreboard.  For each
 
 Repeat this process until only treasure squares remain on the board.  You might write a function that checks if non-treasure squares remain uncovered, and return a `boolean` to let you know.  You will need your original board and your scoreboard: return `true` if there is at least one unexplored square on the scoreboard that still contains a `0` on the original board: your game loop will continue as long as this function returns `true`.
 
+## What to Turn In
+
+1. One exported NetBeans project ZIP, named `treasurehunt-<lastname>.zip` (This page does not set a name, so use the pattern `<assignment>-<lastname>`). Upload it once on the Canvas submission page for this lab.
+2. Inside the ZIP: your `.java` source file or files and your `board.txt`.
+3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
+4. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
+5. If you worked with a buddy, each of you submits your own ZIP, and your README names your buddy. Your submissions must still be substantially your own.
+
 ## Finishing Touches and Writeup 
 
 Don't forget to test your program with several different inputs to help verify that things work the way you expect!  Think in terms of trying to break your program; if it's really hard to "trick" your program into getting the wrong answer, you've probably done a good job making your code robust.  

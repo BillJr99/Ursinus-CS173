@@ -229,6 +229,7 @@ schedule:
   - dtitle: "Programming Assignment: Warmup Handed Out"    
     dlink: "Assignments/Warmup"
     points: 20
+    rubricpath: "_pages/Assignments/Warmup/asmt-warmup.md"
 - week: "0"
   date: "3"
   title: "Course Overview Continued"   
@@ -256,6 +257,7 @@ schedule:
   - dtitle: "Programming Assignment: Warmup Due"    
     dlink: "Assignments/Warmup"  
     points: 20
+    rubricpath: "_pages/Assignments/Warmup/asmt-warmup.md"
 - week: "1"
   date: "2"
   title: "Programming Statements, Expressions, and Operators"
@@ -276,6 +278,7 @@ schedule:
     dlink: "./Assignments/Participation/PreAssessment"
     points: 10
     submission_types: "written"  
+    rubricpath: "_pages/Assignments/Participation/participation-preassessment.md"
 - week: "2"
   date: "0" 
   title: "Expressions and Variables"      
@@ -359,6 +362,7 @@ schedule:
     dlink: "./Assignments/Participation/PreAssessment"
     points: 10
     submission_types: "written"    
+    rubricpath: "_pages/Assignments/Participation/participation-preassessment.md"
 - week: "3"
   date: "3"
   title: "Boolean Logic Expressions"
@@ -456,6 +460,7 @@ schedule:
     dlink: "./Assignments/Participation/SelfAssessment"
     points: 10
     submission_types: "written"
+    rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
 - week: "5"
   date: "1"
   title: "Lab: Functions"    
@@ -559,6 +564,7 @@ schedule:
     dlink: "./Assignments/Participation/SelfAssessment"
     points: 10
     submission_types: "written"    
+    rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
 - week: "8"
   date: "0"
   title: "Iteration"  
@@ -760,6 +766,7 @@ schedule:
   - dtitle: "Final Project: Project and Presentation Handed Out"
     dlink: "Projects/Final"    
     points: 100     
+    rubricpath: "_pages/Projects/proj-final.md"
   readings:
   - rtitle: "Python Tutorial: More on Lists"
     rlink: "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
@@ -795,6 +802,7 @@ schedule:
     dlink: "./Assignments/Participation/SelfAssessment"
     points: 10
     submission_types: "written"    
+    rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
   - dtitle: "Programming Assignment: Guitar String Synthesis First Draft Due"
     dlink: "Assignments/GuitarStringSynth"
     points: 9
@@ -885,6 +893,7 @@ schedule:
     dlink: "./Assignments/Participation/SelfAssessment"
     points: 10
     submission_types: "written"  
+    rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
 - week: "14"
   date: "1"
   title: "Workshop: Iris Dataset Assignment"  
@@ -948,6 +957,7 @@ schedule:
   - dtitle: "Final Project: Project and Presentation Due"
     dlink: "Projects/Final"    
     points: 100  
+    rubricpath: "_pages/Projects/proj-final.md"
       
 university:
   semester: "Spring"

@@ -116,3 +116,9 @@ System.out.println(y);
 ```
 
 You should have one such entry for each new error that you encounter.
+
+## What to Turn In
+
+1. Add your entries to the Debugging Table page in your class notebook (a page, not a file upload). This is where the table is turned in, and there is no ZIP.
+2. Each new error gets one entry with a short title (such as the error name), the error message as text or a screenshot, what caused it, and how you fixed it.
+3. Do not repeat errors that are already in the table, and do not add unrelated notes to it.

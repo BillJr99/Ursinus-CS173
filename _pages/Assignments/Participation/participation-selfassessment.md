@@ -110,3 +110,9 @@ During each self-assessment, you should evaluate and provide a grade on your per
 The grade you assign should be based on your ability to speak to the considerations above and in your pre-assessment.  The grade you assign will be the grade recorded for these activities unless there is a significant disparity between the assessment and your observed classroom performance.  To do this honestly, and not overly harshly, consider your evaluation from a third-person perspective: how might you evaluate yourself if you observed your activities and behaviors from another's perspective?  Have you contributed to the class in ways that has enhanced someone else's learning experience?  Have you engaged with others in ways that has enhanced your own learning experience?
 
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin
+
+## What to Turn In
+
+1. One written Canvas submission for each check, typed in the text box or uploaded as a single document (PDF or Word) named `selfassessment-<lastname>-first` or `selfassessment-<lastname>-second` (this page does not set a name, so use the pattern `<assignment>-<lastname>`).
+2. Your evaluation of the areas you named in your pre-assessment, the other considerations listed above, and a grade for yourself out of the points given for the check, justified from a third-person perspective.
+3. One page is fine. Submit once for each check. Leave out anything not asked for here.

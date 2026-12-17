@@ -77,3 +77,9 @@ At the pre-assessment stage, you should consider and discuss the ways in which y
 Please refer to the [Self-Assessment](./SelfAssessment) that you will complete later to get a better idea of the reflections you'll be doing.
 
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin
+
+## What to Turn In
+
+1. One written Canvas submission for this assignment, typed in the text box or uploaded as a single document (PDF or Word) named `preassessment-<lastname>` (this page does not set a name, so use the pattern `<assignment>-<lastname>`).
+2. The ways you are most comfortable contributing, at least two areas where you plan to emphasize your contributions, and one area you plan to develop with the professor.
+3. Submit once. Leave out anything not asked for here.

@@ -254,6 +254,13 @@ Write unit tests for each part of this assignment.  You will need more than one 
 
 **Question: What test cases would you write in order to try to do that?**
 
+## What to Turn In
+
+1. One exported NetBeans project ZIP, named `dnamutations-<lastname>.zip` (This page does not set a name, so use the pattern `<assignment>-<lastname>`). Upload it once on the Canvas submission page for this assignment.
+2. Inside the ZIP: the Java file with your insert, remove, complement, reverse and `detectAntisense` functions, and the JUnit test file for Part 5.
+3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
+4. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
+
 ## Finishing Touches and Writeup 
 
 Don't forget to test your program with several different inputs to help verify that things work the way you expect!  Think in terms of trying to break your program; if it's really hard to "trick" your program into getting the wrong answer, you've probably done a good job making your code robust.  

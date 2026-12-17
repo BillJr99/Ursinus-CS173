@@ -139,6 +139,15 @@ When you save the dictionary file to your computer, you can go to NetBeans and c
 
 `File f = new File("words_alpha.txt");`
 
+## What to Turn In
+
+1. One exported NetBeans project ZIP, named `anagrams-<lastname>.zip` (This page does not set a name, so use the pattern `<assignment>-<lastname>`). Upload it once on the Canvas submission page for this lab.
+2. Inside the ZIP: the Java file with your anagram and puzzle functions, and the JUnit test file.
+3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
+4. The dictionary file `words_alpha.txt` is NOT included in the ZIP, because it is large. Your README says where to download it and where to save it in the project folder (your program reads it with `new File("words_alpha.txt")`).
+5. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
+6. If you worked with a buddy, each of you submits your own ZIP, and your README names your buddy. Your submissions must still be substantially your own.
+
 ## Finishing Touches and Writeup 
 
 Don't forget to test your program with several different inputs to help verify that things work the way you expect!  Think in terms of trying to break your program; if it's really hard to "trick" your program into getting the wrong answer, you've probably done a good job making your code robust.  

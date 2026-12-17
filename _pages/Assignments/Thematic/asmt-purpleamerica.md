@@ -438,6 +438,14 @@ You may have noticed that the map of the United States appears somewhat distorte
 ### Extra Credit 4: Improving Accessibility
 One of the challenges associated with producing visualizations is that they may not be universally productive and accessible.  For example, those with visual impairments will not benefit from this visualization.  Choose a color contrast palette with better contrast (cite any sources used when identifying such color palettes), and add a textual represnetation in the middle of each state (or pointing to the state) that indicates the percentage and winner in that state.
 
+## What to Turn In
+
+1. One exported NetBeans project ZIP, named `purpleamerica-<lastname>.zip` (This page does not set a name, so use the pattern `<assignment>-<lastname>`). Upload it once on the Canvas submission page for this assignment.
+2. Inside the ZIP: your Java source files and the data files your program reads, kept in a `data` folder (the county coordinates file and the election results files you use).
+3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
+4. The `algs4.jar` library is NOT included in the ZIP. Your README says where `algs4.jar` must be added to the project. If your data files are very large, say in the README where to download them instead of including them.
+5. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
+
 ## Finishing Touches and Writeup 
 
 Don't forget to test your program with several different inputs to help verify that things work the way you expect!  Think in terms of trying to break your program; if it's really hard to "trick" your program into getting the wrong answer, you've probably done a good job making your code robust.  

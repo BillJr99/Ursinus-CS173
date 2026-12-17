@@ -474,6 +474,14 @@ playFile("HappyBirthday.txt");
 - If you have a String `s` of comma-separated values, then `s.split(",")` will return an array of Strings that are on either side of the commas. For instance, `"11,12,13".split(",")` will return the array `{"11", "12", "13"}`. You will then need to convert each to the correct type. The function `Integer.parseInt(string)` will convert a string to an integer, and the function `Double.parseDouble(string)` will convert a string to a double.
 - Then, from within `playFile`, you can call `getPluckedSound` and pass these three values as parameters to play each note of the song!
 
+## What to Turn In
+
+1. One exported NetBeans project ZIP, named `guitarstring-<lastname>.zip` (This page does not set a name, so use the pattern `<assignment>-<lastname>`). Upload it once on the Canvas submission page for this assignment.
+2. Inside the ZIP: `src/guitarstring/GuitarString.java` with your `getPeriod`, noise and `getPluckedSound` methods, and the rest of the skeleton project as you received it (including the `ArrayUtils` class).
+3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
+4. The `algs4.jar` library is NOT included in the ZIP. Your README says where `algs4.jar` must be added to the project.
+5. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
+
 ## Finishing Touches and Writeup 
 
 Don't forget to test your program with several different inputs to help verify that things work the way you expect!  Think in terms of trying to break your program; if it's really hard to "trick" your program into getting the wrong answer, you've probably done a good job making your code robust.  

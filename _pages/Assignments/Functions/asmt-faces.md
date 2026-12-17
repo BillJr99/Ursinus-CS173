@@ -288,6 +288,14 @@ You can click the mouse in the StdDraw window and obtain the x and y position of
 ### Extra Credit (Additional 10%): Animations
 The StdDraw library supports animations!  This also uses "iteration" which, over and over again, draws on the screen, clears the screen, and then re-draws the screen slightly differently.  Using [this article](https://introcs.cs.princeton.edu/java/stdlib/javadoc/StdDraw.html), search for the code segment that discusses animating graphics "moving in a circle" and try it out in your function!  Inside the loop, you'll call `StdDraw.clear()`, perform all of your drawing instructions, then call `StdDraw.show()` followed by `StdDraw.pause(20)` (or some small number of milliseconds).
 
+## What to Turn In
+
+1. One exported NetBeans project ZIP, named `faces-<lastname>.zip` (This page does not set a name, so use the pattern `<assignment>-<lastname>`). Upload it once on the Canvas submission page for this assignment.
+2. Inside the ZIP: the `.java` file with `drawHappyFace` and `main`.
+3. A `README` that you saved before exporting. It answers every bolded question on this page and describes what you did, how you did it, and how to use your program.
+4. The `algs4.jar` library is NOT included in the ZIP. Your README says where `algs4.jar` must be added to the project.
+5. Leave out: compiled `.class` files, the `build/` and `dist/` folders, IDE and operating system files (such as `nbproject/private` and `.DS_Store`), other projects, and old copies.
+
 ## Finishing Touches and Writeup 
 
 Don't forget to test your program with several different inputs to help verify that things work the way you expect!  Think in terms of trying to break your program; if it's really hard to "trick" your program into getting the wrong answer, you've probably done a good job making your code robust.  

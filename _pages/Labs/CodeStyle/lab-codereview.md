@@ -139,7 +139,7 @@ Sharing your code with others in a [code review](https://en.wikipedia.org/wiki/C
 
 When you're done, write a README for the project you modified that describes the revisions you made from the reports you received.  Also include the reports you wrote for your partners, and the reports that you received from them.  Be sure to save all your files before exporting your revised NetBeans project to ZIP.  In your README, answer any bolded questions presented on this page.  Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.
 
-### What To Submit
+## What to Turn In
 
 In summary, your submission should include:
 
@@ -148,3 +148,5 @@ In summary, your submission should include:
 3. The comments you received from each partner
 4. The revisions you made to your project
 5. Your revised project
+
+Submit these once, as one exported NetBeans project ZIP named `codereview-<lastname>.zip` (this page does not set a name, so use the pattern `<assignment>-<lastname>`) on the Canvas submission page for this lab. The ZIP holds your revised project and a saved `README` with items 1 to 4, and your report for each partner is a separate file named for the partner (such as `review-for-<partner>`). Leave out your partners' projects, compiled `.class` files, the `build/` and `dist/` folders, and IDE and operating system files. Each of you submits your own ZIP.

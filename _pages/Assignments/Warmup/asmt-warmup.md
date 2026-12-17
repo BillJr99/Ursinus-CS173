@@ -10,7 +10,7 @@ info:
   class_notebook: "https://ursinuscollege365-my.sharepoint.com/personal/wmongan_ursinus_edu/Documents/Class%20Notebooks/CS173%20Spring%202022"
   class_notebook_name: "OneNote"
   chatname: "Microsoft Teams"
-  submission: "Submit this assignment in Canvas: your survey answers, your answers to the syllabus questions, and the Syllabus Quiz. There is no need to write up any documentation. You may also message me on Microsoft Teams if you have a question or want to say hello, but that is optional."
+  submission: "Submit this assignment in Canvas: your survey answers, your headshot, your Rust and Python version output, your answers to the syllabus questions, and the Syllabus Quiz, plus your introduction post and a reply on the Introductions forum. There is no need to write up any documentation. You may also message me on Microsoft Teams if you have a question or want to say hello, but that is optional."
   vpn: true
   points: 20
   rubric:
@@ -213,3 +213,14 @@ Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so r
     - b) No. Nothing is accepted then, even with a late penalty or an accommodation
     - c) Yes, if I email the instructor first
     - d) Only during final exams week, not after it
+
+## What to Turn In
+
+Everything goes in one Canvas submission for this assignment. There is no ZIP and no documentation to write.
+
+1. Your answers to the 15 survey questions, typed in the text box or in one attached document named `warmup-<lastname>` (this page does not set a name, so use the pattern `<assignment>-<lastname>`).
+2. Your headshot, attached as an image file such as `headshot.jpg`.
+3. The output of `rustc --version`, `cargo --version` and `python3 --version`, pasted as text, with each command shown above its output.
+4. Your answers to syllabus questions 1 to 10, and a completed Syllabus Quiz (taken in Canvas).
+5. Two posts on Canvas, made outside your submission: your introduction on the Introductions forum, and a reply to a classmate's introduction.
+6. Leave out anything that is not asked for here.
