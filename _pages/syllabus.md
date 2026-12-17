@@ -232,6 +232,15 @@ schedule:
 - week: "0"
   date: "3"
   title: "Course Overview Continued"   
+  link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-setup.md"
+  readings:
+  - rtitle: "Lab 1 Walk-Through: GitHub, ssh, vim, Rust, and Python"
+    rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-setup.md"
+  deliverables:
+  - dtitle: "Lab: Setting Up Your Tools Handed Out"
+    dlink: "Labs/Setup"
+    points: 100
+    rubricpath: "_pages/Labs/Setup/lab-setup.md"
 - week: "1"
   date: "0"
   title: "A Brief History of Computer Science"  
@@ -247,10 +256,6 @@ schedule:
   - dtitle: "Programming Assignment: Warmup Due"    
     dlink: "Assignments/Warmup"  
     points: 20
-  - dtitle: "Programming Assignment: Intro to NetBeans Handed Out"
-    dlink: "Assignments/NetBeans"
-    points: 50
-    rubricpath: "_pages/Assignments/Warmup/asmt-netbeans.md"
 - week: "1"
   date: "2"
   title: "Programming Statements, Expressions, and Operators"
@@ -261,15 +266,6 @@ schedule:
   - rtitle: "Rust By Example: Primitives"
     rlink: "https://doc.rust-lang.org/rust-by-example/primitives.html"
   deliverables:
-  - dtitle: "Exercise: The NetBeans IDE Software Environment"
-    dlink: "Modules/IDE/Module"    
-    points: 3     
-    submission_types: "onpaper"      
-  - dtitle: "Programming Assignment: Intro to NetBeans First Draft Due"
-    dlink: "Assignments/NetBeans"
-    points: 9
-    rubricpath: "_pages/Assignments/Warmup/asmt-netbeans.md"
-    rubricsection: first_draft
 - week: "1"
   date: "3"
   title: "Expressions and Variables"       
@@ -285,10 +281,10 @@ schedule:
   date: "0" 
   title: "Expressions and Variables"      
   deliverables:    
-  - dtitle: "Programming Assignment: Intro to NetBeans Due"
-    dlink: "Assignments/NetBeans"
-    points: 50 
-    rubricpath: "_pages/Assignments/Warmup/asmt-netbeans.md"    
+  - dtitle: "Lab: Setting Up Your Tools Due"
+    dlink: "Labs/Setup"
+    points: 100
+    rubricpath: "_pages/Labs/Setup/lab-setup.md"
 - week: "2"
   date: "1"
   title: "Lab: Kepler's Third Law"

@@ -11,10 +11,6 @@ info:
   class_notebook_name: "OneNote"
   chatname: "Microsoft Teams"
   submission: "Submit this assignment in Canvas: your survey answers, your answers to the syllabus questions, and the Syllabus Quiz. There is no need to write up any documentation. You may also message me on Microsoft Teams if you have a question or want to say hello, but that is optional."
-  testproject:
-    ziplink: "../files/asmt-warmup/HW0-master.zip"
-    zipfilename: "HW0-master.zip"
-    zipdirname: "HW0-master"
   vpn: true
   points: 20
   
@@ -50,21 +46,15 @@ You will not be graded on this, but I want to setup my office hours so that ever
 
 ## Software Environment (5 Pts)
 
-Please follow [the directions on the software page](../NetBeans) to install Netbeans and the CheckStyle plugin on your computer (alternatively, as stated on the software page, you may use Eclipse or IntelliJ). Once you have Netbeans installed, [click here]({{ page.info.testproject.ziplink }}) to download some code that we will use to test it. Save it somewhere on your computer that you know where to find it (the easiest way to do this in most browsers is to right click on the link and select "save as"). It is recommended that you make a folder that you use to place all of your {{ page.info.coursenum }} work in one place. As an example, I will create such a folder on my desktop named `{{ page.info.coursenum }}`, and I will copy the file I just downloaded into it. Next, you will want to _extract_ the contents of the file you just downloaded into the folder. For example, on Windows, I would right click on `{{ page.info.testproject.zipfilename }}` and click extract, and put the following into this dialog that pops up:
+Follow the [Lab 1 walk-through](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-setup.md) to install Rust (Part 6) and check Python (Part 7) on your computer. If your laptop will not cooperate, open a Codespace instead; it has both ready to use. Then, in a terminal, run these three commands:
 
-![]({{ site.baseurl }}/images/asmt-warmup/Extract.png)
+```bash
+rustc --version
+cargo --version
+python3 --version
+```
 
-Note that the default option is to extract to `{{ page.info.coursenum }}/{{ page.info.testproject.zipdirname }}`, but if you do this, it will create a folder within a folder (not the end of the world, but it makes things a little messy).
-
-Next, open Netbeans and go to `File->Open Project` and navigate to the folder you just extracted. Then, open the project `{{ page.info.testproject.zipdirname }}`
-
-![]({{ site.baseurl }}/images/asmt-warmup/OpenProject.png)
-
-Next, expand `Source Packages -> hw0` and double click on `GoodCode.java`. Once you've done this, click the green play button (circled in red in the picture below) to compile and run the code.
-
-![]({{ site.baseurl }}/images/asmt-warmup/GoodCode.png)
-
-Once you click run, the code will run, and it will print a "magic number" inside of a terminal at the botton of the Netbeans window. **Please include the value of the magic number in your Canvas submission (5 pts)**. If you are having any trouble, please post to {{ page.info.chatname }}.
+**Please paste the output of all three commands in your Canvas submission (5 pts)**. If you are having any trouble, please post to {{ page.info.chatname }}.
 
 ## Class Resources
 
