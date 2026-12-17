@@ -135,35 +135,32 @@ instructors:
     location: "Pfahler Hall 101L"       
   
 textbooks:
-- title: "Java for Everyone: Late Objects"
-  authors: "Cay Horstmann"
-  edition: "2nd Edition"
-  isbn: "978-1-118-06331-6"
-  link: https://ursinus.bncollege.com/shop/ursinus/textbook/java-for-everyonelate-objects-600000752036?sectionId=100504758&displayStoreId=42559&sectionList=&booksAddedforSec=&fromTBList=true
-  image: https://bookinfo.mbsdirect.net/TextbookInfo/Covers/1118063317.gif
-  isrequired: true 
-  freelyavailable: false
-- title: "Think Java"
-  authors: "Allen Downey and Chris Mayfield"
-  edition: "1st Edition"
-  isbn: "978-1491929568"
-  link: https://greenteapress.com/wp/think-java/
-  isrequired: false   
-  freelyavailable: https://greenteapress.com/wp/think-java/
-- title: "Runestone CS Awesome"
-  link: https://runestone.academy/ns/books/published/csawesome/index.html
+- title: "The Rust Programming Language"
+  authors: "Steve Klabnik, Carol Nichols, and Chris Krycho"
+  link: https://doc.rust-lang.org/book/
   isrequired: false
-  freelyavailable: https://runestone.academy/ns/books/published/csawesome/index.html
-  
+  freelyavailable: https://doc.rust-lang.org/book/
+- title: "The Python Tutorial"
+  authors: "Python Software Foundation"
+  link: https://docs.python.org/3/tutorial/
+  isrequired: false
+  freelyavailable: https://docs.python.org/3/tutorial/
+- title: "Pro Git"
+  authors: "Scott Chacon and Ben Straub"
+  link: https://git-scm.com/book/en/v2
+  isrequired: false
+  freelyavailable: https://git-scm.com/book/en/v2
+
 objectives:
-- objective: "Identify the appropriate control structures (if statements, for/do/while loops) to use to solve different problems"
+- objective: "Identify the appropriate control structures (if statements, for/while loops) to use to solve different problems"
 - objective: "To choose efficient solutions over brute force solutions" 
 - objective: "Implement algorithms that utilize conditionals and iteration over data structures including Strings and Arrays to solve problems"
 - objective: "Describe and convert the encodings by which data types are stored as numeric values"
 - objective: "Identify and apply data types appropriate to the design of a programming solution to a given problem"
 - objective: "To design and implement appropriate unit tests for a given software system to detect errors in a program"
 - objective: "To appropriately use the debugger to correct an error in a program"
-- objective: "To solve problems using collections of data, including arrays"
+- objective: "To work from the command line: use the terminal, git and GitHub, ssh, and a text editor, and run code in an isolated container"
+- objective: "To solve problems using collections of data, including lists and dictionaries"
 - objective: "To explain that computer data of all types are represented by collections of binary states"
 
 goals:
@@ -219,13 +216,13 @@ letter_grades:
 schedule:
 - week: "0"
   date: "2"
-  title: "Course Overview: What is Computer Science?"
+  title: "Course Overview, the Terminal, and Getting Set Up"
   link: "https://www.billmongan.com/Ursinus-CS173-Overview"
   readings:
-  - rtitle: "NetBeans IDE Software Environment"
-    rlink: "NetBeans"
-  - rtitle: "Installing NetBeans"
-    rlink: "Modules/NetBeans/Module"     
+  - rtitle: "The Rust Book: Getting Started"
+    rlink: "https://doc.rust-lang.org/book/ch01-00-getting-started.html"
+  - rtitle: "GitHub Docs: Hello World"
+    rlink: "https://docs.github.com/en/get-started/start-your-journey/hello-world"
   - rtitle: "Working in the Terminal (LiaScript activity)"
     rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-Exercises/main/Terminal/liascript-terminal.md"
   deliverables:
@@ -244,8 +241,8 @@ schedule:
   title: "Data Types and Variables" 
   link: "Activities/DataTypes"
   readings:
-  - rtitle: "Runestone Ch. 1.3 - Variables and Data Types"
-    rlink: false
+  - rtitle: "The Rust Book: Variables and Mutability"
+    rlink: "https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html"
   deliverables:
   - dtitle: "Programming Assignment: Warmup Due"    
     dlink: "Assignments/Warmup"  
@@ -259,12 +256,10 @@ schedule:
   title: "Programming Statements, Expressions, and Operators"
   link: "Activities/Expressions"
   readings:
-  - rtitle: "Horstmann Ch. 1, 2.1, 2.2"
-    rlink: false  
-  - rtitle: "Beginner's Java Reference Manual"
-    rlink: "https://www.tutorialspoint.com/java/java_quick_guide.htm"
-  - rtitle: "Runestone Ch. 1.4 - Expressions and Assignment Statements"
-    rlink: false
+  - rtitle: "The Rust Book: Data Types"
+    rlink: "https://doc.rust-lang.org/book/ch03-02-data-types.html"
+  - rtitle: "Rust By Example: Primitives"
+    rlink: "https://doc.rust-lang.org/rust-by-example/primitives.html"
   deliverables:
   - dtitle: "Exercise: The NetBeans IDE Software Environment"
     dlink: "Modules/IDE/Module"    
@@ -279,10 +274,8 @@ schedule:
   date: "3"
   title: "Expressions and Variables"       
   readings:
-  - rtitle: "Runestone Ch. 1.5 - Compound Assignment Operators"
-    rlink: false
-  - rtitle: "Variables and Assignment Expressions"
-    rlink: "Modules/Variables/Module"  
+  - rtitle: "The Rust Book: Statements and Expressions"
+    rlink: "https://doc.rust-lang.org/book/ch03-03-how-functions-work.html#statements-and-expressions"
   deliverables:
   - dtitle: "Participation: Participation Pre Assessment Handed Out"
     dlink: "./Assignments/Participation/PreAssessment"
@@ -311,19 +304,20 @@ schedule:
     dlink: "Modules/Problets/Exercise"  
     points: 3   
     submission_types: "noupload"        
+  readings:
+  - rtitle: "Rust std: f64 methods"
+    rlink: "https://doc.rust-lang.org/std/primitive.f64.html"
 - week: "2"
   date: "2"
   title: "Ranges and Quantization of Data Types" 
   link: "Activities/DiscreteRanges"  
   readings:
-  - rtitle: "Horstmann Ch. 2.3, 2.5"
-    rlink: false     
+  - rtitle: "The Rust Book: Integer Overflow"
+    rlink: "https://doc.rust-lang.org/book/ch03-02-data-types.html#integer-overflow"
   - rtitle: "What caused Ghandi's insatiable bloodlust in Civilization"
     rlink: "https://web.archive.org/web/20190614234826/http://www.geek.com/games/why-gandhi-is-always-a-warmongering-jerk-in-civilization-1608515/"
   - rtitle: "Pac-Man Map 256 Glitch"
     rlink: "https://pacman.fandom.com/wiki/Map_256_Glitch"  
-  - rtitle: "Runestone Ch. 1.6 - Casting and Ranges"
-    rlink: false
 - week: "2"
   date: "3"
   title: "Number Systems and Encodings: RGB Color and ASCII Text"      
@@ -348,10 +342,10 @@ schedule:
   date: "1"
   title: "Lab: Debugging"  
   readings:
-  - rtitle: "Debugging with NetBeans"
-    rlink: "NetBeans/Debugging"
-  - rtitle: "Using the NetBeans Debugger"
-    rlink: "Modules/Debugger/Module"
+  - rtitle: "The Rust Book: Error Handling and Reading Compiler Messages"
+    rlink: "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+  - rtitle: "Rust std: the dbg! macro"
+    rlink: "https://doc.rust-lang.org/std/macro.dbg.html"
   deliverables:  
   - dtitle: "Lab: Debugging Handed Out"    
     dlink: "Labs/Debugging"
@@ -375,10 +369,8 @@ schedule:
   title: "Boolean Logic Expressions"
   link: "Activities/Boolean"
   readings:
-  - rtitle: "Horstmann Ch. 3"
-    rlink: false  
-  - rtitle: "Runestone Ch. 3.1 - Boolean Expressions"
-    rlink: false
+  - rtitle: "The Rust Book: Control Flow"
+    rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
   deliverables:
   - dtitle: "Exercise: Expressions Revisited"
     dlink: "Modules/Expressions/Exercise2"    
@@ -389,10 +381,10 @@ schedule:
   title: "Conditionals"   
   link: "Activities/Conditionals"
   readings:
-  - rtitle: "Runestone Ch. 3.2 - if Statements and Control Flow"
-    rlink: false
-  - rtitle: "Runestone Ch. 3.5 - Compound Boolean Expressions"
-    rlink: false
+  - rtitle: "The Rust Book: if Expressions"
+    rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html#if-expressions"
+  - rtitle: "The Rust Book: The match Control Flow Construct"
+    rlink: "https://doc.rust-lang.org/book/ch06-02-match.html"
   deliverables:   
   - dtitle: "Exercise: Boolean Expressions"
     dlink: "Modules/Boolean/Exercise"
@@ -415,16 +407,14 @@ schedule:
     points: 3   
     submission_types: "onpaper"
   readings:
-  - rtitle: "Reading User Input"
-    rlink: "https://www.w3schools.com/java/java_user_input.asp"    
+  - rtitle: "The Rust Book: Programming a Guessing Game (reading input)"
+    rlink: "https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html"
 - week: "4"
   date: "2"
   title: "Conditionals"  
   readings:
-  - rtitle: "Runestone Ch. 3.3 and 3.4 - if-else Statements and else-if statements"
-    rlink: false
-  - rtitle: "Runestone Ch. 3.6 - DeMorgan's Laws"
-    rlink: false
+  - rtitle: "De Morgan's Laws"
+    rlink: "https://en.wikipedia.org/wiki/De_Morgan%27s_laws"
   deliverables:
   - dtitle: "Exercise: Problets - Expressions - Logical"
     dlink: "Modules/Problets/Exercise"  
@@ -439,12 +429,10 @@ schedule:
   title: "Functions"
   link: "Activities/Functions"
   readings:
-  - rtitle: "Horstmann Ch. 5 (except 5.9)"
-    rlink: false  
-  - rtitle: "Runestone Ch. 2.3 - Calling Functions without Parameters"
-    rlink: false
-  - rtitle: "Adding Libraries to NetBeans Projects"
-    rlink: "Modules/Library/Module"
+  - rtitle: "The Rust Book: Functions"
+    rlink: "https://doc.rust-lang.org/book/ch03-03-how-functions-work.html"
+  - rtitle: "The Rust Book: Packages and Crates"
+    rlink: "https://doc.rust-lang.org/book/ch07-01-packages-and-crates.html"
   deliverables:
   - dtitle: "Programming Assignment: MIDI Audio Handed Out"
     dlink: "Assignments/MIDI" 
@@ -458,8 +446,8 @@ schedule:
   date: "0"
   title: "Functions"
   readings:
-  - rtitle: "Runestone Ch. 2.4 - Calling Functions with Parameters"
-    rlink: false
+  - rtitle: "The Rust Book: Function Parameters"
+    rlink: "https://doc.rust-lang.org/book/ch03-03-how-functions-work.html#parameters"
   deliverables:
   - dtitle: "Exercise: Writing and Calling Functions"
     dlink: "Modules/Functions/Module"  
@@ -494,17 +482,15 @@ schedule:
   date: "2"
   title: "Functions"    
   readings:
-  - rtitle: "Runestone Ch. 2.5 - Calling Functions that Return Values"
-    rlink: false
+  - rtitle: "The Rust Book: Functions with Return Values"
+    rlink: "https://doc.rust-lang.org/book/ch03-03-how-functions-work.html#functions-with-return-values"
 - week: "5"
   date: "3"
   title: "Testing" 
   link: "Activities/Testing"    
   readings:
-  - rtitle: "Testing with the NetBeans IDE"
-    rlink: "NetBeans/JUnit"  
-  - rtitle: "Unit Testing Review"
-    rlink: "Modules/Testing/Module"
+  - rtitle: "The Rust Book: How to Write Tests"
+    rlink: "https://doc.rust-lang.org/book/ch11-01-how-to-write-tests.html"
   deliverables:
   - dtitle: "Exercise: Problets - Function - Function behavior"
     dlink: "Modules/Problets/Exercise"  
@@ -515,12 +501,8 @@ schedule:
   title: "Strings"
   link: "Activities/Strings"  
   readings:
-  - rtitle: "Horstmann Ch. 2.5"
-    rlink: false
-  - rtitle: "Runestone Ch. 2.6 - Strings"
-    rlink: false
-  - rtitle: "Strings Review"
-    rlink: "Modules/Strings/Module"  
+  - rtitle: "The Rust Book: Storing UTF-8 Encoded Text with Strings"
+    rlink: "https://doc.rust-lang.org/book/ch08-02-strings.html"
   deliverables:
   - dtitle: "Lab: Averaging Functions Due"    
     dlink: "Labs/AverageFunction"  
@@ -550,8 +532,8 @@ schedule:
   date: "2"
   title: "Strings"
   readings:
-  - rtitle: "Runestone Ch. 2.7 - String Methods"
-    rlink: false
+  - rtitle: "Rust std: str methods"
+    rlink: "https://doc.rust-lang.org/std/primitive.str.html"
   deliverables:
   - dtitle: "Quiz: Conditionals"
     dlink: false
@@ -583,8 +565,8 @@ schedule:
   title: "Iteration"  
   link: "Activities/Iteration/While"  
   readings:
-  - rtitle: "Runestone Ch. 4.3 - Loops with Strings"
-    rlink: false
+  - rtitle: "The Rust Book: Repetition with Loops"
+    rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
   deliverables:
   - dtitle: "Programming Assignment: Mini Crypto Handed Out"
     dlink: "Assignments/MiniCrypto"      
@@ -620,10 +602,8 @@ schedule:
   title: "Iteration with the for Loop"
   link: "Activities/Iteration/For"
   readings:
-  - rtitle: "Horstmann Ch. 4"
-    rlink: false  
-  - rtitle: "Horstmann Ch. 4.2 - for Loops"
-    rlink: false
+  - rtitle: "The Rust Book: Looping Through a Collection with for"
+    rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html#looping-through-a-collection-with-for"
   deliverables:
   - dtitle: "Exercise: Problets - Loops - for loop tracing"
     dlink: "Modules/Problets/Exercise"  
@@ -634,10 +614,8 @@ schedule:
   title: "Iteration, Randomness, and the while loop" 
   link: "Activities/Iteration/While" 
   readings:
-  - rtitle: "Horstmann Ch. 6.3-6.6"
-    rlink: false   
-  - rtitle: "Runestone Ch. 4.1 - while Loops"
-    rlink: false
+  - rtitle: "The Rust Book: Conditional Loops with while"
+    rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html#conditional-loops-with-while"
   deliverables:
   - dtitle: "Exercise: Problets - Loops - while loop tracing"
     dlink: "Modules/Problets/Exercise"  
@@ -666,7 +644,7 @@ schedule:
     submission_types: "onpaper"     
 - week: "9"
   date: "2"
-  title: "Iteration with the do loop"  
+  title: "Iteration with the loop Keyword"
   link: "Activities/Iteration/Do"
   deliverables:
   - dtitle: "Exercise: Problets - Loops - do-while loop tracing"
@@ -683,10 +661,12 @@ schedule:
     submission_types: "onpaper"     
 - week: "10"
   date: "0"
-  title: "Coding Style and the Code Review"
+  title: "From Rust to Python: Coding Style and the Code Review"
   readings:
-  - rtitle: "Style Guide"
-    rlink: "Style-Guide"      
+  - rtitle: "PEP 8: Style Guide for Python Code"
+    rlink: "https://peps.python.org/pep-0008/"
+  - rtitle: "Python Tutorial: An Informal Introduction"
+    rlink: "https://docs.python.org/3/tutorial/introduction.html"
   deliverables:
   - dtitle: "Exercise: Problets - Loops - Advanced loops"
     dlink: "Modules/Problets/Exercise"  
@@ -706,11 +686,11 @@ schedule:
     rubricpath: "_pages/Assignments/Strings/asmt-dnamutations.md" 
 - week: "10"
   date: "1"    
-  title: "Iteration and String Manipulation Workshop"
+  title: "Python Strings and Iteration Workshop"
   link: "Activities/Iteration/Strings/Workshop"
   readings:
-    - rtitle: "String Manipulation Sample Free Response Question"
-      rlink: "https://runestone.academy/runestone/books/published/csawesome/Unit4-Iteration/FRQstringScrambleA.html"      
+  - rtitle: "Python Tutorial: Strings"
+    rlink: "https://docs.python.org/3/tutorial/introduction.html#text"
   deliverables: 
   - dtitle: "Lab: Computing Pi with Monte Carlo Simulation Due"
     dlink: "Labs/MonteCarloPi"  
@@ -718,7 +698,7 @@ schedule:
     rubricpath: "_pages/Labs/Iteration/lab-montecarlopi.md"     
 - week: "10"
   date: "2"
-  title: "Iteration over Strings"
+  title: "Iteration over Strings in Python"
   link: "Activities/Iteration/Strings"    
   deliverables:
   - dtitle: "Exercise: Strings Revisited"
@@ -735,11 +715,11 @@ schedule:
   title: "File I/O"
   link: "Activities/FileIO"  
   readings:
-  - rtitle: "Horstmann Ch. 7"
-    rlink: false    
+  - rtitle: "Python Tutorial: Reading and Writing Files"
+    rlink: "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files"
 - week: "11"
   date: "0"
-  title: "Arrays"
+  title: "Lists"
   link: "Activities/Arrays"  
   deliverables:
   - dtitle: "Exercise: Epplets - Loops - for loop puzzles"
@@ -755,6 +735,9 @@ schedule:
     rlink: false 
   - rtitle: "Runestone Ch. 6.1 - Creating and Accessing Arrays"
     rlink: false
+  readings:
+  - rtitle: "Python Tutorial: Lists"
+    rlink: "https://docs.python.org/3/tutorial/introduction.html#lists"
 - week: "11"
   date: "1"
   title: "Lab: Words with Classmates"
@@ -765,7 +748,7 @@ schedule:
     rubricpath: "_pages/Labs/Strings/lab-words.md"   
 - week: "11"
   date: "2"
-  title: "Arrays"    
+  title: "Lists"
   deliverables:
   - dtitle: "Exercise: Epplets - Loops - while loop puzzles"
     dlink: "Modules/Problets/Exercise"  
@@ -775,17 +758,15 @@ schedule:
     dlink: "Projects/Final"    
     points: 100     
   readings:
-  - rtitle: "Runestone Ch. 6.2 - Traversing Arrays"
-    rlink: false
+  - rtitle: "Python Tutorial: More on Lists"
+    rlink: "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
 - week: "11"
   date: "3"
-  title: "The ArrayList and Generic/Template Data Structures"
+  title: "Dictionaries (Maps)"
   link: "Activities/ArrayList"
   readings:
-  - rtitle: "Horstmann Ch. 6.8"
-    rlink: false  
-  - rtitle: "Runestone Ch. 7.1 through 7.2 - ArrayList Objects, Iteration, and Loops"
-    rlink: false
+  - rtitle: "Python Tutorial: Dictionaries"
+    rlink: "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
   deliverables: 
   - dtitle: "Programming Assignment: DNA Mutations Due"
     dlink: "Assignments/DNAMutations" 
@@ -801,7 +782,7 @@ schedule:
     submission_types: "onpaper"    
 - week: "12"
   date: "0"
-  title: "The ArrayList and Generic/Template Data Structures"
+  title: "Dictionaries (Maps)"
   deliverables:
   - dtitle: "Exercise: Problets - Array"
     dlink: "Modules/Problets/Exercise"  
@@ -820,26 +801,24 @@ schedule:
   date: "1"
   title: "Lab: Words with Classmates Continued"
   readings:
-  - rtitle: "Horstmann Ch. 6.3"
-    rlink: false    
+  - rtitle: "Python Tutorial: Looping Techniques"
+    rlink: "https://docs.python.org/3/tutorial/datastructures.html#looping-techniques"
 - week: "12"
   date: "2"  
-  title: "2D Arrays"
+  title: "Nested Lists and Grids"
   link: "Activities/2DArrays"  
   readings:
-  - rtitle: "Horstmann Ch. 6.7"
-    rlink: false
-  - rtitle: "Runestone Ch. 8.1 - 2D Arrays"
-    rlink: false 
+  - rtitle: "Python Tutorial: Nested List Comprehensions"
+    rlink: "https://docs.python.org/3/tutorial/datastructures.html#nested-list-comprehensions"
 - week: "12"
   date: "3"
-  title: "2D Arrays"  
+  title: "Nested Lists and Grids"
   readings:
-  - rtitle: "Runestone Ch. 4.4 through 4.5 - Nested Loops and Loop Analysis"
-    rlink: false
+  - rtitle: "Python Tutorial: for Statements"
+    rlink: "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
 - week: "13"
   date: "0"
-  title: "Arrays Workshop"
+  title: "Lists Workshop"
   link: "Activities/Arrays/Workshop"        
   deliverables:
   - dtitle: "Exercise: Epplets - Loops - do-while loop puzzles"
@@ -868,7 +847,7 @@ schedule:
     submission_types: "onpaper"        
 - week: "13"
   date: "2"
-  title: "Arrays Workshop"  
+  title: "Lists Workshop"
   deliverables:
   - dtitle: "Exercise: ArrayLists"
     dlink: "Modules/ArrayLists/Module"    
@@ -885,7 +864,7 @@ schedule:
     rubricsection: first_draft
 - week: "13"
   date: "3" 
-  title: "Arrays Workshop"  
+  title: "Lists Workshop"
   deliverables:   
   - dtitle: "Exercise: Four-in-a-Row"
     dlink: "Modules/FourInARow/Exercise"  
@@ -896,10 +875,8 @@ schedule:
   title: "Algorithms: Searching"
   link: "Activities/Searching"   
   readings:
-  - rtitle: "Horstmann Ch. 6.3.3, 6.3.5, and 6.3.10"
-    rlink: false
-  - rtitle: "Searching Module"
-    rlink: "Modules/Search/Module" 
+  - rtitle: "Python std: bisect"
+    rlink: "https://docs.python.org/3/library/bisect.html"
   deliverables:
   - dtitle: "Participation: Participation Self Assessment Second Check Due"
     dlink: "./Assignments/Participation/SelfAssessment"
@@ -919,17 +896,13 @@ schedule:
     rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"     
 - week: "14"
   date: "2"
-  title: "Classes and Object Data Types" 
+  title: "Records and Data Types: The Road to CS174"
   link: "Activities/Classes"    
   readings:
-  - rtitle: "Horstmann Ch. 8"
-    rlink: false  
-  - rtitle: "Runestone Ch. 5.1 - Anatomy of a Java Class"
-    rlink: false
-  - rtitle: "Runestone Ch. 2.8 - Wrapper Classes"
-    rlink: false
-  - rtitle: "Runestone Ch. 5.2, 5.4, 5.5, and 5.7 - Constructors, Accessors, Mutators, and Static Methods and Variables"
-    rlink: false
+  - rtitle: "Python Tutorial: Classes"
+    rlink: "https://docs.python.org/3/tutorial/classes.html"
+  - rtitle: "Python std: dataclasses"
+    rlink: "https://docs.python.org/3/library/dataclasses.html"
   deliverables:
     - dtitle: "Exercise: Insertion Sort"
       dlink: "Modules/InsertionSort/Module"  
@@ -945,21 +918,17 @@ schedule:
   title: "Algorithms: Sorting"
   link: "Activities/Sorting"
   readings:
-  - rtitle: "Horstmann Ch. 9.6.3"
-    rlink: false  
-  - rtitle: "Sorting Module"
-    rlink: "Modules/Sorting/Module"    
+  - rtitle: "Python HOWTO: Sorting"
+    rlink: "https://docs.python.org/3/howto/sorting.html"
   - rtitle: "Interactive Demo of Insertion Sort"
     rlink: "https://web.archive.org/web/20191118190346/https://mhyfritz.com/blog/2014/09/22/interactive-insertion-sort/"    
-  - rtitle: "Runestone Ch. 7.5 and 7.6 - Search Algorithms and Sorting Algorithms"
-    rlink: false 
 - week: "15"
   date: "0"
   title: "Algorithms: Recursion" 
   link: "Activities/Recursion"
   readings:
-  - rtitle: "Runestone Ch. 10.1 - Recursion"
-    rlink: false
+  - rtitle: "Python Tutorial: Defining Functions"
+    rlink: "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
   deliverables:
   - dtitle: "Exercise: Recursion"
     dlink: "Modules/Recursion/Module"
@@ -1053,12 +1022,20 @@ university:
 ---
 
 ## Overview
-Computer science is the study of how machines interact with data and the way in which machines can be used to solve problems. It is a mathematical discipline, but one which is often much more "hands on" than most fields of math. One important aspect of computer science is computer programming, or the process of writing code, or instructions for a computer to execute in a language a computer can understand. With programming languages, we can tell the computer how to automate calculations that are tedious and slow for humans to do by hand, and how to translate algorithms (recipes to solve problems) into code. In this course, we will learn one such language called Java, and we will use this language to explore an interdisciplinary array of computer science problems, including but not limited to:
+Computer science is the study of how machines interact with data and the way in which machines can be used to solve problems. It is a mathematical discipline, but one which is often much more "hands on" than most fields of math. One important aspect of computer science is computer programming, or the process of writing code, or instructions for a computer to execute in a language a computer can understand. With programming languages, we can tell the computer how to automate calculations that are tedious and slow for humans to do by hand, and how to translate algorithms (recipes to solve problems) into code. In this course, we will learn two such languages, Rust and then Python, and we will use them to explore an interdisciplinary array of computer science problems, including but not limited to:
 
 - How to encrypt data and hide information.
 - How to make computer generated art and music.
 - How to efficiently store and manipulate records.
 - How to make simple video games.
+
+### Languages and the Road to CS174
+
+The first two thirds of the course use Rust. Rust makes you say what kind of data you have and what happens to it, and its compiler explains your mistakes clearly, which makes it a good first language for learning how programs really work. Starting around week 10, we move to Python, where the same ideas (types, functions, loops, strings) take less typing, and we use it for lists, dictionaries, files, searching, sorting, and recursion. Seeing one idea in two languages is part of the point: you learn the idea, not the syntax.
+
+Throughout the course you will work the way professional programmers do: in a terminal, with `git` and GitHub, over `ssh` on a remote machine or a cloud workspace, in a text editor such as `vim`, and, for testing, inside a throwaway container. The first lab walks you through setting all of this up.
+
+CS173 is the first course in a sequence. Its sequel, CS174, is taught in Java and C++ and focuses on object-oriented programming, so CS173 leaves classes, inheritance, and interfaces for that course and introduces only simple records near the end.
 
 The course will gradually build up skills by providing "skeleton code" or other scaffolding that students fill in to do more complicated tasks, but by the end of the course, students will be able to write programs from scratch with multiple interlocking components.
 
