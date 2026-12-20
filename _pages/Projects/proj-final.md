@@ -55,7 +55,7 @@ info:
       progressing: Commits from everyone, with unclear messages
       proficient: Every member has several meaningful commits, with clear messages, and the history shows the work
     - weight: 10
-      description: Presentation
+      description: "Presentation. If you present virtually, your overall project grade cannot exceed a B. If you do not present, it cannot exceed a C."
       preemerging: No presentation
       beginning: One member speaks
       progressing: Everyone speaks, but the demo fails
