@@ -443,7 +443,7 @@ schedule:
   link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-testing.md"
   readings:
   - rtitle: "The Rust Book: How to Write Tests"
-    rlink: "https://doc.rust-lang.org/book/ch11-01-how-to-write-tests.html"
+    rlink: "https://doc.rust-lang.org/book/ch11-01-writing-tests.html"
 - week: "6"
   date: "0"
   title: "Strings"
