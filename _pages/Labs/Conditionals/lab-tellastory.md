@@ -136,6 +136,7 @@ fn main() {
 }
 ```
 
+{:start="3"}
 3. **Finish the regions (blanks).** Fill in the missing branches. Region 4 is "Academy Award and Broadway only", regions 5 to 7 are one set only, and region 8 is the outside of all three:
 
 ```rust
@@ -153,6 +154,8 @@ fn main() {
 ```
 
    Because the checks run from the top, `else if in_marvel_movie` is only reached when the two-set checks above it failed. Explain in your README why order matters here.
+
+{:start="4"}
 4. **Test every region.** Change the three booleans to reach each region in turn, and note in your README which values reach which region.
 
 ### Part 2: An Interactive Story (goal only)
