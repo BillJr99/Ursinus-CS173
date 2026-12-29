@@ -185,4 +185,4 @@ The rubric counts each function, your melody, whether the file plays, your tests
 - [ ] No sample code is pasted more than once; repeated code is a function.
 - [ ] `git status` is clean, and `target/` is not committed.
 
-[^1]: Note numbers and frequencies: [https://www.inspiredacoustics.com/en/MIDI_note_numbers_and_center_frequencies](https://www.inspiredacoustics.com/en/MIDI_note_numbers_and_center_frequencies). The WAV file layout: [http://soundfile.sapp.org/doc/WaveFormat/](http://soundfile.sapp.org/doc/WaveFormat/).
+[^1]: Note numbers and frequencies: [https://www.inspiredacoustics.com/en/MIDI_note_numbers_and_center_frequencies](https://www.inspiredacoustics.com/en/MIDI_note_numbers_and_center_frequencies). The WAV file layout: [https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.html](https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.html).
