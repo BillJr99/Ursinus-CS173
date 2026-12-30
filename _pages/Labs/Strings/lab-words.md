@@ -107,7 +107,7 @@ tags:
 
 ## Purpose
 
-In this lab, you will manipulate strings by building a game we will call "Words with Classmates", based on the [Wordle](https://web.archive.org/web/20220610050539/https://www.powerlanguage.co.uk/wordle/) game. You will read a file, loop over the characters of two strings, and test what you write.
+In this lab, you will manipulate strings by building a game we will call "Words with Classmates", based on the [Wordle](https://en.wikipedia.org/wiki/Wordle) game. You will read a file, loop over the characters of two strings, and test what you write.
 
 Read the [Python Strings walk-through](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-strings.md) and the [File I/O walk-through](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-python-files.md) first. This lab gives less help as it goes: Step 1 is given in full, Step 2 gives a signature and an example, and Step 3 gives goals.
 
