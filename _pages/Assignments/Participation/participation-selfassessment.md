@@ -5,6 +5,10 @@ title: "CS173: Intro to Computer Science - Participation Self Assessment"
 
 
 info:
+  purpose: "Review examples of your contributions to evaluate your participation."
+  goals:
+    - Support your assessment with specific examples from class.
+    - Identify a change you could make in a future discussion.
   coursenum: CS173
   points: 10
   rubric:

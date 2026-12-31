@@ -13,7 +13,7 @@ info:
   - section: "B"
   course_title: "Intro to Computer Science"
   credit_hours: "4 Semester Hours"
-  course_homepage: "https://www.billmongan.com/Ursinus-CS173-Spring2022/"
+  course_homepage: "https://www.billmongan.com/Ursinus-CS173/"
   class_notebook: https://ursinuscollege365-my.sharepoint.com/personal/wmongan_ursinus_edu/Documents/Class%20Notebooks/CS173%20Spring%202022
   ical: files/CS173.ics
   course_prerequisites: "No prior programming experience is assumed! People from all backgrounds with all levels of experience are welcome. As long as you have a laptop running Windows, Mac OS, or most variants of Linux, that was manufactured within the past 10 years, you will be able to do all of the assignments and participate in class."
@@ -291,14 +291,13 @@ schedule:
   readings: 
   - rtitle: "Runestone Ch. 2.9 - Using the Math Class"
     rlink: false
+  - rtitle: "Rust std: f64 methods"
+    rlink: "https://doc.rust-lang.org/std/primitive.f64.html"
   deliverables:
   - dtitle: "Lab: Kepler's Third Law Handed Out"    
     dlink: "Labs/Kepler"
     points: 100
     rubricpath: "_pages/Labs/Arithmetic/lab-kepler.md" 
-  readings:
-  - rtitle: "Rust std: f64 methods"
-    rlink: "https://doc.rust-lang.org/std/primitive.f64.html"
 - week: "2"
   date: "2"
   title: "Ranges and Quantization of Data Types" 
@@ -387,7 +386,6 @@ schedule:
   - dtitle: "Quiz: Variables and Data Types"
     dlink: false
     points: 40   
-    qtizippath: "_pages/Quizzes/qti_datatypes.zip"  
 - week: "4"
   date: "3"
   title: "Functions"
@@ -482,7 +480,6 @@ schedule:
   - dtitle: "Quiz: Conditionals"
     dlink: false
     points: 40    
-    qtizippath: "_pages/Quizzes/qti_conditionals.zip"  
   - dtitle: "Programming Assignment: Drawing Faces First Draft Due"
     dlink: "Assignments/Faces"
     points: 9
@@ -541,7 +538,6 @@ schedule:
   - dtitle: "Quiz: Functions and Testing"
     dlink: false
     points: 40    
-    qtizippath: "_pages/Quizzes/qti_functionsandtesting.zip"  
 - week: "8"
   date: "3"
   title: "Iteration with the for Loop"
@@ -598,7 +594,6 @@ schedule:
   - dtitle: "Quiz: Strings"
     dlink: false
     points: 40    
-    qtizippath: "_pages/Quizzes/qti_strings.zip"   
   - dtitle: "Programming Assignment: DNA Mutations Handed Out"
     dlink: "Assignments/DNAMutations"  
     points: 100    
@@ -644,13 +639,11 @@ schedule:
   - dtitle: "Quiz: Iteration"
     dlink: false
     points: 40
-    qtizippath: "_pages/Quizzes/qti_iteration.zip"     
   readings:  
   - rtitle: "Horstmann Ch. 6.1"
     rlink: false 
   - rtitle: "Runestone Ch. 6.1 - Creating and Accessing Arrays"
     rlink: false
-  readings:
   - rtitle: "Python Tutorial: Lists"
     rlink: "https://docs.python.org/3/tutorial/introduction.html#lists"
 - week: "11"

@@ -5,6 +5,7 @@ title: "CS173: Intro to Computer Science - Ethics in Algorithms"
 
 
 info:
+  purpose: "Use a computing case study to examine the responsibilities of software professionals."
   coursenum: CS173
   points: 100
   goals:
