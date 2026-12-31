@@ -55,12 +55,18 @@ info:
       beginning: Returns a fixed character
       progressing: Chooses by brightness, with an off-by-one at an end
       proficient: char_for maps 0.0 to the darkest character and 1.0 to the lightest, with the character list as a named constant
-    - weight: 15
+    - weight: 10
       description: block_average
       preemerging: No function
       beginning: Averages a block that is always full size
       progressing: Averages most blocks, but fails at the right or bottom edge
       proficient: block_average averages any block, stops at the edges, and divides by the number of pixels actually used
+    - weight: 5
+      description: Use of First Draft Feedback
+      preemerging: The final draft leaves the issues raised in the feedback unchanged
+      beginning: You started a revision, but the main issue remains
+      progressing: You addressed the main issue, but some feedback still applies
+      proficient: Your revisions address the feedback on your first draft
     - weight: 15
       description: to_ascii Loops
       preemerging: No loops over blocks
