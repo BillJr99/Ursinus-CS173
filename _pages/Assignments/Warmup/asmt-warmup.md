@@ -5,6 +5,10 @@ title: "CS173: Intro to Computer Science - Warmup"
 
 
 info:
+  purpose: "Check that you can use the course resources and know how to ask for help."
+  goals:
+    - Find the resources you need for the first week.
+    - Use the syllabus to explain when work is due and how late work affects your grade.
   coursenum: CS173
   officehourspoll: "https://doodle.com/poll/kff5n5g5ca5tc6qm?utm_source=poll&utm_medium=link"
   class_notebook: "https://ursinuscollege365-my.sharepoint.com/personal/wmongan_ursinus_edu/Documents/Class%20Notebooks/CS173%20Spring%202022"

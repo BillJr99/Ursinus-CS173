@@ -5,6 +5,10 @@ title: "CS173: Intro to Computer Science - Participation Pre Assessment"
 
 
 info:
+  purpose: "Describe how you like to contribute so we can plan ways for you to participate."
+  goals:
+    - Identify a way you already contribute to discussions.
+    - Choose one participation skill to practice this semester.
   coursenum: CS173
   points: 10
   rubric:

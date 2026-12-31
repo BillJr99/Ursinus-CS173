@@ -5,6 +5,10 @@ title: "CS173: Intro to Computer Science - Debugging Table"
 
 
 info:
+  purpose: "Build a reference you can use when a programming error recurs."
+  goals:
+    - Describe the symptoms of each error you encounter.
+    - Explain how you identified and corrected the error.
   coursenum: CS173
   points: 10
   contract:

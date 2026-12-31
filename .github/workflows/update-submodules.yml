@@ -24,7 +24,7 @@ jobs:
 
     steps:
       - name: Checkout parent repository (no submodules)
-        uses: actions/checkout@v4
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           submodules: false
           fetch-depth: 0
@@ -136,7 +136,7 @@ jobs:
 
       - name: Commit updated submodule pointers if changed
         id: autocommit
-        uses: stefanzweifel/git-auto-commit-action@v5.0.1
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
         with:
           file_pattern: ${{ steps.submodule_paths.outputs.paths }}
           commit_message: "chore: hard reset submodule pointers to remote HEAD [skip ci]"
