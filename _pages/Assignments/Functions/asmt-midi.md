@@ -27,12 +27,18 @@ info:
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
   rubric:
-    - weight: 10
+    - weight: 5
       description: midi_to_frequency
       preemerging: The function does not exist
       beginning: The function exists but returns wrong values
       progressing: The function is right for A4 (440 Hz) but wrong for other notes
       proficient: midi_to_frequency(69) is 440 and midi_to_frequency(60) is about 261.63, and it has a test
+    - weight: 5
+      description: Use of First Draft Feedback
+      preemerging: The final draft leaves the issues raised in the feedback unchanged
+      beginning: You started a revision, but the main issue remains
+      progressing: You addressed the main issue, but some feedback still applies
+      proficient: Your revisions address the feedback on your first draft
     - weight: 10
       description: beats_to_seconds
       preemerging: The function does not exist

@@ -55,12 +55,18 @@ info:
       beginning: Wrong number of values
       progressing: Right number, with some outside -0.5 to 0.5
       proficient: random_samples(count, rng) returns count values from -0.5 to 0.5, drawn from the generator passed in
-    - weight: 15
+    - weight: 10
       description: Ring Buffer
       preemerging: No buffer
       beginning: A list is used, and the front removal is wrong
       progressing: A deque is used, with the first and next samples mixed up
       proficient: A deque starts as the random samples; each step removes the front sample and appends the new one at the back
+    - weight: 5
+      description: Use of First Draft Feedback
+      preemerging: The final draft leaves the issues raised in the feedback unchanged
+      beginning: You started a revision, but the main issue remains
+      progressing: You addressed the main issue, but some feedback still applies
+      proficient: Your revisions address the feedback on your first draft
     - weight: 15
       description: Karplus-Strong Update
       preemerging: No update

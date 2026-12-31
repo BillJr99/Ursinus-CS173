@@ -56,12 +56,18 @@ info:
       beginning: The file is read but not split
       progressing: Records are made, but blank lines crash it
       proficient: Reads the headerless CSV with the csv module, skips blank lines, converts numbers with float, and returns a list of Flower
-    - weight: 15
+    - weight: 10
       description: centroids
       preemerging: No function
       beginning: One species only
       progressing: All species, with a wrong average
       proficient: Returns a dictionary from each species to the list of its four average measurements, for any number of species
+    - weight: 5
+      description: Use of First Draft Feedback
+      preemerging: The final draft leaves the issues raised in the feedback unchanged
+      beginning: You started a revision, but the main issue remains
+      progressing: You addressed the main issue, but some feedback still applies
+      proficient: Your revisions address the feedback on your first draft
     - weight: 10
       description: distance
       preemerging: No function

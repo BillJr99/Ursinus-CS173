@@ -43,12 +43,18 @@ info:
         two: "Some of your required names are right, but your other names are unclear or inconsistent."
         three: "Your required names (the functions written so far) are right, and your other names are meaningful and follow one consistent convention."
   rubric:
-    - weight: 10
+    - weight: 5
       description: percent_difference
       preemerging: The function does not exist
       beginning: It runs for equal-length strings only
       progressing: It handles lengths, with a division by zero for empty strings
       proficient: Differences are counted position by position, the extra length counts as differences, the result is a fraction of the longer string, and two empty strings give 0.0
+    - weight: 5
+      description: Use of First Draft Feedback
+      preemerging: The final draft leaves the issues raised in the feedback unchanged
+      beginning: You started a revision, but the main issue remains
+      progressing: You addressed the main issue, but some feedback still applies
+      proficient: Your revisions address the feedback on your first draft
     - weight: 10
       description: insert
       preemerging: The function does not exist

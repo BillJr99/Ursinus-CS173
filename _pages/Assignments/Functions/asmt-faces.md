@@ -43,12 +43,18 @@ info:
         two: "Some of your required names are right, but your other names are unclear or inconsistent."
         three: "Required names are right, and your other names are meaningful and follow one consistent convention."
   rubric:
-    - weight: 10
+    - weight: 5
       description: circle Function
       preemerging: No function exists
       beginning: The function exists but is not used by face
       progressing: The function returns an SVG circle, with one parameter ignored
       proficient: circle(cx, cy, r, red, green, blue) returns an SVG circle string with the color from the three numbers, and a test checks its output
+    - weight: 5
+      description: Use of First Draft Feedback
+      preemerging: The final draft leaves the issues raised in the feedback unchanged
+      beginning: You started a revision, but the main issue remains
+      progressing: You addressed the main issue, but some feedback still applies
+      proficient: Your revisions address the feedback on your first draft
     - weight: 10
       description: "face Function: Parameters"
       preemerging: Face has no parameters

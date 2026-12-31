@@ -61,12 +61,18 @@ info:
       beginning: Only one key is shown
       progressing: Both are shown, but the roles of E, D, and C are unclear
       proficient: The public key (E, C) and the private key (D, C) are printed with labels, and the README says which can be shared
-    - weight: 10
+    - weight: 5
       description: Encrypting a Message
       preemerging: No encryption
       beginning: Single numbers are encrypted
       progressing: A string is encrypted, but a loop bug drops characters
       proficient: A loop encrypts every character of a string with a partner's (E, C) and returns or prints one number per character
+    - weight: 5
+      description: Use of First Draft Feedback
+      preemerging: The final draft leaves the issues raised in the feedback unchanged
+      beginning: You started a revision, but the main issue remains
+      progressing: You addressed the main issue, but some feedback still applies
+      proficient: Your revisions address the feedback on your first draft
     - weight: 10
       description: Decrypting a Message
       preemerging: No decryption
