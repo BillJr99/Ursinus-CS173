@@ -94,6 +94,8 @@ thread 'main' panicked at run.rs:4:20:
 index out of bounds: the len is 3 but the index is 5
 ```
 
+(The file names in these messages are examples; in your `types` project, Rust points at `src/main.rs`.)
+
 This one compiles, because the compiler cannot know the value of `position` in general, and fails when it runs. Python would find even the first mistake only when it reached that line. Finding errors early is why many large programs use compiled languages, and it is why the Rust compiler's messages are worth reading closely.
 
 Which kind of error stops the program from being built at all?

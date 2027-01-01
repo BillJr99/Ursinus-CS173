@@ -86,7 +86,7 @@ fn main() {
 
 ```
 2 seats left
-thread 'main' (2) panicked at src/main.rs:3:5:
+thread 'main' (2) panicked at src/main.rs:2:5:
 attempt to subtract with overflow
 ```
 
