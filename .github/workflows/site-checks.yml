@@ -110,6 +110,6 @@ jobs:
           fi
           echo "No Jekyll warnings in this site's own pages."
 
-      # Static accessibility check of the built site; --warn-only until the course pages pass.
+      # Static accessibility check of the built site. Strict: course pages pass clean.
       - name: Check accessibility of the built site
-        run: python3 code/course/a11y_check.py --site _site --warn-only
+        run: python3 code/course/a11y_check.py --site _site
