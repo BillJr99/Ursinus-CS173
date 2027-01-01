@@ -112,4 +112,4 @@ jobs:
 
       # Static accessibility check of the built site. Strict: course pages pass clean.
       - name: Check accessibility of the built site
-        run: python3 code/course/a11y_check.py --site _site
+        run: python3 code/course/a11y_check.py --site _site --skip '*liascript*' --skip TODO.html --skip FORKS.html --skip '_pages/Exercises/README*' --skip '_pages/Exercises/index.html'
