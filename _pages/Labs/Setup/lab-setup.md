@@ -35,7 +35,7 @@ info:
       beginning: notes.txt exists but was clearly not written in vim
       progressing: notes.txt exists and the README describes saving and quitting
       proficient: notes.txt was written in vim and the README answers the vim question with the modes explained
-    - weight: 10
+    - weight: 15
       description: Understanding (README Questions)
       preemerging: The README does not answer the questions
       beginning: One or two questions are answered, with no reason given
