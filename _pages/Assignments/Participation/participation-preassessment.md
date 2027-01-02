@@ -12,42 +12,42 @@ info:
   coursenum: CS173
   points: 10
   rubric:
-    - weight: 15
+    - weight: 16
       description: "Ways you are most comfortable contributing"
       preemerging: "The ways you contribute are not described"
       beginning: "One way is named with no example"
       progressing: "Two or more ways are described with a general example"
       proficient: "Specific ways you are comfortable contributing (such as message boards, chat, answering questions or discussion) are described with an example of each"
-    - weight: 20
+    - weight: 21
       description: "At least two areas where you plan to emphasize your contributions"
       preemerging: "No areas are named"
       beginning: "One area is named, or two are named with no plan"
       progressing: "Two areas are named, but one has no concrete plan for how you will contribute"
       proficient: "Two or more areas are named, and each says what you will do in class to emphasize it"
-    - weight: 20
+    - weight: 21
       description: "One area to develop with the professor"
       preemerging: "No area to develop is named"
       beginning: "An area is named but not how you want to grow in it or how the professor can help"
       progressing: "An area is named with how you want to grow, but with no next step to take with the professor"
       proficient: "One area is named, with why it matters to you, how you want to grow, and what you will do with the professor"
-    - weight: 10
+    - weight: 11
       description: "Thoughtful, honest reflection"
       preemerging: "Responses are one-line and generic"
       beginning: "Responses are brief and mostly general"
       progressing: "Responses are specific in most places"
       proficient: "Responses are specific, honest and personal, so the professor can plan activities around your strengths and growth"
-    - weight: 12
+    - weight: 13
       description: "Completeness of response"
       preemerging: "Most of the prompt is unanswered"
       beginning: "About half of the prompt is answered"
       progressing: "All parts are answered, with one thin"
       proficient: "Every part of the prompt is answered; no grade or self-assessment is included, as the page says none is needed"
-    - weight: 10
+    - weight: 5
       description: "Submitted on time"
-      preemerging: "Submitted more than 5 days late, or not submitted"
-      beginning: "Submitted 3 to 5 days late"
-      progressing: "Submitted 1 to 2 days late"
-      proficient: "Submitted by the due date (late work loses 10% per day, closes after 10 days, and nothing is accepted in finals week)"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Submission logistics"
       preemerging: "You submitted in the wrong place, or your file does not open"

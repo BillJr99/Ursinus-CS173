@@ -28,9 +28,9 @@ info:
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
       - description: "Submitted on time"
-        one: "Not submitted by the first-draft due date."
-        two: "Submitted late, after the due date but before the final deadline."
-        three: "Submitted by the first-draft due date."
+        one: "Submitted two or more days late, or not at all."
+        two: "Submitted up to one day late."
+        three: "Submitted on or before the due date and time."
       - description: "Documentation"
         one: "No comments and no README or notes."
         two: "Some comments or a short README, but not both, or they do not say how to run it."
@@ -93,11 +93,11 @@ info:
       progressing: Tests on the real file only
       proficient: Tests for each function using a small CSV made in the test (including a blank line), and one on the real data
     - weight: 5
-      description: Submitted On Time
-      preemerging: The work was submitted after the deliverable closed
-      beginning: The work was submitted more than a few days late
-      progressing: The work was submitted late, within the grace period
-      proficient: The work was pushed and submitted by the due date, with the commit time before the deadline
+      description: Submitted on time
+      preemerging: Not submitted before it closes, 10 days after the due date.
+      beginning: Submitted two or more days late, before it closes. The 10% per day late penalty also applies.
+      progressing: Submitted up to one day late. The 10% late penalty also applies.
+      proficient: Submitted on or before the due date and time.
     - weight: 5
       description: "Submission Logistics: All Files Included"
       preemerging: Several required files are missing, so the work cannot be run or graded

@@ -12,19 +12,19 @@ info:
   coursenum: CS173
   points: 10
   rubric:
-    - weight: 16
+    - weight: 17
       description: "Evaluation of the areas from your pre-assessment"
       preemerging: "The pre-assessment areas are not mentioned"
       beginning: "Areas are mentioned but not evaluated"
       progressing: "The areas are evaluated, with little evidence"
       proficient: "Each area from your pre-assessment is evaluated with concrete examples of what you did"
-    - weight: 8
+    - weight: 9
       description: "Completing work on time and showing up regularly"
       preemerging: "Not addressed"
       beginning: "Mentioned in one line with no evidence"
       progressing: "Addressed with general evidence, such as how often you attended"
       proficient: "Addressed with specific evidence about deadlines met or missed and attendance"
-    - weight: 8
+    - weight: 9
       description: "Quality of participation and written work"
       preemerging: "Not addressed"
       beginning: "Participation is listed with no discussion of quality"
@@ -36,7 +36,7 @@ info:
       beginning: "Mentioned in general terms"
       progressing: "Discussed with a general example"
       proficient: "Describes how deeply you engaged with the readings and discussions, with a specific example"
-    - weight: 8
+    - weight: 9
       description: "Your role in classmates' learning"
       preemerging: "Not addressed"
       beginning: "Mentioned with no example"
@@ -60,18 +60,18 @@ info:
       beginning: "A feeling is stated with no reason"
       progressing: "A reason is given for your satisfaction or lack of it"
       proficient: "A reason is given for how happy you are with your performance and effort, and what you would change"
-    - weight: 10
+    - weight: 11
       description: "A grade, justified from a third-person perspective"
       preemerging: "No grade is given"
       beginning: "A grade is given with no justification"
       progressing: "A grade is given with reasons that do not match the evidence"
       proficient: "A grade out of the points available is stated and justified from a fair, third-person view that matches the evidence"
-    - weight: 10
+    - weight: 5
       description: "Submitted on time"
-      preemerging: "Submitted more than 5 days late, or not submitted"
-      beginning: "Submitted 3 to 5 days late"
-      progressing: "Submitted 1 to 2 days late"
-      proficient: "Submitted by the due date (late work loses 10% per day, closes after 10 days, and nothing is accepted in finals week)"
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 6
       description: "Submission logistics"
       preemerging: "You submitted in the wrong place, or your file does not open"

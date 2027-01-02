@@ -55,11 +55,11 @@ info:
       progressing: Several sizes, no conclusion
       proficient: Passes for 10, 100, and 1,000 items are in the README with a sentence about how they grow
     - weight: 5
-      description: Submitted On Time
-      preemerging: The work was submitted after the deliverable closed
-      beginning: The work was submitted more than a few days late
-      progressing: The work was submitted late, within the grace period
-      proficient: The work was pushed and submitted by the due date, with the commit time before the deadline
+      description: Submitted on time
+      preemerging: Not submitted before it closes, 10 days after the due date.
+      beginning: Submitted two or more days late, before it closes. The 10% per day late penalty also applies.
+      progressing: Submitted up to one day late. The 10% late penalty also applies.
+      proficient: Submitted on or before the due date and time.
     - weight: 5
       description: "Submission Logistics: All Files Included"
       preemerging: Several required files are missing, so the work cannot be run or graded
