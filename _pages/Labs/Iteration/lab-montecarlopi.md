@@ -118,7 +118,7 @@ If you throw points at random into the square, some land inside the circle and a
 
 <span>\\(\frac{A_{circle}}{A_{square}} = \frac{\pi \times 0.5^{2}}{1^{2}} = \frac{\pi}{4}\\)</span>
 
-So <span>\\(\pi \approx 4 \times \frac{\text{points inside the circle}}{\text{total points}}\\)</span>. For example, if 785 of 1000 points land inside the circle, the estimate is <span>\\(4 \\times 785 / 1000 = 3.14\\)</span>. A point `(x, y)` is inside the circle if its distance from the center `(0.5, 0.5)` is at most `0.5`: <span>\\(\sqrt{(x - 0.5)^2 + (y - 0.5)^2} \le 0.5\\)</span>.
+So <span>\\(\pi \approx 4 \times \frac{\text{points inside the circle}}{\text{total points}}\\)</span>. For example, if 785 of 1000 points land inside the circle, the estimate is <span>\\(4 \times 785 / 1000 = 3.14\\)</span>. A point `(x, y)` is inside the circle if its distance from the center `(0.5, 0.5)` is at most `0.5`: <span>\\(\sqrt{(x - 0.5)^2 + (y - 0.5)^2} \le 0.5\\)</span>.
 
 ## What to Do
 
