@@ -189,7 +189,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc09140f
 DTSTAMP:20220208T000000Z
 DTSTART;VALUE=DATE:20220208
-SUMMARY:CS173 Intro to Computer Science: Lab: Debugging Handed Out
+SUMMARY:CS173 Intro to Computer Science: Lab: Debugging a Program Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -207,7 +207,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc091411
 DTSTAMP:20220214T000000Z
 DTSTART;VALUE=DATE:20220214
-SUMMARY:CS173 Intro to Computer Science: Lab: Debugging Due
+SUMMARY:CS173 Intro to Computer Science: Lab: Debugging a Program Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -216,7 +216,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc091412
 DTSTAMP:20220215T000000Z
 DTSTART;VALUE=DATE:20220215
-SUMMARY:CS173 Intro to Computer Science: Lab: Story Telling with Conditionals Handed Out
+SUMMARY:CS173 Intro to Computer Science: Lab: Tell a Story with Conditionals Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -243,7 +243,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc091415
 DTSTAMP:20220221T000000Z
 DTSTART;VALUE=DATE:20220221
-SUMMARY:CS173 Intro to Computer Science: Lab: Story Telling with Conditionals Due
+SUMMARY:CS173 Intro to Computer Science: Lab: Tell a Story with Conditionals Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -351,7 +351,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc091421
 DTSTAMP:20220314T000000Z
 DTSTART;VALUE=DATE:20220314
-SUMMARY:CS173 Intro to Computer Science: Programming Assignment: Mini Crypto Handed Out
+SUMMARY:CS173 Intro to Computer Science: Programming Assignment: Public-Key Cryptography Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -414,7 +414,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc091428
 DTSTAMP:20220321T000000Z
 DTSTART;VALUE=DATE:20220321
-SUMMARY:CS173 Intro to Computer Science: Programming Assignment: Mini Crypto First Draft Due
+SUMMARY:CS173 Intro to Computer Science: Programming Assignment: Public-Key Cryptography First Draft Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -423,7 +423,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc091429
 DTSTAMP:20220322T000000Z
 DTSTART;VALUE=DATE:20220322
-SUMMARY:CS173 Intro to Computer Science: Lab: Computing Pi with Monte Carlo Simulation Handed Out
+SUMMARY:CS173 Intro to Computer Science: Lab: Estimating Pi with Monte Carlo Simulation Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -432,7 +432,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc09142a
 DTSTAMP:20220328T000000Z
 DTSTART;VALUE=DATE:20220328
-SUMMARY:CS173 Intro to Computer Science: Programming Assignment: Mini Crypto Due
+SUMMARY:CS173 Intro to Computer Science: Programming Assignment: Public-Key Cryptography Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -459,7 +459,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc09142d
 DTSTAMP:20220329T000000Z
 DTSTART;VALUE=DATE:20220329
-SUMMARY:CS173 Intro to Computer Science: Lab: Computing Pi with Monte Carlo Simulation Due
+SUMMARY:CS173 Intro to Computer Science: Lab: Estimating Pi with Monte Carlo Simulation Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -639,7 +639,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc091441
 DTSTAMP:20220426T000000Z
 DTSTART;VALUE=DATE:20220426
-SUMMARY:CS173 Intro to Computer Science: Programming Assignment: Iris Dataset Handed Out
+SUMMARY:CS173 Intro to Computer Science: Programming Assignment: The Iris Dataset Handed Out
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -675,7 +675,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc091445
 DTSTAMP:20220427T000000Z
 DTSTART;VALUE=DATE:20220427
-SUMMARY:CS173 Intro to Computer Science: Programming Assignment: Iris Dataset First Draft Due
+SUMMARY:CS173 Intro to Computer Science: Programming Assignment: The Iris Dataset First Draft Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
@@ -693,7 +693,7 @@ BEGIN:VEVENT
 UID:00000000-0000-0000-0000-0192cc091447
 DTSTAMP:20220503T000000Z
 DTSTART;VALUE=DATE:20220503
-SUMMARY:CS173 Intro to Computer Science: Programming Assignment: Iris Dataset Due
+SUMMARY:CS173 Intro to Computer Science: Programming Assignment: The Iris Dataset Due
 LOCATION:
 DESCRIPTION:
 PRIORITY:3
