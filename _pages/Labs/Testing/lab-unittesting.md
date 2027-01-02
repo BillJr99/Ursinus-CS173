@@ -111,10 +111,12 @@ Read the [Testing walk-through](https://www.billmongan.com/LiaScript/?https://ra
 
 ## What to Do
 
+Run every `cargo` command in the course container from [Lab 2](Containers): from the `unit_testing_sample` folder use `../run cargo test`.
+
 Download the [starter project](../files/lab-unittesting/UnitTestingSampleRust.zip), unzip it, and put the `unit_testing_sample` folder in your `cs173-labs` repository. It contains `src/lib.rs`, which holds four functions. Read the comment above each function carefully to understand what it is supposed to do. **Each function has a bug.** You may find some by reading the code, but it is often easier to write a test that exposes a case where the function gives the wrong answer. Then fix the function, and watch your test turn green. Run your tests from inside the project folder with:
 
 ```bash
-cargo test
+../run cargo test
 ```
 
 This lab gives you less help as it goes: the first function is walked through in full, the second has blanks, and the last two are yours.

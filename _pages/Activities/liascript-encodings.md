@@ -22,7 +22,7 @@ A fully worked example, with one number and one word checked by hand and then in
 - Describe a color as red, green, and blue values, and write it in hexadecimal.
 - Count how many colors a given number of bits can represent.
 
-> Every program on this page was compiled and run in a fresh Rust container before it was published. Type each one yourself.
+> Every program on this page was compiled and run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published. Type each one yourself.
 
 # Part 1: Number Systems
 

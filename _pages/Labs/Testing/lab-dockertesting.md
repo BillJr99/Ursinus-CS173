@@ -6,10 +6,10 @@ title: "CS173: Intro to Computer Science - Testing in a Container"
 info:
   coursenum: CS173
   points: 100
-  purpose: "To run your tests inside a throwaway container, so that the result does not depend on whose laptop runs them."
+  purpose: "To run your tests inside the course container, and to write a Dockerfile that builds and runs them."
   goals:
     - To explain what a container is and why a test result should not depend on one machine
-    - To run cargo test and pytest inside an ephemeral Docker container
+    - To run cargo test and pytest inside the course container
     - To write a small Dockerfile that builds and runs a project's tests
   rubric:
     - weight: 5
@@ -99,6 +99,8 @@ info:
   readings:
     - rtitle: "Testing in Rust with cargo test (LiaScript)"
       rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-testing.md"
+    - rtitle: "Lab 2: Running Your Projects in a Container"
+      rlink: "Labs/Containers"
     - rtitle: "Docker: Get Started"
       rlink: "https://docs.docker.com/get-started/"
 
@@ -110,60 +112,54 @@ tags:
 
 ## Purpose
 
-"It works on my machine" is the most expensive sentence in software. A test that passes for you and fails for someone else is not telling you much, and the usual cause is a difference between the two machines: a different version of a compiler, a leftover file, a setting you forgot you changed. A *container* fixes this. It is a small, clean Linux system that starts from a known recipe, runs your program, and is thrown away when it finishes. In this lab, you will run your unit tests inside one.
+"It works on my machine" is the most expensive sentence in software. A test that passes for you and fails for someone else is not telling you much, and the usual cause is a difference between the two machines: a different version of a compiler, a leftover file, a setting you forgot you changed. A *container* fixes this. It is a small, clean Linux system that starts from a known recipe, runs your program, and is thrown away when it finishes.
 
-You will need the `unit_testing_sample` project from the [Unit Testing lab](UnitTesting), with its tests, in your `cs173-labs` repository. This lab gives you less help as it goes: Parts 1 to 3 give you every command, Part 4 gives you a file with blanks, and Part 5 gives you only the goal.
+[Lab 2](Containers) installed Docker and built the course image `cs173`. This lab uses that image to run your tests, and adds the parts Lab 2 did not cover: exit codes, writing a `Dockerfile`, `.dockerignore`, sharing a folder against copying it, and `pytest`.
+
+You will need the `unit_testing_sample` project from the [Unit Testing lab](UnitTesting), with its tests, in your `cs173-labs` repository.
 
 ## What to Do
 
-### Part 1: Check That Docker Works (given in full)
+### Part 1: Docker Works (reminder)
 
-Install Docker if you do not have it: Docker Desktop on macOS or Windows, or `sudo apt install docker.io` on Ubuntu (then log out and back in). A Codespace usually has it ready. Then run:
+Lab 2 already installed Docker and ran `hello-world`. If you skipped it, do [Lab 2](Containers) first. Then run:
 
 ```bash
 docker --version
 docker run --rm hello-world
 ```
 
-The second command downloads a tiny image the first time, starts a container from it, prints a greeting, and removes the container. **The `--rm` flag is the important part: it deletes the container when it exits, so nothing piles up.**
+**What you should see:** a version line, then `Hello from Docker!`. Paste both in your README.
 
-### Part 2: See the Isolation (given in full)
+### Part 2: Isolation (reminder)
 
-A container has its own file system. Prove it. This command makes a file inside a container, and lists it there:
+Lab 2 wrote a file into the shared folder and installed a package into the container, then showed that the file survived and the package did not. Run the same demo again if you need to, then **in your README, explain what a container can and cannot change on your computer.**
 
-```bash
-docker run --rm rust:1-bookworm sh -c 'echo hi > /scratch.txt; ls /scratch.txt'
-```
+### Part 3: Run Your Tests in the Container (reminder)
 
-It prints `/scratch.txt`. Now look for that file on your own computer:
+Go to the folder that holds your `unit_testing_sample` project (the one with `Cargo.toml`), and run the tests in the course container:
 
 ```bash
-ls /scratch.txt
+../run cargo test
 ```
 
-It says that there is no such file. The container, and everything it wrote, is gone. **In your README, explain what this tells you about what a container can and cannot change on your computer.**
-
-### Part 3: Run Your Tests in a Container (given in full)
-
-Go to the folder that holds your `unit_testing_sample` project (the one with `Cargo.toml`), and run:
+The `run` script from Lab 2 shares the current folder at `/work` and starts there, so the command is the same as:
 
 ```bash
-docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD":/work -w /work rust:1-bookworm cargo test
+docker run --rm -v "$PWD":/work -w /work cs173 cargo test
 ```
 
-Read it one piece at a time:
+Read the flags one more time:
 
 | Piece | What it does |
 |-|-|
 | `docker run --rm` | Start a container, and delete it when it ends. |
-| `--user "$(id -u):$(id -g)"` | Run as you, so files the container writes belong to you and not to the administrator. (On macOS and Windows with Docker Desktop you can leave this out.) |
-| `-e HOME=/tmp` | Give the container a home folder it can write to. |
 | `-v "$PWD":/work` | Share your current folder with the container as `/work`. This is the one thing the container can see of your computer. |
 | `-w /work` | Start in that folder. |
-| `rust:1-bookworm` | The image: a Linux system with Rust already installed. |
+| `cs173` | The course image: a Linux system with Rust, Python, pytest, rustfmt, clippy, gdb and vim. |
 | `cargo test` | The command to run inside. |
 
-The first run downloads the image, and the later ones start in a moment. Check the result with `echo $?`. A `0` means the tests passed. Anything else means that something failed, which is how a computer, rather than a person, reads the answer. **In your README, give the command that you ran, and explain why the exit code matters.**
+The first run starts in a moment. Check the result with `echo $?`. A `0` means the tests passed. Anything else means that something failed, which is how a computer, rather than a person, reads the answer. **In your README, give the command that you ran, and explain why the exit code matters.**
 
 Now break something on purpose: change one expected value in a test, run the command again, and look at `echo $?`. Put the test back.
 
@@ -178,7 +174,7 @@ COPY . .
 CMD ["cargo", "______"]
 ```
 
-- `FROM` names the image to start from (the one you used above).
+- `FROM` names the image to start from. Use `cs173`, the course image from Lab 2.
 - `WORKDIR` is the folder inside the container where we work.
 - `COPY . .` copies your project into the container. This time we copy it in, instead of sharing the folder.
 - `CMD` is the command that runs when the container starts.
@@ -195,15 +191,20 @@ echo $?
 
 ### Part 5: Do It for Python (goal only)
 
-Your goal: test a small Python function inside a throwaway container.
+Your goal: test a small Python function inside the course container.
 
 1. Make a folder `py_tests` in your repository.
 2. Write `fizz_buzz.py` with the function `fizz_buzz(n)` from the Unit Testing lab, in Python. It returns `"FizzBuzz"`, `"Fizz"`, `"Buzz"`, or the number as text.
 3. Write `test_fizz_buzz.py` with tests (functions whose names start with `test_`, using plain `assert`) for a normal number, a multiple of 3, a multiple of 5, and `15`.
-4. Run the tests in a `python:3.12-slim` container, without installing anything on your computer. The pytest tool is not part of the image, so install it inside the container before you run it.
+4. Run the tests in the `cs173` container. The image already has `pytest`, so you do not install anything:
+
+```bash
+../run python3 -m pytest -q
+```
+
 5. Break one test on purpose and record the exit code.
 
-Hints: the shape of the command is the same as in Part 3, with a different image. To run two commands in one container, give it a shell: `sh -c "first command; second command"`. The command that installs pytest is `pip install -q pytest`, and the command that runs it is `python -m pytest -q`. Write down the full command that works, in your README.
+Write down the full command that works, in your README.
 
 ## What to Turn In
 

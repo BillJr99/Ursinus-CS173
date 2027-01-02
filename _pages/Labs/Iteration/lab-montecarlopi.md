@@ -122,7 +122,9 @@ So <span>\\(\pi \approx 4 \times \frac{\text{points inside the circle}}{\text{to
 
 ## What to Do
 
-In your `cs173-labs` repository, make `cargo new montecarlo` inside a folder `iteration`.
+Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `../run cargo run`.
+
+In your `cs173-labs` repository, make `../run cargo new montecarlo` inside a folder `iteration`.
 
 ### Step 1: Add a library (given in full)
 

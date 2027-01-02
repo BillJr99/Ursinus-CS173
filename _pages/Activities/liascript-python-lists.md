@@ -21,7 +21,7 @@ Python's list is its everyday collection: a changeable, ordered row of values of
 - Make and use a dictionary, and count with one.
 - Search a list, and sort it with `sorted` and a `key`.
 
-> Every Python program on this page was run in a fresh Python container before it was published.
+> Every Python program on this page was run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published.
 
 # Part 1: Lists
 

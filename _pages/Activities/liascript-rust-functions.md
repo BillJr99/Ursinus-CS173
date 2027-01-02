@@ -21,7 +21,7 @@ A *function* is a named piece of code that you can run whenever you like, with d
 - Document a function with a `///` comment.
 - Break a program into functions that each do one thing.
 
-> Every program on this page was compiled and run in a fresh Rust container before it was published.
+> Every program on this page was compiled and run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published.
 
 # Part 1: Calling and Defining Functions
 

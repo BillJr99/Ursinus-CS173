@@ -113,6 +113,9 @@ Read the [Python Strings walk-through](https://www.billmongan.com/LiaScript/?htt
 
 ## What to Do
 
+Run every `python3`, `pytest`, `ruff`, and `pip` command in the course container from [Lab 2](Containers), with the `run` script: from a project folder, `../run python3 ...`.
+
+
 In your `cs173-labs` repository, make a folder `strings/words`, with `words.py` and `test_words.py`. Download the [dictionary file](https://raw.githubusercontent.com/dwyl/english-words/master/words_alpha.txt) into the folder. Because it is large, add it to `.gitignore`, and say in your README where to download it.
 
 ### Step 1: Choose a secret word (given in full)

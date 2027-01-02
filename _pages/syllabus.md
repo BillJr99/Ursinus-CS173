@@ -228,18 +228,17 @@ schedule:
     dlink: "Assignments/Warmup"
     points: 20
     rubricpath: "_pages/Assignments/Warmup/asmt-warmup.md"
+  - dtitle: "Lab: Setting Up Your Tools Handed Out"
+    dlink: "Labs/Setup"
+    points: 100
+    rubricpath: "_pages/Labs/Setup/lab-setup.md"
 - week: "0"
   date: "3"
   title: "Course Overview Continued"   
   link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-setup.md"
   readings:
-  - rtitle: "Lab 1 Walk-Through: GitHub, ssh, vim, Rust, and Python"
+  - rtitle: "Lab 1 Walk-Through: GitHub, ssh, and vim"
     rlink: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-setup.md"
-  deliverables:
-  - dtitle: "Lab: Setting Up Your Tools Handed Out"
-    dlink: "Labs/Setup"
-    points: 100
-    rubricpath: "_pages/Labs/Setup/lab-setup.md"
 - week: "1"
   date: "0"
   title: "A Brief History of Computer Science"  
@@ -265,6 +264,15 @@ schedule:
     rlink: "https://doc.rust-lang.org/book/ch03-02-data-types.html"
   - rtitle: "Rust By Example: Primitives"
     rlink: "https://doc.rust-lang.org/rust-by-example/primitives.html"
+  deliverables:
+  - dtitle: "Lab: Setting Up Your Tools Due"
+    dlink: "Labs/Setup"
+    points: 100
+    rubricpath: "_pages/Labs/Setup/lab-setup.md"
+  - dtitle: "Lab: Running Your Projects in a Container Handed Out"
+    dlink: "Labs/Containers"
+    points: 100
+    rubricpath: "_pages/Labs/Setup/lab-containers.md"
 - week: "1"
   date: "3"
   title: "Expressions and Variables"       
@@ -280,11 +288,6 @@ schedule:
 - week: "2"
   date: "0" 
   title: "Expressions and Variables"      
-  deliverables:    
-  - dtitle: "Lab: Setting Up Your Tools Due"
-    dlink: "Labs/Setup"
-    points: 100
-    rubricpath: "_pages/Labs/Setup/lab-setup.md"
 - week: "2"
   date: "1"
   title: "Lab: Kepler's Third Law"
@@ -293,11 +296,6 @@ schedule:
     rlink: false
   - rtitle: "Rust std: f64 methods"
     rlink: "https://doc.rust-lang.org/std/primitive.f64.html"
-  deliverables:
-  - dtitle: "Lab: Kepler's Third Law Handed Out"    
-    dlink: "Labs/Kepler"
-    points: 100
-    rubricpath: "_pages/Labs/Arithmetic/lab-kepler.md" 
 - week: "2"
   date: "2"
   title: "Ranges and Quantization of Data Types" 
@@ -309,6 +307,15 @@ schedule:
     rlink: "https://web.archive.org/web/20190614234826/http://www.geek.com/games/why-gandhi-is-always-a-warmongering-jerk-in-civilization-1608515/"
   - rtitle: "Pac-Man Map 256 Glitch"
     rlink: "https://pacman.fandom.com/wiki/Map_256_Glitch"  
+  deliverables:
+  - dtitle: "Lab: Running Your Projects in a Container Due"
+    dlink: "Labs/Containers"
+    points: 100
+    rubricpath: "_pages/Labs/Setup/lab-containers.md"
+  - dtitle: "Lab: Kepler's Third Law Handed Out"    
+    dlink: "Labs/Kepler"
+    points: 100
+    rubricpath: "_pages/Labs/Arithmetic/lab-kepler.md" 
 - week: "2"
   date: "3"
   title: "Number Systems and Encodings: RGB Color and ASCII Text"      
@@ -316,11 +323,6 @@ schedule:
 - week: "3"
   date: "0"
   title: "Number Systems and Encodings: RGB Color and ASCII Text" 
-  deliverables:
-  - dtitle: "Lab: Kepler's Third Law Due"    
-    dlink: "Labs/Kepler"    
-    points: 100  
-    rubricpath: "_pages/Labs/Arithmetic/lab-kepler.md"  
 - week: "3"
   date: "1"
   title: "Lab: Debugging"  
@@ -329,7 +331,11 @@ schedule:
     rlink: "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
   - rtitle: "Rust std: the dbg! macro"
     rlink: "https://doc.rust-lang.org/std/macro.dbg.html"
-  deliverables:  
+  deliverables:
+  - dtitle: "Lab: Kepler's Third Law Due"
+    dlink: "Labs/Kepler"
+    points: 100
+    rubricpath: "_pages/Labs/Arithmetic/lab-kepler.md"
   - dtitle: "Lab: Debugging a Program Handed Out"    
     dlink: "Labs/Debugging"
     points: 100 
@@ -937,13 +943,13 @@ Computer science is the study of how machines interact with data and the way in 
 
 ## Ways to Learn and to Show What You Know
 
-Each week pairs an in-class activity deck, such as [the terminal walk-through](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-setup.md), with a hands-on [lab](Labs/Setup); readings including [The Rust Programming Language](https://doc.rust-lang.org/book/) and [The Python Tutorial](https://docs.python.org/3/tutorial/) cover the same ideas in book form. Labs fade their help so you can start from a worked example or from a goal, and many close with a self-check drawn from their rubric. When you want a person, [office hours](https://app.cal.com/billmongan/10min) and the [computer science tutoring center](https://web.archive.org/web/20220517164212/https://ursinus.edu/offices/institute-for-student-success/tutoring-services/computer-science-group-tutoring/) are there, and the [final project](Projects/Final) lets you choose a topic and a role.
+Each week pairs an in-class activity deck, such as [the terminal walk-through](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-setup.md), with a hands-on lab such as [Lab 1](Labs/Setup) or [Lab 2](Labs/Containers); readings including [The Rust Programming Language](https://doc.rust-lang.org/book/) and [The Python Tutorial](https://docs.python.org/3/tutorial/) cover the same ideas in book form. Labs fade their help so you can start from a worked example or from a goal, and many close with a self-check drawn from their rubric. When you want a person, [office hours](https://app.cal.com/billmongan/10min) and the [computer science tutoring center](https://web.archive.org/web/20220517164212/https://ursinus.edu/offices/institute-for-student-success/tutoring-services/computer-science-group-tutoring/) are there, and the [final project](Projects/Final) lets you choose a topic and a role.
 
 ### Languages and the Road to CS174
 
 The first two thirds of the course use Rust. Rust makes you say what kind of data you have and what happens to it, and its compiler explains your mistakes clearly, which makes it a good first language for learning how programs really work. Starting around week 10, we move to Python, where the same ideas (types, functions, loops, strings) take less typing, and we use it for lists, dictionaries, files, searching, sorting, and recursion. Seeing one idea in two languages is part of the point: you learn the idea, not the syntax.
 
-Throughout the course you will work the way professional programmers do: in a terminal, with `git` and GitHub, over `ssh` on a remote machine or a cloud workspace, in a text editor such as `vim`, and, for testing, inside a throwaway container. The first lab walks you through setting all of this up.
+Throughout the course you will work the way professional programmers do: in a terminal, with `git` and GitHub, over `ssh` on a remote machine or a cloud workspace, in a text editor such as `vim`, and, for running code and testing, inside a throwaway container. [Lab 1](Labs/Setup) walks you through the repository and the terminal, and [Lab 2](Labs/Containers) builds the course container that every later lab uses.
 
 CS173 is the first course in a sequence. Its sequel, CS174, is taught in Java and C++ and focuses on object-oriented programming, so CS173 leaves classes, inheritance, and interfaces for that course and introduces only simple records near the end.
 

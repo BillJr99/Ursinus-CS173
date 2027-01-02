@@ -116,6 +116,9 @@ The [grading table of our syllabus](../#grading) gives a weight to each part of 
 
 ## What to Do
 
+Run every `python3`, `pytest`, `ruff`, and `pip` command in the course container from [Lab 2](Containers), with the `run` script: from a project folder, `../run python3 ...`.
+
+
 In your `cs173-labs` repository, make `arrays/grades` with `grades.py` and `test_grades.py`.
 
 ### Step 1: The equal average (given in full)

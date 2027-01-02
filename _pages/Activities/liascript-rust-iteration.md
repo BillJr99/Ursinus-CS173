@@ -22,7 +22,7 @@ Computers are good at doing the same thing many times without getting bored. A *
 - Nest one loop inside another.
 - Generate pseudo-random numbers, and use them in a simulation.
 
-> Every program on this page was compiled and run in a fresh Rust container before it was published.
+> Every program on this page was compiled and run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published.
 
 # Part 1: while
 

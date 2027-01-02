@@ -20,7 +20,7 @@ A computer stores a number in a fixed number of bits, so there is a biggest numb
 - Explain integer overflow, and choose how to handle it.
 - Explain why decimal numbers are only approximately stored.
 
-> Every program on this page was compiled and run in a fresh Rust container before it was published.
+> Every program on this page was compiled and run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published.
 
 # Part 1: Ranges Come from Bits
 

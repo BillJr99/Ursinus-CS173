@@ -10,21 +10,20 @@ link:   https://cdn.jsdelivr.net/gh/BillJr99/Ursinus-Boilerplate-Assets@main/css
 
 -->
 
-# Lab 1 Walk-Through: GitHub, ssh, vim, Rust, and Python
+# Lab 1 Walk-Through: GitHub, ssh, and vim
 
-By the end of this lab you will have a GitHub account, a repository you can push to without typing a password, a text editor you can get out of, and a Rust and a Python program that you ran yourself. These are the tools you will use every week for the rest of the course, so it is worth going slowly here.
+By the end of this lab you will have a GitHub account, a repository you can push to without typing a password, and a text editor you can get out of. These are the tools you will use every week for the rest of the course, so it is worth going slowly here. Rust and Python come next, in [Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers), inside one course container.
 
 **What you will be able to do**
 
 - Make a GitHub repository and put work in it with `git`.
 - Make an ssh key and use it to talk to GitHub.
 - Open, edit, save, and quit a file in `vim`.
-- Install Rust and Python and run a first program in each.
 - Turn in work by pushing a commit.
 
 **How to follow along.** Open a terminal beside this page and type every command yourself. On macOS or Linux, use the Terminal app. On Windows, use WSL (Ubuntu). If your laptop will not cooperate, open a Codespace on your course repository; it is a Linux machine in your browser, and every step below works there too. A line that starts with `$` is a command: type everything after the `$`. The lines under it are what the computer prints back, and yours may differ in small ways, like your username.
 
-> This walk-through gets less hand-holding as it goes. Parts 1 to 4 give you every command. Parts 5 and 6 give you a skeleton with blanks. Part 7 gives you only the goal. That is on purpose: you are learning to do this without me.
+> This walk-through gets less hand-holding as it goes. Parts 1 to 4 give you every command. Part 5 gives you a skeleton with blanks. Part 6 asks you to check your own work. That is on purpose: you are learning to do this without me.
 
 # Part 1: A Repository on GitHub
 
@@ -73,7 +72,7 @@ $ git commit -m "Add README"
 $ git log --oneline
 ```
 
-The `.gitignore` file lists things `git` should not track: `target/` is where Rust puts files it builds, and `__pycache__/` is where Python puts its caches. You never want those in a repo.
+The `.gitignore` file lists things `git` should not track: `target/` is where Rust puts files it builds, and `__pycache__/` is where Python puts its caches. You never want those in a repo. Lab 2 creates both.
 
 `git add` chooses what goes into the next snapshot. `git commit` takes it. `git log --oneline` shows the snapshots, newest first. `git status` tells you what has changed since the last one; run it often.
 
@@ -177,70 +176,15 @@ You are in insert mode and want to save and quit. What do you press?
 [(X)] `Esc`, then `:wq` and Enter
 [( )] `Ctrl+C`
 
-# Part 6: Rust
-
-## Discuss
-
-Rust is a *compiled* language: you write a source file, a program called the *compiler* turns it into a program the machine can run, and then you run that. Python, which you meet after this, is usually *interpreted*: one program reads your file and does what it says. What do you gain by having a compiler read your code before it ever runs?
-
-## Do
-
-Install Rust with `rustup`, the official installer. On macOS, Linux, or WSL:
+Now commit the file:
 
 ```bash
-$ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-```
-
-Choose the default installation, then close and reopen your terminal, so that your shell picks up the new `PATH`. Check it:
-
-```bash
-$ rustc --version
-$ cargo --version
-```
-
-Each prints a version number. `rustc` is the compiler. `cargo` is the tool that makes projects, builds them, runs them, and (later) tests them. You will use `cargo` far more than `rustc`.
-
-Make your first project inside your repo (this part is given in full):
-
-```bash
-$ cd cs173-labs
-$ cargo new hello
-$ cargo run
-Hello, world!
-```
-
-Open `hello/src/main.rs` in `vim` and change the message so that it greets you by name. Run `cargo run` again. Then commit your work. Fill in the blanks:
-
-```bash
-$ git status
-$ git add ______
-$ git commit -m "______"
+$ git add notes.txt
+$ git commit -m "Add notes.txt"
 $ git push
 ```
 
-Hint: a good commit message says what changed, such as "Add Rust hello program". Why do we not `git add target`?
-
-# Part 7: Python
-
-## Do
-
-Python may already be on your machine. Check:
-
-```bash
-$ python3 --version
-```
-
-If you get an error, install it: on macOS, `brew install python`; on Ubuntu or WSL, `sudo apt install python3 python3-venv`; on Windows, use WSL. Then make a program in your repo. Your goal, with no skeleton this time:
-
-1. Make a folder `py` in `cs173-labs`.
-2. In `vim`, write a file `py/hello.py` that prints a line that greets you by name.
-3. Run it with `python3 py/hello.py`.
-4. Add a second program, `py/total.py`, that adds up the whole numbers from 1 to 100 and prints the total. Check yourself: the answer is 5050.
-5. Commit with a message that says what you did, and push.
-
-Not sure how to start? Python's `range(1, 101)` gives the numbers 1 through 100, `sum()` adds them, and `print()` prints. Look back at how you ran the Rust program if you need a model.
-
-# Part 8: Check Your Work
+# Part 6: Check Your Work
 
 ## Discuss
 
@@ -257,7 +201,7 @@ $ git remote -v
 ```
 
 - `git status` should say your branch is up to date with `origin/main` and that there is nothing to commit.
-- `git log --oneline` should show at least three commits: the README, the Rust program, and the Python program.
+- `git log --oneline` should show at least three commits: the README, the `.gitignore`, and `notes.txt`.
 - `git remote -v` should show an address that begins with `git@github.com:`, which means you are pushing over ssh.
 
-Then fill in the questions in the lab page and turn in your repository's address. If something does not match, that is fine: bring the exact message to office hours, along with what you tried.
+Then fill in the questions in the lab page and turn in your repository's address. When you are ready, move on to [Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers), where you will build the course container and run Rust and Python inside it. If something does not match, that is fine: bring the exact message to office hours, along with what you tried.

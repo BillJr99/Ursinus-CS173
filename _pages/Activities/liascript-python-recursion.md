@@ -20,7 +20,7 @@ Some problems contain a smaller copy of themselves. To add up a list, you can ad
 - Trace a recursive call by hand.
 - Say what happens when the base case is missing.
 
-> Every Python program on this page was run in a fresh Python container before it was published.
+> Every Python program on this page was run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published.
 
 # Part 1: A Function That Calls Itself
 

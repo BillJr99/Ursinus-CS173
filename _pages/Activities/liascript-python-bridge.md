@@ -21,7 +21,7 @@ You know one language. Learning a second one is faster than the first, because t
 - Use the standard library, and `numpy` and `matplotlib`.
 - Check your code's style with `ruff`, and read its messages.
 
-> Every Python program on this page was run in a fresh Python container before it was published. Run a program with `python3 file.py`.
+> Every Python program on this page was run in the course container before it was published. Run a program with `python3 file.py` inside it; [Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers) builds that container.
 
 # Part 1: The Same Program Twice
 
@@ -186,7 +186,7 @@ You will want code that other people wrote: for plots, for data, for tests. Each
 
 ## Do
 
-A *virtual environment* is a private folder of packages for one project:
+A *virtual environment* is a private folder of packages for one project. The course container from [Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers) is the same idea with a whole private computer around it, and every command below works inside it:
 
 ```bash
 $ python3 -m venv .venv
@@ -201,7 +201,7 @@ $ source .venv/bin/activate
 - `pip install NAME` installs a package into the active environment only.
 - **Add `.venv/` to your `.gitignore`.** Never commit it. Instead, record what you need in a `requirements.txt` (`pip freeze > requirements.txt`), which other people install with `pip install -r requirements.txt`.
 
-A Docker container gives you a whole private computer in the same spirit, but heavier. Which of these belongs in your repository?
+The course container gives you a whole private computer in the same spirit, and it is already built for you. Which of these belongs in your repository?
 
 [( )] `.venv/`
 [(X)] `requirements.txt`

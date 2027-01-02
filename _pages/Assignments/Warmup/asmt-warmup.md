@@ -43,17 +43,17 @@ info:
       progressing: "A reply is posted to someone who already had replies."
       proficient: "A reply to at least one classmate's introduction (preferably one without a reply yet) is posted."
     - weight: 11
-      description: "Software environment: Rust (rustc and cargo)"
-      preemerging: "No output from rustc or cargo is pasted."
-      beginning: "Output for only one of the two commands is pasted, or it shows an error."
-      progressing: "Both rustc --version and cargo --version output are pasted, but one is cut off or has no command shown."
-      proficient: "The commands and their output for rustc --version and cargo --version are pasted, showing installed versions with no errors."
+      description: "Software environment: git"
+      preemerging: "No output from git is pasted."
+      beginning: "The output shows an error, or the command is not shown."
+      progressing: "The git --version output is pasted, but the command is not shown."
+      proficient: "The command git --version and its output are pasted, showing an installed version."
     - weight: 6
-      description: "Software environment: Python"
-      preemerging: "No output from python3 is pasted."
-      beginning: "The output shows an error or no version."
-      progressing: "The python3 --version output is pasted without the command shown."
-      proficient: "The command python3 --version and its output are pasted, showing an installed version."
+      description: "Software environment: ssh to GitHub"
+      preemerging: "No output from the ssh test is pasted."
+      beginning: "The ssh test was run, but the output shows an error."
+      progressing: "The ssh test output is pasted, but the command is not shown."
+      proficient: "The command ssh -T git@github.com and its output are pasted, showing a successful authentication."
     - weight: 12
       description: "Syllabus true/false questions (1 to 5)"
       preemerging: "No answers are given, or fewer than two are right."
@@ -92,7 +92,7 @@ info:
       proficient: "Every answer is labeled by its question number and section, and the commands are shown above their output."
     - weight: 5
       description: "All required parts included"
-      preemerging: "Most parts are missing (survey, Rust and Python output, syllabus answers, quiz, discussion posts)."
+      preemerging: "Most parts are missing (survey, git and ssh output, syllabus answers, quiz, discussion posts)."
       beginning: "Two or more parts are missing."
       progressing: "One part is missing."
       proficient: "The survey, headshot, discussion posts, software output, syllabus answers and quiz are all done."
@@ -120,7 +120,7 @@ tags:
   
 ---
 
-The purpose of this assignment is to get us set up for the course, both by getting to know each other better, and by setting up the software environment.
+The purpose of this assignment is to get us set up for the course, both by getting to know each other better, and by setting up your git and ssh tools.
 
 ## Personal Survey (5 Pts)
 
@@ -147,15 +147,14 @@ You will not be graded on this, but I want to setup my office hours so that ever
 
 ## Software Environment (5 Pts)
 
-Follow the [Lab 1 walk-through](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-setup.md) to install Rust (Part 6) and check Python (Part 7) on your computer. If your laptop will not cooperate, open a Codespace instead; it has both ready to use. Then, in a terminal, run these three commands:
+Follow the [Lab 1 walk-through](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-setup.md) to make your GitHub repository and ssh key. If your laptop will not cooperate, open a Codespace instead; it has `git` ready to use. Then, in a terminal, run these two commands:
 
 ```bash
-rustc --version
-cargo --version
-python3 --version
+git --version
+ssh -T git@github.com
 ```
 
-**Please paste the output of all three commands in your Canvas submission (5 pts)**. If you are having any trouble, please post to {{ page.info.chatname }}.
+The first prints the version of `git`. The second checks your ssh key against GitHub and prints a line that begins `Hi your-username!`. **Please paste the output of both commands in your Canvas submission (5 pts)**, with each command shown above its output. If you are having any trouble, please post to {{ page.info.chatname }}.
 
 ## Class Resources
 
@@ -224,7 +223,7 @@ Everything goes in one Canvas submission for this assignment. There is no ZIP an
 
 1. Your answers to the 14 survey questions, typed in the text box or in one attached document. This page does not set file names, so name your files clearly and use the same convention throughout.
 2. Your headshot, attached as an image file such as `headshot.jpg`.
-3. The output of `rustc --version`, `cargo --version` and `python3 --version`, pasted as text, with each command shown above its output.
+3. The output of `git --version` and `ssh -T git@github.com`, pasted as text, with each command shown above its output.
 4. Your answers to syllabus questions 1 to 10, and a completed Syllabus Quiz (taken in Canvas).
 5. Two posts on Canvas, made outside your submission: your introduction on the Introductions forum, and a reply to a classmate's introduction.
 6. Leave out anything that is not asked for here.

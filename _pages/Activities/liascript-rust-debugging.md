@@ -20,7 +20,7 @@ Every program has bugs, including yours, mine, and the people's who write the to
 - Stop a program at a line with a debugger (`gdb`), and inspect its variables.
 - Explain what happened, and say why the fix works.
 
-> Every program on this page was compiled and run in a fresh Rust container before it was published. In the debugger part, the container had `gdb` installed; on your own machine, install it with your package manager, or use `rust-gdb` or `rust-lldb` if they came with Rust.
+> Every program on this page was compiled and run in the course container before it was published. In the debugger part, the container has `gdb`; [Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers) builds it.
 
 # Part 1: The Method
 
@@ -161,11 +161,11 @@ The inputs are right. Both are whole numbers, so `1 / 3` is whole-number divisio
 
 ## Do
 
-Build with debug information (the default for `cargo build`), then start the debugger on the program. Type these commands at the `(gdb)` prompt (here they are run as a script so that you can see the output):
+Build with debug information (the default for `cargo build`), then start the debugger on the program. Run both inside the course container, with the `run` script from [Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers):
 
 ```
-$ cargo build
-$ gdb target/debug/slope
+$ ../run cargo build
+$ ../run gdb target/debug/slope
 (gdb) break src/main.rs:10
 (gdb) run
 Breakpoint 1, slope::main () at src/main.rs:10

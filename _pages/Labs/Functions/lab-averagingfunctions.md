@@ -125,7 +125,9 @@ If assignments are 40% of the grade and labs are 60%, and your assignment averag
 
 ## What to Do
 
-In your `cs173-labs` repository, make `cargo new grades` inside a folder `functions`.
+Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `../run cargo run`.
+
+In your `cs173-labs` repository, make `../run cargo new grades` inside a folder `functions`.
 
 ### Step 1: The Program Without Functions
 

@@ -111,6 +111,9 @@ Read the [From Rust to Python walk-through](https://www.billmongan.com/LiaScript
 
 ## What to Do
 
+Run every `python3`, `pytest`, `ruff`, and `pip` command in the course container from [Lab 2](Containers), with the `run` script: from a project folder, `../run python3 ...`.
+
+
 Work in groups of three, so that each person reviews two others and is reviewed by two.
 
 1. **Choose** one of your recent Python labs or assignments, with its tests, in your `cs173-labs` repository. Add your two partners as readers (or send them the link).

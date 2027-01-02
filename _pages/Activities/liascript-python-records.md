@@ -20,7 +20,7 @@ So far, a flower measurement could be four loose numbers. That works until you h
 - Write a function that takes a record and returns a result.
 - Say what a record gives you that four loose variables do not.
 
-> Every Python program on this page was run in a fresh Python container before it was published.
+> Every Python program on this page was run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published.
 
 # Part 1: Loose Variables Do Not Scale
 

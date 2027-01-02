@@ -21,7 +21,7 @@ Text is everywhere: names, messages, files, the web. In this walk-through, you w
 - Write escape characters like `\n`, `\t`, `\"`, and `\\`.
 - Go through a string one character at a time.
 
-> Every program on this page was compiled and run in a fresh Rust container before it was published.
+> Every program on this page was compiled and run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published.
 
 # Part 1: Two Kinds of Text
 

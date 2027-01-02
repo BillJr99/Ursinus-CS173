@@ -110,7 +110,9 @@ Read the [Booleans and Conditionals walk-through](https://www.billmongan.com/Lia
 
 ## What to Do
 
-In your `cs173-labs` repository, make `cargo new venn` and `cargo new story` inside a folder `conditionals`.
+Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `../run cargo run`.
+
+In your `cs173-labs` repository, make `../run cargo new venn` and `../run cargo new story` inside a folder `conditionals`.
 
 ### Part 1: Implementing a Venn Diagram
 

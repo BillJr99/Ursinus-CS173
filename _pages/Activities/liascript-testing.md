@@ -22,7 +22,7 @@ Code that looks right and code that is right are different things. A *test* is a
 - Compare decimal numbers with a tolerance.
 - Test that a function stops (panics) when it should.
 
-> Every program on this page was compiled and run in a fresh Rust container before it was published, so the output shown is what you should get.
+> Every program on this page was compiled and run in the course container before it was published, so the output shown is what you should get. [Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers) builds that container.
 
 # Part 1: A Function That Looks Fine
 
@@ -45,7 +45,7 @@ What do you expect it to print for a base of 5 and a height of 2?
 
 ## Do
 
-Make a project (`cargo new area`), put this in `src/main.rs`, and run it with `cargo run`.
+Make a project with `run cargo new area` from your repository root, put this in `src/main.rs`, and run it from the `area` folder with `../run cargo run`.
 
 ```
 0
@@ -218,6 +218,6 @@ Tests should be small and each should check one idea, with a name that says whic
 
 ## Where Next?
 
-You now run tests on your own machine, so a test can pass for you and fail for a classmate because your machines differ. The next lab runs the same tests inside a throwaway container, so the answer does not depend on whose laptop it is. The container starts clean every time, and it is deleted when it finishes.
+You now run tests in the course container, so the answer does not depend on whose laptop it is. The container starts clean every time, and it is deleted when it finishes. The next lab writes a `Dockerfile` that builds the same tests into an image, so a computer rather than a person can run them.
 
 Before the next lab, think about it: why might a test pass on your laptop and fail on a classmate's? Write down two reasons, then compare notes with your neighbor.

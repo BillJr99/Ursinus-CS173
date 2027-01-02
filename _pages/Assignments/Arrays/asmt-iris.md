@@ -159,6 +159,9 @@ Download the data: on the [Iris download page](http://archive.ics.uci.edu/ml/dat
 
 ## What to Do
 
+Run every `python3`, `pytest`, `ruff`, and `pip` command in the course container from [Lab 2](Containers), with the `run` script: from a project folder, `../run python3 ...`.
+
+
 In your `cs173-labs` repository, make `data/iris` with `iris.py`, `test_iris.py`, and a `data` folder. In your virtual environment, run `pip install matplotlib pytest ruff`. The `csv` and `statistics` modules come with Python.
 
 ### Part 1: The record and the reader (given in full)

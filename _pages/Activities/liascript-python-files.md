@@ -21,7 +21,7 @@ A program that forgets everything when it ends is not very useful. Files let a p
 - Handle a missing file without crashing.
 - Read a CSV file with the standard `csv` module.
 
-> Every Python program on this page was run in a fresh Python container before it was published.
+> Every Python program on this page was run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published.
 
 # Part 1: Writing and Reading Text
 

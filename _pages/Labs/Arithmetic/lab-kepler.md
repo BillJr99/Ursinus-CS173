@@ -171,11 +171,13 @@ let square_root_of_area = area.sqrt();
 
 ## What to Do
 
+Run every `cargo` command in the course container from [Lab 2](Containers): from the repository root use `run cargo new`, and from a project folder use `../run cargo run`.
+
 Compute the parts of the formula one at a time, rather than all in one line: the numerator, then the denominator, then the quotient, then the square root. Short steps with good names are easier to read, to check, and to fix. This lab gives you less help as it goes.
 
 ### Mercury (given in full)
 
-Make a project with `cargo new kepler` inside your `cs173-labs` repository. Type this program into `src/main.rs`, read each line, and run it with `cargo run`:
+Make a project with `run cargo new kepler` inside your `cs173-labs` repository. Type this program into `src/main.rs`, read each line, and run it with `cargo run`:
 
 ```rust
 // Kepler's Third Law: the orbital period of Mercury, in Earth days.

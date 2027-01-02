@@ -128,7 +128,9 @@ Numbers in Rust have no commas, so write `40000.0`. If someone reports a negativ
 
 ## What to Do
 
-In your `cs173-labs` repository, make `cargo new aid` inside a folder `testing`. This lab gives less help as it goes.
+Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `../run cargo run`.
+
+In your `cs173-labs` repository, make `../run cargo new aid` inside a folder `testing`. This lab gives less help as it goes.
 
 ### Part 1: The Function (signature given)
 

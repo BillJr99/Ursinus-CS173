@@ -21,7 +21,7 @@ You met strings and loops in Rust. In Python they are shorter, and a string is e
 - Build a new string by looping and accumulating.
 - Write a function with a docstring and a test for each of these.
 
-> Every Python program on this page was run in a fresh Python container before it was published.
+> Every Python program on this page was run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published.
 
 # Part 1: Indexing and Slicing
 

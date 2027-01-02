@@ -112,11 +112,13 @@ Read the [Debugging walk-through](https://www.billmongan.com/LiaScript/?https://
 
 ## What to Do
 
+Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `../run cargo run`.
+
 In your `cs173-labs` repository, make a folder `debugging` with three Cargo projects: `slope`, `celsius`, and `seats`. Start a file `debugging/DEBUGGING.md`, and record each bug as you go with these headings: **What I expected**, **What happened**, **My guess**, **Evidence**, **Fix**, and **Why the fix works**.
 
 ### Bug 1: slope (walked through)
 
-1. Make the project: `cargo new slope`. Type the slope program from the walk-through (the first one, with the comment at the top) into `src/main.rs`, and run it. It prints `The slope is 0`.
+1. Make the project: `../run cargo new slope`. Type the slope program from the walk-through (the first one, with the comment at the top) into `src/main.rs`, and run it. It prints `The slope is 0`.
 2. Write your guess in the log before you look at anything else.
 3. Add `dbg!` around `ydiff` and `xdiff`, run it, and put the output in the log. Explain what each value tells you.
 4. Run the program in `gdb`: `break src/main.rs:10`, `run`, `print xdiff`, `print ydiff`, `next`, `next`, `print slope`. Paste the session into the log, and explain it.

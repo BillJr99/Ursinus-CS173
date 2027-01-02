@@ -21,7 +21,7 @@ Until now, every line of your programs ran, in order. A program that makes choic
 - Read a line of input from the user.
 - Simplify a condition with De Morgan's laws.
 
-> Every program on this page was compiled and run in a fresh Rust container before it was published.
+> Every program on this page was compiled and run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published.
 
 # Part 1: Boolean Expressions
 
