@@ -19,11 +19,11 @@ info:
   points: 20
   rubric:
     - weight: 11
-      description: "Personal survey answers (questions 1 to 15)"
+      description: "Personal survey answers (questions 1 to 14)"
       preemerging: "The survey is missing or has fewer than five answers."
       beginning: "Fewer than ten questions are answered, or answers are one word."
-      progressing: "Nearly all of the 15 questions are answered, with one or two skipped or too short to be useful."
-      proficient: "All 15 survey questions are answered thoughtfully, including your name or pseudonym and your reason for taking the course."
+      progressing: "Nearly all of the 14 questions are answered, with one or two skipped or too short to be useful."
+      proficient: "All 14 survey questions are answered thoughtfully, including your name or pseudonym and your reason for taking the course."
     - weight: 3
       description: "Headshot attached"
       preemerging: "No picture is attached."
@@ -131,15 +131,15 @@ I gave a couple of fun facts about myself in the class, but I want to get to kno
 3.  What are you majoring in / interested in majoring in?
 4.  What do you think you might want to do after Ursinus?
 5.  Have you had any experience with computer science / programming? (It's okay if you haven't!)
-7.  What are you most excited about in this course?
-8.  What are you the most worried about in this course?
-9.  A fun fact about yourself
-10.  Anything else you think I should know?
-11.  Please attach **a headshot** picture to your Canvas submission. I will use this to help get to know your name, but we will also use this in class to arrange groups.
-12. Please post a short introduction and a hello to the class on the Canvas Introductions discussion forum.  There is also a Water Cooler discussion group that you can use for social discussions as well!
-13. Please post a reply to at least one person's introduction that does not yet have a response.  If everyone has at least one reply, feel free to reply to anyone!
-14.  We will be sharing work with each other through electronic means.  To protect your privacy, you are welcome to use a pseudonym on your work in lieu of your name.  Let me know if you'd like to use a pseudonym on your assignments, and what name you'll use.
-15.  Are you thinking about majoring or minoring in Computer Science, Math, or Statistics?  No pressure here - if the department hosts events for students, we'd be happy to share those opportunities with you if you are interested!
+6.  What are you most excited about in this course?
+7.  What are you the most worried about in this course?
+8.  A fun fact about yourself
+9.  Anything else you think I should know?
+10.  Please attach **a headshot** picture to your Canvas submission. I will use this to help get to know your name, but we will also use this in class to arrange groups.
+11. Please post a short introduction and a hello to the class on the Canvas Introductions discussion forum.  There is also a Water Cooler discussion group that you can use for social discussions as well!
+12. Please post a reply to at least one person's introduction that does not yet have a response.  If everyone has at least one reply, feel free to reply to anyone!
+13.  We will be sharing work with each other through electronic means.  To protect your privacy, you are welcome to use a pseudonym on your work in lieu of your name.  Let me know if you'd like to use a pseudonym on your assignments, and what name you'll use.
+14.  Are you thinking about majoring or minoring in Computer Science, Math, or Statistics?  No pressure here - if the department hosts events for students, we'd be happy to share those opportunities with you if you are interested!
 
 ## Web Poll for Office Hours
 
@@ -166,9 +166,9 @@ We will use an electronic shared notebook throughout the class.  You'll be able 
 {% if page.info.vpn %}
 ### VPN
 
-You can access the Ursinus network remotely by using a Virtual Private Network (VPN).  This is a protocol and software package that connect your computer to the Ursinus network using your login and password, allowing you to access computers and resources (like library resources) that would normally require you to be physically located on the campus network.  When submitting class exercises, you will connect to the VPN so that we can authenticate and determine which student is completing which exercise.
+You can access the Ursinus network remotely by using a Virtual Private Network (VPN).  This is a protocol and software package that connects your computer to the Ursinus network using your login and password, allowing you to access computers and resources (like library resources) that would normally require you to be physically located on the campus network.  When submitting class exercises, you will connect to the VPN so that we can authenticate and determine which student is completing which exercise.
 
-**If you are planning to access course materials while off-campus, for example, if you are a commuting student, please install the VPN software per the instructiosn above on your computer.  I will request that you be given access to the VPN in the beginning of the semester, so you may not have access immediately on the first day.  If you find that you are unable to connect to the VPN the first time you need it for an assignment or exercise, contact me and I will reach out to Tech Support to get you access.**
+**If you are planning to access course materials while off-campus, for example, if you are a commuting student, please install the VPN software per the instructions above on your computer.  I will request that you be given access to the VPN in the beginning of the semester, so you may not have access immediately on the first day.  If you find that you are unable to connect to the VPN the first time you need it for an assignment or exercise, contact me and I will reach out to Tech Support to get you access.**
 
 If you are not a commuter student, please skip this step!
 {% endif %}
@@ -222,7 +222,7 @@ Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so r
 
 Everything goes in one Canvas submission for this assignment. There is no ZIP and no documentation to write.
 
-1. Your answers to the 15 survey questions, typed in the text box or in one attached document. This page does not set file names, so name your files clearly and use the same convention throughout.
+1. Your answers to the 14 survey questions, typed in the text box or in one attached document. This page does not set file names, so name your files clearly and use the same convention throughout.
 2. Your headshot, attached as an image file such as `headshot.jpg`.
 3. The output of `rustc --version`, `cargo --version` and `python3 --version`, pasted as text, with each command shown above its output.
 4. Your answers to syllabus questions 1 to 10, and a completed Syllabus Quiz (taken in Canvas).

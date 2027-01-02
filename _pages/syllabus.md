@@ -330,7 +330,7 @@ schedule:
   - rtitle: "Rust std: the dbg! macro"
     rlink: "https://doc.rust-lang.org/std/macro.dbg.html"
   deliverables:  
-  - dtitle: "Lab: Debugging Handed Out"    
+  - dtitle: "Lab: Debugging a Program Handed Out"    
     dlink: "Labs/Debugging"
     points: 100 
     rubricpath: "_pages/Labs/Debugging/lab-debugging.md"
@@ -361,7 +361,7 @@ schedule:
   - rtitle: "The Rust Book: The match Control Flow Construct"
     rlink: "https://doc.rust-lang.org/book/ch06-02-match.html"
   deliverables:   
-  - dtitle: "Lab: Debugging Due"    
+  - dtitle: "Lab: Debugging a Program Due"    
     dlink: "Labs/Debugging"     
     points: 100   
     rubricpath: "_pages/Labs/Debugging/lab-debugging.md"      
@@ -369,7 +369,7 @@ schedule:
   date: "1"
   title: "Lab: Story Telling with Conditionals"
   deliverables:
-  - dtitle: "Lab: Story Telling with Conditionals Handed Out"    
+  - dtitle: "Lab: Tell a Story with Conditionals Handed Out"    
     dlink: "Labs/TellAStory/Conditionals"     
     points: 100   
     rubricpath: "_pages/Labs/Conditionals/lab-tellastory.md"   
@@ -407,7 +407,7 @@ schedule:
   - rtitle: "The Rust Book: Function Parameters"
     rlink: "https://doc.rust-lang.org/book/ch03-03-how-functions-work.html#parameters"
   deliverables:
-  - dtitle: "Lab: Story Telling with Conditionals Due"    
+  - dtitle: "Lab: Tell a Story with Conditionals Due"    
     dlink: "Labs/TellAStory/Conditionals"     
     points: 100   
     rubricpath: "_pages/Labs/Conditionals/lab-tellastory.md" 
@@ -506,7 +506,7 @@ schedule:
   - rtitle: "The Rust Book: Repetition with Loops"
     rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
   deliverables:
-  - dtitle: "Programming Assignment: Mini Crypto Handed Out"
+  - dtitle: "Programming Assignment: Public-Key Cryptography Handed Out"
     dlink: "Assignments/MiniCrypto"      
     points: 100  
     rubricpath: "_pages/Assignments/Iteration/asmt-minicrypto.md"      
@@ -557,7 +557,7 @@ schedule:
     dlink: "Labs/FinancialAidCalculator"  
     points: 100   
     rubricpath: "_pages/Labs/Testing/lab-financialaidcalculator.md"    
-  - dtitle: "Programming Assignment: Mini Crypto First Draft Due"
+  - dtitle: "Programming Assignment: Public-Key Cryptography First Draft Due"
     dlink: "Assignments/MiniCrypto"
     points: 21
     rubricpath: "_pages/Assignments/Iteration/asmt-minicrypto.md"
@@ -566,7 +566,7 @@ schedule:
   date: "1"
   title: "Lab: Iteration" 
   deliverables:  
-  - dtitle: "Lab: Computing Pi with Monte Carlo Simulation Handed Out"
+  - dtitle: "Lab: Estimating Pi with Monte Carlo Simulation Handed Out"
     dlink: "Labs/MonteCarloPi"  
     points: 100
     rubricpath: "_pages/Labs/Iteration/lab-montecarlopi.md"   
@@ -587,7 +587,7 @@ schedule:
   - rtitle: "Python Tutorial: An Informal Introduction"
     rlink: "https://docs.python.org/3/tutorial/introduction.html"
   deliverables:
-  - dtitle: "Programming Assignment: Mini Crypto Due"
+  - dtitle: "Programming Assignment: Public-Key Cryptography Due"
     dlink: "Assignments/MiniCrypto"      
     points: 100    
     rubricpath: "_pages/Assignments/Iteration/asmt-minicrypto.md"     
@@ -606,7 +606,7 @@ schedule:
   - rtitle: "Python Tutorial: Strings"
     rlink: "https://docs.python.org/3/tutorial/introduction.html#text"
   deliverables: 
-  - dtitle: "Lab: Computing Pi with Monte Carlo Simulation Due"
+  - dtitle: "Lab: Estimating Pi with Monte Carlo Simulation Due"
     dlink: "Labs/MonteCarloPi"  
     points: 100
     rubricpath: "_pages/Labs/Iteration/lab-montecarlopi.md"     
@@ -786,7 +786,7 @@ schedule:
     dlink: "Assignments/ASCIIArt" 
     points: 100  
     rubricpath: "_pages/Assignments/2DArrays/asmt-asciiart.md"  
-  - dtitle: "Programming Assignment: Iris Dataset Handed Out"
+  - dtitle: "Programming Assignment: The Iris Dataset Handed Out"
     dlink: "Assignments/Iris"      
     points: 100
     rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"     
@@ -813,7 +813,7 @@ schedule:
   - rtitle: "Python std: dataclasses"
     rlink: "https://docs.python.org/3/library/dataclasses.html"
   deliverables:
-    - dtitle: "Programming Assignment: Iris Dataset First Draft Due"
+    - dtitle: "Programming Assignment: The Iris Dataset First Draft Due"
       dlink: "Assignments/Iris"
       points: 21
       rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"
@@ -843,7 +843,7 @@ schedule:
   date: "1"
   title: "Final Project Group Workshop"
   deliverables:
-  - dtitle: "Programming Assignment: Iris Dataset Due"
+  - dtitle: "Programming Assignment: The Iris Dataset Due"
     dlink: "Assignments/Iris"
     points: 100 
     rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"                
@@ -972,7 +972,7 @@ When you've been working on a problem for a while and you've tried everything yo
 - What line of your code caused the error
 - What you tried so far (the debugger, for example), and what you observed
 - What inputs you used on the program to trigger the error
-- What you exepcted to happen, and how your observed result differs
+- What you expected to happen, and how your observed result differs
 
 ## Homework
 
