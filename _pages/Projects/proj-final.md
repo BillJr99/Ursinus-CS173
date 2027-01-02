@@ -127,14 +127,14 @@ info:
       beginning: The code is only partly formatted
       progressing: The code is formatted with ruff, with minor departures
       proficient: The code is formatted with ruff, has no compiler or linter warnings, and follows the course style guide
-  readings:
-  questions:
     - weight: 10
       description: Use of First Draft Feedback
       preemerging: No sign that the first-draft feedback was read, and the revision does not mention it
       beginning: The feedback is mentioned, but the revision changes little
       progressing: The revision changes things in response to the feedback, and a short note says what changed and why
       proficient: The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why
+  readings:
+  questions:
 
 tags:
   - project
