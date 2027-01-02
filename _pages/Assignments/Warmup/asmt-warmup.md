@@ -64,8 +64,8 @@ info:
       description: "Syllabus facts (questions 6 to 10)"
       preemerging: "No answers are given, or fewer than two are right."
       beginning: "Two answers are right (for example, the help room or office hours)."
-      progressing: "Three or four are right, with a small mistake such as the wrong slack day count."
-      proficient: "All five answers are correct: the help room, office hours, tutoring link, late reduction per day, and the number of slack days."
+      progressing: "Three or four are right, with a small mistake such as the wrong late closing date."
+      proficient: "All five answers are correct: the help room, office hours, tutoring link, late reduction per day, and the late closing date."
     - weight: 10
       description: "Syllabus Quiz"
       preemerging: "The Syllabus Quiz was not taken."
@@ -186,7 +186,7 @@ Please take a moment to familiarize yourself with [the course syllabus]({{ site.
 7.  When and where are my office hours?
 8.  What is the link to sign up for one-on-one tutoring with the Institute for Student Success?
 9.  What is the grade reduction per day for late work?
-10.  How many slack days do you have to use throughout the semester for extensions?
+10.  When does a late assignment close, and does an accommodation move that closing date?
 <!--11.  What happens if you show up after the lecture has already started?-->
 <!--12.  Extra credit (+2) Send me a selfie of yourself inside of the help room.-->
 
