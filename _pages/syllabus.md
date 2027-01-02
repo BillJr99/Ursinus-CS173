@@ -658,10 +658,11 @@ schedule:
   date: "2"
   title: "Lists"
   deliverables:
-  - dtitle: "Final Project: Project and Presentation Handed Out"
+  - dtitle: "Final Project: First Draft Handed Out"
     dlink: "Projects/Final"    
-    points: 100     
+    points: 21     
     rubricpath: "_pages/Projects/proj-final.md"
+    rubricsection: first_draft
   readings:
   - rtitle: "Python Tutorial: More on Lists"
     rlink: "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
@@ -793,6 +794,15 @@ schedule:
     dlink: "Labs/CodeReview"
     points: 100
     rubricpath: "_pages/Labs/CodeStyle/lab-codereview.md"
+  - dtitle: "Final Project: First Draft Due"
+    dlink: "Projects/Final"
+    points: 21
+    rubricpath: "_pages/Projects/proj-final.md"
+    rubricsection: first_draft
+  - dtitle: "Final Project: Project and Presentation Handed Out"
+    dlink: "Projects/Final"
+    points: 100
+    rubricpath: "_pages/Projects/proj-final.md"
 - week: "14"
   date: "2"
   title: "Records and Data Types: The Road to CS174"
