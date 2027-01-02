@@ -684,6 +684,11 @@ schedule:
   readings:
   - rtitle: "Python Tutorial: Dictionaries"
     rlink: "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+  deliverables:
+  - dtitle: "Programming Assignment: The Iris Dataset Handed Out"
+    dlink: "Assignments/Iris"
+    points: 100
+    rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"
 - week: "12"
   date: "0"
   title: "Dictionaries (Maps)"
@@ -702,10 +707,6 @@ schedule:
     dlink: "Assignments/DNAMutations"
     points: 100
     rubricpath: "_pages/Assignments/Strings/asmt-dnamutations.md"
-  - dtitle: "Programming Assignment: The Iris Dataset Handed Out"
-    dlink: "Assignments/Iris"
-    points: 100
-    rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"
 - week: "12"
   date: "1"
   title: "Lab: Words with Classmates Continued"
@@ -725,6 +726,16 @@ schedule:
   readings:
   - rtitle: "Python Tutorial: for Statements"
     rlink: "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+  deliverables:
+  - dtitle: "Programming Assignment: The Iris Dataset First Draft Due"
+    dlink: "Assignments/Iris"
+    points: 21
+    rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"
+    rubricsection: first_draft
+  - dtitle: "Programming Assignment: ASCII Art Handed Out"
+    dlink: "Assignments/ASCIIArt"
+    points: 100
+    rubricpath: "_pages/Assignments/2DArrays/asmt-asciiart.md"
 - week: "13"
   date: "0"
   title: "Lists Workshop"
@@ -734,15 +745,6 @@ schedule:
     dlink: "Assignments/GuitarStringSynth"      
     points: 100   
     rubricpath: "_pages/Assignments/Arrays/asmt-guitarstringsynth.md"    
-  - dtitle: "Programming Assignment: ASCII Art Handed Out"
-    dlink: "Assignments/ASCIIArt" 
-    points: 100    
-    rubricpath: "_pages/Assignments/2DArrays/asmt-asciiart.md"     
-  - dtitle: "Programming Assignment: The Iris Dataset First Draft Due"
-    dlink: "Assignments/Iris"
-    points: 21
-    rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"
-    rubricsection: first_draft
 - week: "13"
   date: "1"
   title: "Workshop: ASCII Art Assignment"
@@ -771,6 +773,15 @@ schedule:
     dlink: "Labs/CodeReview"
     points: 100
     rubricpath: "_pages/Labs/CodeStyle/lab-codereview.md"
+  - dtitle: "Programming Assignment: The Iris Dataset Due"
+    dlink: "Assignments/Iris"
+    points: 100
+    rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"
+  - dtitle: "Programming Assignment: ASCII Art First Draft Due"
+    dlink: "Assignments/ASCIIArt"
+    points: 21
+    rubricpath: "_pages/Assignments/2DArrays/asmt-asciiart.md"
+    rubricsection: first_draft
 - week: "14"
   date: "0"
   title: "Algorithms: Searching"
@@ -788,15 +799,6 @@ schedule:
     dlink: "Labs/DropLowest"
     points: 100
     rubricpath: "_pages/Labs/Searching/lab-droplow.md"
-  - dtitle: "Programming Assignment: The Iris Dataset Due"
-    dlink: "Assignments/Iris"
-    points: 100
-    rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"
-  - dtitle: "Programming Assignment: ASCII Art First Draft Due"
-    dlink: "Assignments/ASCIIArt"
-    points: 21
-    rubricpath: "_pages/Assignments/2DArrays/asmt-asciiart.md"
-    rubricsection: first_draft
 - week: "14"
   date: "1"
   title: "Workshop: Iris Dataset Assignment"  
