@@ -430,11 +430,6 @@ schedule:
     dlink: "Labs/AverageFunction" 
     points: 100
     rubricpath: "_pages/Labs/Functions/lab-averagingfunctions.md"
-  - dtitle: "Programming Assignment: Audio Synthesis with Functions First Draft Due"
-    dlink: "Assignments/MIDI"
-    points: 21
-    rubricpath: "_pages/Assignments/Functions/asmt-midi.md"
-    rubricsection: first_draft
 - week: "5"
   date: "2"
   title: "Functions"    
@@ -448,6 +443,16 @@ schedule:
   readings:
   - rtitle: "The Rust Book: How to Write Tests"
     rlink: "https://doc.rust-lang.org/book/ch11-01-writing-tests.html"
+  deliverables:
+  - dtitle: "Programming Assignment: Audio Synthesis with Functions First Draft Due"
+    dlink: "Assignments/MIDI"
+    points: 21
+    rubricpath: "_pages/Assignments/Functions/asmt-midi.md"
+    rubricsection: first_draft
+  - dtitle: "Programming Assignment: Drawing Faces Handed Out"
+    dlink: "Assignments/Faces"
+    points: 100
+    rubricpath: "_pages/Assignments/Functions/asmt-faces.md"
 - week: "6"
   date: "0"
   title: "Strings"
@@ -460,14 +465,6 @@ schedule:
     dlink: "Labs/AverageFunction"  
     points: 100  
     rubricpath: "_pages/Labs/Functions/lab-averagingfunctions.md"
-  - dtitle: "Programming Assignment: Audio Synthesis with Functions Due"
-    dlink: "Assignments/MIDI"    
-    points: 100
-    rubricpath: "_pages/Assignments/Functions/asmt-midi.md"
-  - dtitle: "Programming Assignment: Drawing Faces Handed Out"
-    dlink: "Assignments/Faces"
-    points: 100
-    rubricpath: "_pages/Assignments/Functions/asmt-faces.md"   
 - week: "6"
   date: "1"
   title: "Lab: Unit Testing" 
@@ -486,11 +483,6 @@ schedule:
   - dtitle: "Quiz: Conditionals"
     dlink: false
     points: 40    
-  - dtitle: "Programming Assignment: Drawing Faces First Draft Due"
-    dlink: "Assignments/Faces"
-    points: 21
-    rubricpath: "_pages/Assignments/Functions/asmt-faces.md"
-    rubricsection: first_draft
 - week: "6"
   date: "3"
   title: "Strings"  
@@ -504,6 +496,15 @@ schedule:
     points: 10
     submission_types: "written"    
     rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
+  - dtitle: "Programming Assignment: Audio Synthesis with Functions Due"
+    dlink: "Assignments/MIDI"
+    points: 100
+    rubricpath: "_pages/Assignments/Functions/asmt-midi.md"
+  - dtitle: "Programming Assignment: Drawing Faces First Draft Due"
+    dlink: "Assignments/Faces"
+    points: 21
+    rubricpath: "_pages/Assignments/Functions/asmt-faces.md"
+    rubricsection: first_draft
 - week: "8"
   date: "0"
   title: "Iteration"  
@@ -516,6 +517,10 @@ schedule:
     dlink: "Assignments/MiniCrypto"      
     points: 100  
     rubricpath: "_pages/Assignments/Iteration/asmt-minicrypto.md"      
+  - dtitle: "Programming Assignment: Drawing Faces Due"
+    dlink: "Assignments/Faces"
+    points: 100
+    rubricpath: "_pages/Assignments/Functions/asmt-faces.md"
 - week: "8"
   date: "1"
   title: "Lab: Financial Aid Calculator" 
@@ -524,10 +529,6 @@ schedule:
     dlink: "Labs/FinancialAidCalculator"  
     points: 100   
     rubricpath: "_pages/Labs/Testing/lab-financialaidcalculator.md"   
-  - dtitle: "Programming Assignment: Drawing Faces Due"
-    dlink: "Assignments/Faces"
-    points: 100  
-    rubricpath: "_pages/Assignments/Functions/asmt-faces.md"    
   - dtitle: "Lab: Unit Testing Due"
     dlink: "Labs/UnitTesting"  
     points: 100   
@@ -625,11 +626,6 @@ schedule:
     dlink: "Modules/Python/Slice/Exercise"
     points: 3 
     submission_types: "onpaper"    
-  - dtitle: "Programming Assignment: DNA Mutations First Draft Due"
-    dlink: "Assignments/DNAMutations"
-    points: 21
-    rubricpath: "_pages/Assignments/Strings/asmt-dnamutations.md"
-    rubricsection: first_draft
 - week: "10"
   date: "3"
   title: "File I/O"
@@ -645,6 +641,15 @@ schedule:
   - dtitle: "Quiz: Iteration"
     dlink: false
     points: 40
+  - dtitle: "Programming Assignment: DNA Mutations First Draft Due"
+    dlink: "Assignments/DNAMutations"
+    points: 21
+    rubricpath: "_pages/Assignments/Strings/asmt-dnamutations.md"
+    rubricsection: first_draft
+  - dtitle: "Programming Assignment: Guitar String Synthesis Handed Out"
+    dlink: "Assignments/GuitarStringSynth"
+    points: 100
+    rubricpath: "_pages/Assignments/Arrays/asmt-guitarstringsynth.md"
   readings:  
   - rtitle: "Horstmann Ch. 6.1"
     rlink: false 
@@ -679,15 +684,6 @@ schedule:
   readings:
   - rtitle: "Python Tutorial: Dictionaries"
     rlink: "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
-  deliverables: 
-  - dtitle: "Programming Assignment: DNA Mutations Due"
-    dlink: "Assignments/DNAMutations" 
-    points: 100 
-    rubricpath: "_pages/Assignments/Strings/asmt-dnamutations.md"  
-  - dtitle: "Programming Assignment: Guitar String Synthesis Handed Out"
-    dlink: "Assignments/GuitarStringSynth"      
-    points: 100         
-    rubricpath: "_pages/Assignments/Arrays/asmt-guitarstringsynth.md"  
 - week: "12"
   date: "0"
   title: "Dictionaries (Maps)"
@@ -702,6 +698,14 @@ schedule:
     points: 21
     rubricpath: "_pages/Assignments/Arrays/asmt-guitarstringsynth.md"
     rubricsection: first_draft
+  - dtitle: "Programming Assignment: DNA Mutations Due"
+    dlink: "Assignments/DNAMutations"
+    points: 100
+    rubricpath: "_pages/Assignments/Strings/asmt-dnamutations.md"
+  - dtitle: "Programming Assignment: The Iris Dataset Handed Out"
+    dlink: "Assignments/Iris"
+    points: 100
+    rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"
 - week: "12"
   date: "1"
   title: "Lab: Words with Classmates Continued"
@@ -734,6 +738,11 @@ schedule:
     dlink: "Assignments/ASCIIArt" 
     points: 100    
     rubricpath: "_pages/Assignments/2DArrays/asmt-asciiart.md"     
+  - dtitle: "Programming Assignment: The Iris Dataset First Draft Due"
+    dlink: "Assignments/Iris"
+    points: 21
+    rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"
+    rubricsection: first_draft
 - week: "13"
   date: "1"
   title: "Workshop: ASCII Art Assignment"
@@ -754,11 +763,6 @@ schedule:
     dlink: "Projects/Final"    
     points: 10   
     submission_types: "written"     
-  - dtitle: "Programming Assignment: ASCII Art First Draft Due"
-    dlink: "Assignments/ASCIIArt"
-    points: 21
-    rubricpath: "_pages/Assignments/2DArrays/asmt-asciiart.md"
-    rubricsection: first_draft
 - week: "13"
   date: "3" 
   title: "Lists Workshop"
@@ -784,18 +788,19 @@ schedule:
     dlink: "Labs/DropLowest"
     points: 100
     rubricpath: "_pages/Labs/Searching/lab-droplow.md"
+  - dtitle: "Programming Assignment: The Iris Dataset Due"
+    dlink: "Assignments/Iris"
+    points: 100
+    rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"
+  - dtitle: "Programming Assignment: ASCII Art First Draft Due"
+    dlink: "Assignments/ASCIIArt"
+    points: 21
+    rubricpath: "_pages/Assignments/2DArrays/asmt-asciiart.md"
+    rubricsection: first_draft
 - week: "14"
   date: "1"
   title: "Workshop: Iris Dataset Assignment"  
   deliverables: 
-  - dtitle: "Programming Assignment: ASCII Art Due"
-    dlink: "Assignments/ASCIIArt" 
-    points: 100  
-    rubricpath: "_pages/Assignments/2DArrays/asmt-asciiart.md"  
-  - dtitle: "Programming Assignment: The Iris Dataset Handed Out"
-    dlink: "Assignments/Iris"      
-    points: 100
-    rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"     
   - dtitle: "Lab: Code Review Due"
     dlink: "Labs/CodeReview"
     points: 100
@@ -818,12 +823,6 @@ schedule:
     rlink: "https://docs.python.org/3/tutorial/classes.html"
   - rtitle: "Python std: dataclasses"
     rlink: "https://docs.python.org/3/library/dataclasses.html"
-  deliverables:
-    - dtitle: "Programming Assignment: The Iris Dataset First Draft Due"
-      dlink: "Assignments/Iris"
-      points: 21
-      rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"
-      rubricsection: first_draft
 - week: "14"
   date: "3"
   title: "Algorithms: Sorting"
@@ -845,15 +844,16 @@ schedule:
   readings:
   - rtitle: "Python Tutorial: Defining Functions"
     rlink: "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+  deliverables:
+  - dtitle: "Programming Assignment: ASCII Art Due"
+    dlink: "Assignments/ASCIIArt"
+    points: 100
+    rubricpath: "_pages/Assignments/2DArrays/asmt-asciiart.md"
 - week: "15"
   date: "1"
   title: "Final Project Group Workshop"
   deliverables:
-  - dtitle: "Programming Assignment: The Iris Dataset Due"
-    dlink: "Assignments/Iris"
-    points: 100 
-    rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"                
-  - dtitle: "Final Project: Project and Presentation Due"
+  - dtitle: "Final Project: Due"
     dlink: "Projects/Final"    
     points: 100  
     rubricpath: "_pages/Projects/proj-final.md"
