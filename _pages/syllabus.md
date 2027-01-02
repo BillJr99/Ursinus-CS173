@@ -426,7 +426,7 @@ schedule:
     rubricpath: "_pages/Labs/Functions/lab-averagingfunctions.md"
   - dtitle: "Programming Assignment: Audio Synthesis with Functions First Draft Due"
     dlink: "Assignments/MIDI"
-    points: 9
+    points: 21
     rubricpath: "_pages/Assignments/Functions/asmt-midi.md"
     rubricsection: first_draft
 - week: "5"
@@ -482,7 +482,7 @@ schedule:
     points: 40    
   - dtitle: "Programming Assignment: Drawing Faces First Draft Due"
     dlink: "Assignments/Faces"
-    points: 9
+    points: 21
     rubricpath: "_pages/Assignments/Functions/asmt-faces.md"
     rubricsection: first_draft
 - week: "6"
@@ -559,7 +559,7 @@ schedule:
     rubricpath: "_pages/Labs/Testing/lab-financialaidcalculator.md"    
   - dtitle: "Programming Assignment: Mini Crypto First Draft Due"
     dlink: "Assignments/MiniCrypto"
-    points: 9
+    points: 21
     rubricpath: "_pages/Assignments/Iteration/asmt-minicrypto.md"
     rubricsection: first_draft
 - week: "9"
@@ -621,7 +621,7 @@ schedule:
     submission_types: "onpaper"    
   - dtitle: "Programming Assignment: DNA Mutations First Draft Due"
     dlink: "Assignments/DNAMutations"
-    points: 9
+    points: 21
     rubricpath: "_pages/Assignments/Strings/asmt-dnamutations.md"
     rubricsection: first_draft
 - week: "10"
@@ -692,7 +692,7 @@ schedule:
     rubricpath: "_pages/Assignments/Participation/participation-selfassessment.md"
   - dtitle: "Programming Assignment: Guitar String Synthesis First Draft Due"
     dlink: "Assignments/GuitarStringSynth"
-    points: 9
+    points: 21
     rubricpath: "_pages/Assignments/Arrays/asmt-guitarstringsynth.md"
     rubricsection: first_draft
 - week: "12"
@@ -749,7 +749,7 @@ schedule:
     submission_types: "written"     
   - dtitle: "Programming Assignment: ASCII Art First Draft Due"
     dlink: "Assignments/ASCIIArt"
-    points: 9
+    points: 21
     rubricpath: "_pages/Assignments/2DArrays/asmt-asciiart.md"
     rubricsection: first_draft
 - week: "13"
@@ -805,7 +805,7 @@ schedule:
   deliverables:
     - dtitle: "Programming Assignment: Iris Dataset First Draft Due"
       dlink: "Assignments/Iris"
-      points: 9
+      points: 21
       rubricpath: "_pages/Assignments/Arrays/asmt-iris.md"
       rubricsection: first_draft
 - week: "14"
