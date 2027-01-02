@@ -242,7 +242,16 @@ a=false b=true same=true
 a=false b=false same=true
 ```
 
-(You have not seen `for` yet; it repeats the block for each value. We will meet it soon.) A table of every combination like this is called a *truth table*. For which values of `a` and `b` is `a || b` false?
+(You have not seen `for` yet; it repeats the block for each value. We will meet it soon.) A table of every combination like this is called a *truth table*:
+
+| `a` | `b` | `a && b` | `a \|\| b` |
+|-|-|-|-|
+| false | false | false | false |
+| false | true | false | true |
+| true | false | false | true |
+| true | true | true | true |
+
+For which values of `a` and `b` is `a || b` false?
 
 # Part 6: Putting It Together
 

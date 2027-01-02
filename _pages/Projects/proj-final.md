@@ -172,6 +172,8 @@ Push what you have by the first draft due date: the plan and team roles, a worki
 
 ### A sample layout
 
+Copy this layout into your repository and get the Dockerfile running before you design the program; a working start beats a detailed plan that does not run.
+
 ```
 myproject/
   README.md

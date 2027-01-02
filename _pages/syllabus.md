@@ -935,6 +935,10 @@ Computer science is the study of how machines interact with data and the way in 
 - How to efficiently store and manipulate records.
 - How to make simple video games.
 
+## Ways to Learn and to Show What You Know
+
+Each week pairs an in-class activity deck, such as [the terminal walk-through](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-setup.md), with a hands-on [lab](Labs/Setup); readings including [The Rust Programming Language](https://doc.rust-lang.org/book/) and [The Python Tutorial](https://docs.python.org/3/tutorial/) cover the same ideas in book form. Labs fade their help so you can start from a worked example or from a goal, and many close with a self-check drawn from their rubric. When you want a person, [office hours](https://app.cal.com/billmongan/10min) and the [computer science tutoring center](https://web.archive.org/web/20220517164212/https://ursinus.edu/offices/institute-for-student-success/tutoring-services/computer-science-group-tutoring/) are there, and the [final project](Projects/Final) lets you choose a topic and a role.
+
 ### Languages and the Road to CS174
 
 The first two thirds of the course use Rust. Rust makes you say what kind of data you have and what happens to it, and its compiler explains your mistakes clearly, which makes it a good first language for learning how programs really work. Starting around week 10, we move to Python, where the same ideas (types, functions, loops, strings) take less typing, and we use it for lists, dictionaries, files, searching, sorting, and recursion. Seeing one idea in two languages is part of the point: you learn the idea, not the syntax.
