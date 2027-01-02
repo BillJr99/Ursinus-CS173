@@ -196,12 +196,6 @@ $4 = 0.33333333333333331
 
 A debugger shows you the *state* at one moment. Notice that in the last command we calculated a value that the program never computed, to check that our fix would work before we typed it.
 
-Which command shows every variable in the function you are stopped in?
-
-[( )] `next`
-[(X)] `info locals`
-[( )] `continue`
-
 # Part 5: Your Turn
 
 ## Do

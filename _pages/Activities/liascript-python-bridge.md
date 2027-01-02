@@ -142,7 +142,6 @@ Liftoff!
 | Rust | Python |
 |-|-|
 | `fn f(x: i32) -> i32 { ... }` | `def f(x):` followed by an indented body |
-| `else if` | `elif` |
 | `/// doc comment` | a *docstring*: a string in triple quotes as the first line of the function |
 | `// comment` | `# comment` |
 | `loop { ... break; }` | `while True:` and `break` |

@@ -75,7 +75,7 @@ $ git log --oneline
 
 The `.gitignore` file lists things `git` should not track: `target/` is where Rust puts files it builds, and `__pycache__/` is where Python puts its caches. You never want those in a repo.
 
-`git add` chooses what goes into the next snapshot. `git commit` takes it. `git log --oneline` shows the snapshots, newest first. `git status` tells you what has changed since the last one; run it often.
+`git add` chooses which changes go into the next snapshot. `git commit` takes it. `git log --oneline` shows the snapshots, newest first. `git status` tells you what has changed since the last one; run it often.
 
 What does `git add` do?
 
