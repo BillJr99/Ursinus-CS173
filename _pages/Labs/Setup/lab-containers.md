@@ -125,8 +125,8 @@ Open the [walk-through](https://www.billmongan.com/LiaScript/?https://raw.github
 1. **Install Docker.** Use Docker Desktop on macOS or Windows, and Docker Engine on Linux. On Windows, install Ubuntu on WSL2 first and work from the Ubuntu terminal. Check it with `docker --version`.
 2. **Run hello-world.** `docker run --rm hello-world` downloads a tiny image, prints a greeting, and deletes the container. The `--rm` is the important part.
 3. **Add the course image.** In your `cs173-labs` repository, make the files `.devcontainer/Dockerfile` and `.devcontainer/devcontainer.json` from the walk-through. Build the image once with `docker build -t cs173 .devcontainer`. Check it with `docker images`.
-4. **Run a Rust project.** From the repository root, run `run cargo new hello`. Open `hello/src/main.rs` in `vim` and change the message so that it greets you by name. Then `cd hello` and run `../run cargo run`.
-5. **Run a Python program.** Make `py/hello.py` and `py/total.py` in `vim`. Then `cd py` and run `../run python3 hello.py` and `../run python3 total.py`.
+4. **Run a Rust project.** From the repository root, run `docker run --rm -v "$PWD":/work -w /work cs173 cargo new hello`. Open `hello/src/main.rs` in `vim` and change the message so that it greets you by name. Then `cd hello` and run `docker run --rm -v "$PWD":/work -w /work cs173 cargo run`.
+5. **Run a Python program.** Make `py/hello.py` and `py/total.py` in `vim`. Then `cd py` and run `docker run --rm -v "$PWD":/work -w /work cs173 python3 hello.py` and the same command with `total.py`.
 6. **See what stays.** From `py/`, write a file into the shared folder and install a small package into the container, then look at both after the container exits.
 7. **Make the run script.** Create `run` and `run.ps1` at the repository root from the walk-through, and make `run` executable with `chmod +x run`.
 8. **Open a Codespace.** Open your repository in a GitHub Codespace. It builds the same Dockerfile, so the tools are already there.
