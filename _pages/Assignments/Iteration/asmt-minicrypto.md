@@ -161,7 +161,9 @@ Read the [Iteration walk-through](https://www.billmongan.com/LiaScript/?https://
 
 ## What to Do
 
-In your `cs173-labs` repository, make `cargo new minicrypto` inside a folder `crypto`. Download [`rsamath.rs`]({{ site.baseurl }}/files/asmt-minicrypto-rust/rsamath.rs) into `src`, and start `main.rs` with `mod rsamath; use rsamath::{coprime, endecrypt, mod_inverse};`. Do not edit `rsamath.rs`. It provides the arithmetic:
+Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `run cargo run`.
+
+In your `cs173-labs` repository, make `run cargo new minicrypto` inside a folder `crypto`. Download [`rsamath.rs`]({{ site.baseurl }}/files/asmt-minicrypto-rust/rsamath.rs) into `src`, and start `main.rs` with `mod rsamath; use rsamath::{coprime, endecrypt, mod_inverse};`. Do not edit `rsamath.rs`. It provides the arithmetic:
 
 | Function | What it does |
 |-|-|
@@ -223,7 +225,7 @@ The rubric counts each step of the algorithm, your test, your partner exchange, 
 
 ## Self-Check
 
-- [ ] `cargo test` passes, and `cargo run` round-trips a message.
+- [ ] `run cargo test` passes, and `run cargo run` round-trips a message.
 - [ ] `C` is larger than 255, and `A` and `B` are prime (checked by `is_prime`).
 - [ ] Only the public key appears in the README and the commits.
 - [ ] You decrypted a partner's message.

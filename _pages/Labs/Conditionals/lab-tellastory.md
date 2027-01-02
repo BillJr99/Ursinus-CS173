@@ -110,9 +110,9 @@ Read the [Booleans and Conditionals walk-through](https://www.billmongan.com/Lia
 
 ## What to Do
 
-Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `../run cargo run`.
+Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `run cargo run`.
 
-In your `cs173-labs` repository, make `../run cargo new venn` and `../run cargo new story` inside a folder `conditionals`.
+In your `cs173-labs` repository, make `run cargo new venn` and `run cargo new story` inside a folder `conditionals`.
 
 ### Part 1: Implementing a Venn Diagram
 
@@ -185,8 +185,8 @@ Then `let door = ask("Do you open the red door or the blue door?");` stores the 
 
 ### Hints
 
-- Check your formatting with `cargo fmt`, and read any warnings from `cargo build`.
-- To try a path without typing, send input to your program: `printf 'red\nyes\n' | cargo run`.
+- Check your formatting with `run cargo fmt`, and read any warnings from `run cargo build`.
+- To try a path without typing, send input to your program: `printf 'red\nyes\n' | run cargo run`.
 
 ## What to Turn In
 
@@ -201,7 +201,7 @@ The rubric counts the diagram, the boolean variables, the conditionals, the stor
 - [ ] Each of the eight regions can be reached, and you tried each.
 - [ ] The story has at least three inputs, and each changes what happens.
 - [ ] You typed an unexpected answer at each prompt, and nothing crashed.
-- [ ] `cargo fmt` and `cargo build` run with no warnings.
+- [ ] `run cargo fmt` and `run cargo build` run with no warnings.
 - [ ] `git status` is clean, and no `target/` is committed.
 
 [^1]: Developed by [Prof. Chris Tralie](https://www.ctralie.com/) and adapted from a Java version.

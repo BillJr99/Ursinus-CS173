@@ -112,13 +112,13 @@ Read the [Debugging walk-through](https://www.billmongan.com/LiaScript/?https://
 
 ## What to Do
 
-Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `../run cargo run`.
+Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `run cargo run`.
 
 In your `cs173-labs` repository, make a folder `debugging` with three Cargo projects: `slope`, `celsius`, and `seats`. Start a file `debugging/DEBUGGING.md`, and record each bug as you go with these headings: **What I expected**, **What happened**, **My guess**, **Evidence**, **Fix**, and **Why the fix works**.
 
 ### Bug 1: slope (walked through)
 
-1. Make the project: `../run cargo new slope`. Type the slope program from the walk-through (the first one, with the comment at the top) into `src/main.rs`, and run it. It prints `The slope is 0`.
+1. Make the project: `run cargo new slope`. Type the slope program from the walk-through (the first one, with the comment at the top) into `src/main.rs`, and run `run cargo run`. It prints `The slope is 0`.
 2. Write your guess in the log before you look at anything else.
 3. Add `dbg!` around `ydiff` and `xdiff`, run it, and put the output in the log. Explain what each value tells you.
 4. Run the program in `gdb`: `break src/main.rs:10`, `run`, `print xdiff`, `print ydiff`, `next`, `next`, `print slope`. Paste the session into the log, and explain it.
@@ -126,7 +126,7 @@ In your `cs173-labs` repository, make a folder `debugging` with three Cargo proj
 
 ### Bug 2: Celsius to Fahrenheit (a table to fill in)
 
-Make `cargo new celsius` and type in the program from the end of the walk-through. For 40 degrees Celsius, the correct answer is 104. Fill in this table in your log:
+Make `run cargo new celsius` and type in the program from the end of the walk-through. For 40 degrees Celsius, the correct answer is 104. Fill in this table in your log:
 
 | Step | Your entry |
 |-|-|
@@ -136,11 +136,11 @@ Make `cargo new celsius` and type in the program from the end of the walk-throug
 | The value of `9 / 5` | ____ (print it) |
 | Fix | ____ |
 
-Fix the program, and add a unit test (see the testing walk-through) that checks 40 C is 104 F and 0 C is 32 F. Move the conversion into a function `to_fahrenheit(celsius: f64) -> f64` so that you can test it. Run `cargo test`.
+Fix the program, and add a unit test (see the testing walk-through) that checks 40 C is 104 F and 0 C is 32 F. Move the conversion into a function `to_fahrenheit(celsius: f64) -> f64` so that you can test it. Run `run cargo test`.
 
 ### Bug 3: seats_left (goal only)
 
-Make `cargo new seats` and type in the `seats_left` program from the walk-through. It panics with `attempt to subtract with overflow` when more students are enrolled than seats. Your goal: change the function so that it handles that case, without a panic. There is more than one reasonable answer: return `0`, or return an `Option` (`None` when over capacity). Choose one, and explain in your log why. Write tests for a normal case, the exactly-full case, and the over-capacity case.
+Make `run cargo new seats` and type in the `seats_left` program from the walk-through. It panics with `attempt to subtract with overflow` when more students are enrolled than seats. Your goal: change the function so that it handles that case, without a panic. There is more than one reasonable answer: return `0`, or return an `Option` (`None` when over capacity). Choose one, and explain in your log why. Write tests for a normal case, the exactly-full case, and the over-capacity case.
 
 ## What to Turn In
 
@@ -153,7 +153,7 @@ The rubric counts each bug (the cause, the evidence, and the fix), your log, you
 ## Self-Check
 
 - [ ] Each bug has a guess in the log that was written before the fix.
-- [ ] `cargo test` passes in `celsius` and `seats`.
+- [ ] `run cargo test` passes in `celsius` and `seats`.
 - [ ] The `dbg!` calls are gone from the finished code.
 - [ ] `git status` is clean, and no `target/` is committed.
 - [ ] You can explain each fix in one sentence.

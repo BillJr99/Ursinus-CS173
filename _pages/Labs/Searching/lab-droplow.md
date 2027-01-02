@@ -111,7 +111,7 @@ Read the [Lists and Dictionaries walk-through](https://www.billmongan.com/LiaScr
 
 ## What to Do
 
-Run every `python3`, `pytest`, `ruff`, and `pip` command in the course container from [Lab 2](Containers), with the `run` script: from a project folder, `../run python3 ...`.
+Run every `python3`, `pytest`, `ruff`, and `pip` command in the course container from [Lab 2](Containers), with the `run` script: from a project folder, `run python3 ...`.
 
 
 In your `cs173-labs` repository, make `searching/droplow` with `droplow.py` and `test_droplow.py`.

@@ -155,10 +155,10 @@ A substring such as `ACTG` might appear later in the chain in the form of its co
 
 ## What to Do
 
-Run every `python3`, `pytest`, `ruff`, and `pip` command in the course container from [Lab 2](Containers), with the `run` script: from a project folder, `../run python3 ...`.
+Run every `python3`, `pytest`, `ruff`, and `pip` command in the course container from [Lab 2](Containers), with the `run` script: from a project folder, `run python3 ...`.
 
 
-In your `cs173-labs` repository, make a folder `strings/dna` with `dna.py` and `test_dna.py`. Make a virtual environment, and `pip install pytest ruff`. Write a test before each function, watch it fail, and then write the function.
+In your `cs173-labs` repository, make a folder `strings/dna` with `dna.py` and `test_dna.py`. The course container already has `pytest` and `ruff`. A `pip install` you run inside the container is gone when the container exits, because the container is thrown away, so use the image's own tools. Write a test before each function, watch it fail, and then write the function.
 
 ### Part 1: Percent Difference (worked example)
 

@@ -122,19 +122,19 @@ So <span>\\(\pi \approx 4 \times \frac{\text{points inside the circle}}{\text{to
 
 ## What to Do
 
-Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `../run cargo run`.
+Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `run cargo run`.
 
-In your `cs173-labs` repository, make `../run cargo new montecarlo` inside a folder `iteration`.
+In your `cs173-labs` repository, make `run cargo new montecarlo` inside a folder `iteration`.
 
 ### Step 1: Add a library (given in full)
 
 Rust programs use libraries called *crates*. Rust's standard library has no random numbers, so you will use the popular `rand` crate. In your project folder, run:
 
 ```
-cargo add rand
+run cargo add rand
 ```
 
-This adds a line to the `[dependencies]` section of `Cargo.toml`, such as `rand = "0.10"`. The next `cargo build` downloads and compiles the crate for you. Then find out how to use it, which is a skill that you will use for the rest of your career: open [docs.rs/rand](https://docs.rs/rand), and read the front page. Find the function `rand::rng()` and the method `random()`. Use them like this:
+This adds a line to the `[dependencies]` section of `Cargo.toml`, such as `rand = "0.10"`. The next `run cargo build` downloads and compiles the crate for you. Then find out how to use it, which is a skill that you will use for the rest of your career: open [docs.rs/rand](https://docs.rs/rand), and read the front page. Find the function `rand::rng()` and the method `random()`. Use them like this:
 
 ```rust
 use rand::RngExt;
@@ -190,7 +190,7 @@ The rubric counts the geometry, the loop, the function, the experiment, your ana
 
 ## Self-Check
 
-- [ ] `cargo run` prints six estimates, each near 3.14, and `cargo test` passes.
+- [ ] `run cargo run` prints six estimates, each near 3.14, and `run cargo test` passes.
 - [ ] There is one loop for the points and one for the sizes, and no repeated code.
 - [ ] Your README has the table and answers every bolded question.
 - [ ] `git status` is clean, and no `target/` is committed.

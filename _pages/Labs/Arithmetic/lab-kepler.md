@@ -171,13 +171,13 @@ let square_root_of_area = area.sqrt();
 
 ## What to Do
 
-Run every `cargo` command in the course container from [Lab 2](Containers): from the repository root use `run cargo new`, and from a project folder use `../run cargo run`.
+Run every `cargo` command in the course container from [Lab 2](Containers): from the repository root use `run cargo new`, and from a project folder use `run cargo run`.
 
 Compute the parts of the formula one at a time, rather than all in one line: the numerator, then the denominator, then the quotient, then the square root. Short steps with good names are easier to read, to check, and to fix. This lab gives you less help as it goes.
 
 ### Mercury (given in full)
 
-Make a project with `run cargo new kepler` inside your `cs173-labs` repository. Type this program into `src/main.rs`, read each line, and run it with `cargo run`:
+Make a project with `run cargo new kepler` inside your `cs173-labs` repository. Type this program into `src/main.rs`, read each line, and run it with `run cargo run`:
 
 ```rust
 // Kepler's Third Law: the orbital period of Mercury, in Earth days.
@@ -230,7 +230,7 @@ Add Venus to the same program, below Mercury. Reuse the constants, and fill in t
 
 Repeat the process for each of the remaining planets, so that your program prints the orbital period in days for all nine bodies in the table. For now, copy and paste your code and change the values, and we will learn an easier way soon. Which variables are different for each planet? Which are the same for all of them? **Answer in your README.**
 
-Comment your code to say what you are doing, using `//`, and format it with `cargo fmt`.
+Comment your code to say what you are doing, using `//`, and format it with `run cargo fmt`.
 
 ## What to Turn In
 
@@ -242,7 +242,7 @@ The rubric above counts whether your program computes each planet's period corre
 
 ## Self-Check
 
-- [ ] `cargo run` prints nine periods that are each close to the table's value.
+- [ ] `run cargo run` prints nine periods that are each close to the table's value.
 - [ ] Constants are named in capitals, and the same constants are used for every planet.
 - [ ] No planet's calculation is a single long line; the numerator and denominator have their own names.
 - [ ] `git status` is clean, and `target/` is not committed.

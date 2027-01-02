@@ -111,12 +111,12 @@ Read the [Testing walk-through](https://www.billmongan.com/LiaScript/?https://ra
 
 ## What to Do
 
-Run every `cargo` command in the course container from [Lab 2](Containers): from the `unit_testing_sample` folder use `../run cargo test`.
+Run every `cargo` command in the course container from [Lab 2](Containers): from the `unit_testing_sample` folder use `run cargo test`.
 
 Download the [starter project](../files/lab-unittesting/UnitTestingSampleRust.zip), unzip it, and put the `unit_testing_sample` folder in your `cs173-labs` repository. It contains `src/lib.rs`, which holds four functions. Read the comment above each function carefully to understand what it is supposed to do. **Each function has a bug.** You may find some by reading the code, but it is often easier to write a test that exposes a case where the function gives the wrong answer. Then fix the function, and watch your test turn green. Run your tests from inside the project folder with:
 
 ```bash
-../run cargo test
+run cargo test
 ```
 
 This lab gives you less help as it goes: the first function is walked through in full, the second has blanks, and the last two are yours.
@@ -142,7 +142,7 @@ mod tests {
 }
 ```
 
-Run `cargo test`. One test passes and one fails. Why does a function that only compares the lengths of the two strings pass the first test? **In your README, explain what the failing test told you about the bug.** Fix `string_equals`, and run the tests again.
+Run `run cargo test`. One test passes and one fails. Why does a function that only compares the lengths of the two strings pass the first test? **In your README, explain what the failing test told you about the bug.** Fix `string_equals`, and run the tests again.
 
 ### 2. fizz_buzz (blanks)
 
@@ -194,7 +194,7 @@ The rubric below counts the fixed functions, the quality of your test cases (inc
 
 ## Self-Check
 
-- [ ] `cargo test` reports every test passing.
+- [ ] `run cargo test` reports every test passing.
 - [ ] Each function has at least two tests, and at least one is a boundary or edge case.
 - [ ] You wrote each test before you fixed the function it tests, and you saw it fail first.
 - [ ] `git status` is clean and `git log --oneline` shows commits for each function.

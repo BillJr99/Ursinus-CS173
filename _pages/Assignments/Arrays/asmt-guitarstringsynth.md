@@ -153,10 +153,10 @@ A computer stores sound as a list of *samples*, numbers for the air pressure at 
 
 ## What to Do
 
-Run every `python3`, `pytest`, `ruff`, and `pip` command in the course container from [Lab 2](Containers), with the `run` script: from a project folder, `../run python3 ...`.
+Run every `python3`, `pytest`, `ruff`, and `pip` command in the course container from [Lab 2](Containers), with the `run` script: from a project folder, `run python3 ...`.
 
 
-In your `cs173-labs` repository, make `arrays/guitar` with `guitar.py` and `test_guitar.py`. Make a virtual environment, and run `pip install numpy matplotlib pytest ruff`. Write each test before its function. The libraries `numpy` (arrays of numbers) and `matplotlib` (plots) are the same tools that scientists and engineers use for sound and data; the standard `random`, `wave`, and `collections` modules are already in Python.
+In your `cs173-labs` repository, make `arrays/guitar` with `guitar.py` and `test_guitar.py`. The course container already has `numpy`, `matplotlib`, `pytest` and `ruff`. A `pip install` you run inside the container is gone when the container exits, because the container is thrown away, so use the image's own tools. Write each test before its function. The libraries `numpy` (arrays of numbers) and `matplotlib` (plots) are the same tools that scientists and engineers use for sound and data; the standard `random`, `wave`, and `collections` modules are already in Python.
 
 ### Part 1: The period (formula given)
 

@@ -175,7 +175,7 @@ fn main() {
 }
 ```
 
-Run it with `cargo run`, and type `left`. It prints:
+Run it with `run cargo run`, and type `left`. It prints:
 
 ```
 You enter a dark cave. Go left or right?

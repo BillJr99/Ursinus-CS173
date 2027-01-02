@@ -187,7 +187,7 @@ myproject/
     test_records.py
 ```
 
-A starting `Dockerfile` (read it, and ask for help if any line is unclear):
+A starting `Dockerfile` (read it, and ask for help if any line is unclear). The `pip install` here runs when the image is built, so it stays in the image. That is different from a `pip install` you run inside the throwaway course container, which is gone when the container exits:
 
 ```
 FROM python:3.12-slim

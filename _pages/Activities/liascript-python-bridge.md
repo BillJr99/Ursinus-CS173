@@ -186,7 +186,7 @@ You will want code that other people wrote: for plots, for data, for tests. Each
 
 ## Do
 
-A *virtual environment* is a private folder of packages for one project. The course container from [Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers) is the same idea with a whole private computer around it, and every command below works inside it:
+A *virtual environment* is a private folder of packages for one project. The course container from [Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers) is the same idea with a whole private computer around it. It already has `pytest`, `ruff`, `numpy` and `matplotlib`, so you do not install them; a `pip install` you run inside the container is gone when the container exits, because the container is thrown away. If you do make a virtual environment inside the container, the commands are:
 
 ```bash
 $ python3 -m venv .venv
@@ -252,11 +252,7 @@ notes/week1.txt
 - `json` and `csv` read and write common data formats, and `pathlib.Path` builds file paths that work on every operating system.
 - Read about any of them at [docs.python.org/3/library](https://docs.python.org/3/library/), as you read docs.rs for Rust.
 
-Other libraries are *packages* that you install with `pip` into your virtual environment. Two that you will use are `numpy` (fast math on whole lists of numbers at once) and `matplotlib` (plots):
-
-```bash
-(.venv) $ pip install numpy matplotlib
-```
+Other libraries are *packages*. The course image already has the two you will use, `numpy` (fast math on whole lists of numbers at once) and `matplotlib` (plots), so you do not install them:
 
 ```python
 import numpy as np

@@ -125,9 +125,9 @@ If assignments are 40% of the grade and labs are 60%, and your assignment averag
 
 ## What to Do
 
-Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `../run cargo run`.
+Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `run cargo run`.
 
-In your `cs173-labs` repository, make `../run cargo new grades` inside a folder `functions`.
+In your `cs173-labs` repository, make `run cargo new grades` inside a folder `functions`.
 
 ### Step 1: The Program Without Functions
 
@@ -180,7 +180,7 @@ The rubric counts each function, your doc comments and tests, and the submission
 
 ## Self-Check
 
-- [ ] `cargo test` passes, and `cargo run` prints the same course grade as Step 1.
+- [ ] `run cargo test` passes, and `run cargo run` prints the same course grade as Step 1.
 - [ ] No grade is divided as a whole number.
 - [ ] Only `compute_average` is left, and it is called for every average.
 - [ ] Every function has a doc comment.

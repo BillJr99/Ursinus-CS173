@@ -90,7 +90,7 @@ thread 'main' (2) panicked at src/main.rs:2:5:
 attempt to subtract with overflow
 ```
 
-The first line worked. The second panicked: `u32` cannot be negative, and `30 - 34` would be. The message gives the file, line, and column. Run with `RUST_BACKTRACE=1 cargo run` to see which function called which. What should the function do when more students are enrolled than seats? That is a decision, not a bug in the arithmetic.
+The first line worked. The second panicked: `u32` cannot be negative, and `30 - 34` would be. The message gives the file, line, and column. Run it as `run sh -c 'RUST_BACKTRACE=1 cargo run'` to see which function called which. What should the function do when more students are enrolled than seats? That is a decision, not a bug in the arithmetic.
 
 Which line does a panic message point to?
 
@@ -164,8 +164,8 @@ The inputs are right. Both are whole numbers, so `1 / 3` is whole-number divisio
 Build with debug information (the default for `cargo build`), then start the debugger on the program. Run both inside the course container, with the `run` script from [Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers):
 
 ```
-$ ../run cargo build
-$ ../run gdb target/debug/slope
+$ run cargo build
+$ run gdb target/debug/slope
 (gdb) break src/main.rs:10
 (gdb) run
 Breakpoint 1, slope::main () at src/main.rs:10

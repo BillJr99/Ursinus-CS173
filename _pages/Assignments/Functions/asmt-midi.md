@@ -148,7 +148,9 @@ Read the [Functions walk-through](https://www.billmongan.com/LiaScript/?https://
 
 ## What to Do
 
-Make a Cargo project `audio` in your `cs173-labs` repository (`cargo new audio`). Download [`wav.rs`]({{ site.baseurl }}/files/asmt-audio/wav.rs) and [`main.rs`]({{ site.baseurl }}/files/asmt-audio/main.rs), put them in `audio/src` (replace the `main.rs` that Cargo made), and run `cargo run`. It writes `melody.wav`, a half-second A note. Play it with any audio player. (Do not edit `wav.rs`.)
+Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `run cargo run`.
+
+Make a Cargo project `audio` in your `cs173-labs` repository (`run cargo new audio`). Download [`wav.rs`]({{ site.baseurl }}/files/asmt-audio/wav.rs) and [`main.rs`]({{ site.baseurl }}/files/asmt-audio/main.rs), put them in `audio/src` (replace the `main.rs` that Cargo made), and run `run cargo run`. It writes `melody.wav`, a half-second A note. Play it with any audio player. (Do not edit `wav.rs`.)
 
 This assignment gives less help as it goes: Part 1 is given in full, Part 2 has the signatures, and Parts 3 and 4 are goals.
 
@@ -201,7 +203,7 @@ The rubric counts each function, your melody, whether the file plays, your tests
 
 ## Self-Check
 
-- [ ] `cargo test` passes and `cargo run` writes `melody.wav`.
+- [ ] `run cargo test` passes and `run cargo run` writes `melody.wav`.
 - [ ] You can play `melody.wav`.
 - [ ] Your melody has at least 16 notes, 4 pitches, 2 lengths, and a rest, and a phrase repeats.
 - [ ] No sample code is pasted more than once; repeated code is a function.

@@ -145,7 +145,7 @@ A *grayscale* image stores one number per pixel, from 0 (black) to 255 (white). 
 
 ## What to Do
 
-Run every `python3`, `pytest`, `ruff`, and `pip` command in the course container from [Lab 2](Containers), with the `run` script: from a project folder, `../run python3 ...`.
+Run every `python3`, `pytest`, `ruff`, and `pip` command in the course container from [Lab 2](Containers), with the `run` script: from a project folder, `run python3 ...`.
 
 
 In your `cs173-labs` repository, make `grids/ascii` with `ascii_art.py` and `test_ascii_art.py`. Download [`sample.pgm`]({{ site.baseurl }}/files/asmt-asciiart-py/sample.pgm) into the folder. It is a *PGM* image in text form: the first line is `P2`, then the width and height, then the maximum value, then every pixel.

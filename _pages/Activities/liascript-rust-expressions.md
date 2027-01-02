@@ -22,7 +22,7 @@ An *expression* is a piece of code that produces a value, like `6 + 4`. Programs
 - Use `f64` methods such as `sqrt` and `powi`.
 - Track a variable's value from one line to the next.
 
-> Every program on this page was compiled and run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published. Type each one yourself in a `cargo new` project.
+> Every program on this page was compiled and run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published. Type each one yourself in a project made with `run cargo new`.
 
 # Part 1: Operators
 

@@ -45,7 +45,7 @@ What do you expect it to print for a base of 5 and a height of 2?
 
 ## Do
 
-Make a project with `run cargo new area` from your repository root, put this in `src/main.rs`, and run it from the `area` folder with `../run cargo run`.
+Make a project with `run cargo new area` from your repository root, put this in `src/main.rs`, and run it from the `area` folder with `run cargo run`.
 
 ```
 0
@@ -83,7 +83,7 @@ mod tests {
 - `#[test]` marks a function as a test.
 - `assert_eq!(actual, expected)` checks that the two are equal, and stops the test with a message if they are not.
 
-Run `cargo test`:
+Run `run cargo test`:
 
 ```
 running 1 test
@@ -99,7 +99,7 @@ assertion `left == right` failed
  right: 5
 ```
 
-The number in parentheses and the line number may differ on your machine. Read the message from the bottom. `left` is what your function returned (0) and `right` is what the test expected (5). The test points at the line to look at. Now fix `triangle_area` so that it multiplies first, `base * height / 2`, and run `cargo test` again. It passes.
+The number in parentheses and the line number may differ on your machine. Read the message from the bottom. `left` is what your function returned (0) and `right` is what the test expected (5). The test points at the line to look at. Now fix `triangle_area` so that it multiplies first, `base * height / 2`, and run `run cargo test` again. It passes.
 
 Which side of the failure message is the value your function returned?
 

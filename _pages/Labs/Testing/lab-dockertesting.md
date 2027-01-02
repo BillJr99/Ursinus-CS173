@@ -13,17 +13,17 @@ info:
     - To write a small Dockerfile that builds and runs a project's tests
   rubric:
     - weight: 5
-      description: Docker Works (Part 1)
-      preemerging: Docker is not installed and no alternative is used
-      beginning: Docker runs, but the commands are not recorded
-      progressing: The hello-world command is recorded, with a minor error
-      proficient: docker --version and the hello-world run are recorded with --rm
+      description: Docker Works (Lab 2 proof)
+      preemerging: The Container proof is missing
+      beginning: Only one of docker --version and the hello-world run is pasted
+      progressing: Both are pasted, with a minor error
+      proficient: The README's Container proof has docker --version and the hello-world run, both with --rm
     - weight: 10
-      description: Isolation Explained (Part 2)
-      preemerging: The isolation demo was not run
-      beginning: The demo was run, but the README does not explain it
-      progressing: The README explains that the file vanished, without saying what is shared
-      proficient: The README explains what a container can and cannot change on your computer, using the demo
+      description: Isolation Explained (Lab 2 proof)
+      preemerging: The README does not explain the isolation demo
+      beginning: The README says the file vanished, without saying what is shared
+      progressing: The README explains what is shared, with one error
+      proficient: The README explains what a container can and cannot change on your computer, using Lab 2's demo
     - weight: 15
       description: Rust Tests in a Container (Part 3)
       preemerging: The tests were not run in a container
@@ -140,7 +140,7 @@ Lab 2 wrote a file into the shared folder and installed a package into the conta
 Go to the folder that holds your `unit_testing_sample` project (the one with `Cargo.toml`), and run the tests in the course container:
 
 ```bash
-../run cargo test
+run cargo test
 ```
 
 The `run` script from Lab 2 shares the current folder at `/work` and starts there, so the command is the same as:
@@ -199,7 +199,7 @@ Your goal: test a small Python function inside the course container.
 4. Run the tests in the `cs173` container. The image already has `pytest`, so you do not install anything:
 
 ```bash
-../run python3 -m pytest -q
+run python3 -m pytest -q
 ```
 
 5. Break one test on purpose and record the exit code.

@@ -128,9 +128,9 @@ Numbers in Rust have no commas, so write `40000.0`. If someone reports a negativ
 
 ## What to Do
 
-Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `../run cargo run`.
+Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `run cargo run`.
 
-In your `cs173-labs` repository, make `../run cargo new aid` inside a folder `testing`. This lab gives less help as it goes.
+In your `cs173-labs` repository, make `run cargo new aid` inside a folder `testing`. This lab gives less help as it goes.
 
 ### Part 1: The Function (signature given)
 
@@ -161,7 +161,7 @@ mod tests {
 }
 ```
 
-Your goal: write tests so that **every band, and both sides of every boundary**, has a test. A boundary is where the answer changes, like 19,999.99 and 20,000. Also test one child, no children, and a negative number of children. Run `cargo test` and watch the tests that you expect to fail, fail, before you make them pass.
+Your goal: write tests so that **every band, and both sides of every boundary**, has a test. A boundary is where the answer changes, like 19,999.99 and 20,000. Also test one child, no children, and a negative number of children. Run `run cargo test` and watch the tests that you expect to fail, fail, before you make them pass.
 
 ### Part 3: Reading Input (goal only)
 
@@ -177,7 +177,7 @@ The rubric counts each band of the rules, your input handling, and the quality o
 
 ## Self-Check
 
-- [ ] `cargo test` passes, and each test name says what it checks.
+- [ ] `run cargo test` passes, and each test name says what it checks.
 - [ ] Both sides of 20,000, 30,000, and 40,000 are tested.
 - [ ] A negative number of children gives 0, and typing `abc` does not panic.
 - [ ] `git status` is clean, and no `target/` is committed.

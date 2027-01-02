@@ -116,7 +116,7 @@ The [grading table of our syllabus](../#grading) gives a weight to each part of 
 
 ## What to Do
 
-Run every `python3`, `pytest`, `ruff`, and `pip` command in the course container from [Lab 2](Containers), with the `run` script: from a project folder, `../run python3 ...`.
+Run every `python3`, `pytest`, `ruff`, and `pip` command in the course container from [Lab 2](Containers), with the `run` script: from a project folder, `run python3 ...`.
 
 
 In your `cs173-labs` repository, make `arrays/grades` with `grades.py` and `test_grades.py`.
@@ -148,7 +148,7 @@ Write a program that makes a list of grades for each part of the syllabus, finds
 
 ### Step 4: Check with libraries (goal only)
 
-Python's standard `statistics` module has `mean`, and `numpy` has `np.average(values, weights=weights)`. Do not use them to replace your functions (the point of the lab is to write them). Instead, add two tests that compare your answers to theirs on a list of grades. Run `pip install numpy pytest` in your virtual environment first. **Why do programmers test their own code against a trusted library?**
+Python's standard `statistics` module has `mean`, and `numpy` has `np.average(values, weights=weights)`. Do not use them to replace your functions (the point of the lab is to write them). Instead, add two tests that compare your answers to theirs on a list of grades. The course container already has `numpy` and `pytest`, so no install is needed. **Why do programmers test their own code against a trusted library?**
 
 ## What to Turn In
 

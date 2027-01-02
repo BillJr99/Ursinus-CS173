@@ -21,7 +21,7 @@ A program is a list of instructions, written in a language the computer can turn
 - Declare variables with `let`, and say when you need `mut`.
 - Pick the right primitive type for a value.
 
-> Every program on this page was compiled and run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published, so the output shown is what you should get. Type each one yourself: make a project with `cargo new types`, put the code in `src/main.rs`, and run `cargo run`.
+> Every program on this page was compiled and run in the course container ([Lab 2](https://www.billmongan.com/Ursinus-CS173/Labs/Containers)) before it was published, so the output shown is what you should get. Type each one yourself: make a project with `run cargo new types`, put the code in `src/main.rs`, and run `run cargo run`.
 
 # Part 1: Hello, World
 

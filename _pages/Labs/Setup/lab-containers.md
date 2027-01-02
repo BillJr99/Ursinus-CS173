@@ -24,7 +24,7 @@ info:
       preemerging: No Dockerfile exists
       beginning: A Dockerfile exists but the image does not build
       progressing: The image builds, but a tool the course needs is missing
-      proficient: The Dockerfile builds as cs173 and holds Rust, Python, pytest, rustfmt, clippy, gdb and vim
+      proficient: The Dockerfile builds as cs173 and holds Rust, Python, pytest, ruff, numpy, matplotlib, rustfmt, clippy, gdb and vim
     - weight: 10
       description: Rust in the Container
       preemerging: No Rust project exists
@@ -42,19 +42,19 @@ info:
       preemerging: The question is not answered
       beginning: The README says files stay, without saying what does not
       progressing: The README explains what stays and what does not, with one error
-      proficient: The README explains that the shared folder stays and everything installed in the container is gone, using the demo
+      proficient: The README explains that the shared repository stays and everything installed in the container is gone, using the demo
     - weight: 5
       description: run Script
       preemerging: No run script exists
       beginning: A run script exists but does not start the container
       progressing: The run script works, with a minor error
-      proficient: The run script starts the container on the current folder and takes a command
+      proficient: The run script shares the repository, starts in the current folder, takes a command, and says so outside the repository
     - weight: 5
       description: Codespace
       preemerging: The image was not opened in a Codespace
       beginning: A Codespace was opened, but not from the course Dockerfile
       progressing: The Codespace opens the course image, with a minor issue
-      proficient: The same Dockerfile opens in a Codespace and the tools are present
+      proficient: The same Dockerfile opens in a Codespace, and the tools are present there
     - weight: 5
       description: Ownership on Linux
       preemerging: Files the container writes are owned by another user
@@ -106,7 +106,7 @@ info:
     - "What is the difference between an image and a container?"
     - "Why do we pass --rm, and what would happen without it?"
     - "Which of your files survive the container, and which do not?"
-    - "What do -v \"$PWD\":/work and -w /work do?"
+    - "What do the run script's -v and -w flags share and change?"
     - "Why do we run the container as your own user on Linux?"
 
 tags:
@@ -125,43 +125,52 @@ Open the [walk-through](https://www.billmongan.com/LiaScript/?https://raw.github
 1. **Install Docker.** Use Docker Desktop on macOS or Windows, and Docker Engine on Linux. On Windows, install Ubuntu on WSL2 first and work from the Ubuntu terminal. Check it with `docker --version`.
 2. **Run hello-world.** `docker run --rm hello-world` downloads a tiny image, prints a greeting, and deletes the container. The `--rm` is the important part.
 3. **Add the course image.** In your `cs173-labs` repository, make the files `.devcontainer/Dockerfile` and `.devcontainer/devcontainer.json` from the walk-through. Build the image once with `docker build -t cs173 .devcontainer`. Check it with `docker images`.
-4. **Run a Rust project.** From the repository root, run `docker run --rm -v "$PWD":/work -w /work cs173 cargo new hello`. Open `hello/src/main.rs` in `vim` and change the message so that it greets you by name. Then `cd hello` and run `docker run --rm -v "$PWD":/work -w /work cs173 cargo run`.
-5. **Run a Python program.** Make `py/hello.py` and `py/total.py` in `vim`. Then `cd py` and run `docker run --rm -v "$PWD":/work -w /work cs173 python3 hello.py` and the same command with `total.py`.
-6. **See what stays.** From `py/`, write a file into the shared folder and install a small package into the container, then look at both after the container exits.
-7. **Make the run script.** Create `run` and `run.ps1` at the repository root from the walk-through, and make `run` executable with `chmod +x run`.
-8. **Open a Codespace.** Open your repository in a GitHub Codespace. It builds the same Dockerfile, so the tools are already there.
-9. **Commit.** Add the `.devcontainer` files, the scripts, `hello/` and `py/`, then commit and push.
+4. **Make the run script.** Create `run` at the repository root from the walk-through and make it executable with `chmod +x run`. It shares the whole repository and starts in whatever folder you are in.
+5. **Put the repository on your PATH.** Add the repository root to `PATH` in `~/.bashrc` and `~/.zshrc`, so `run` works at any depth. Open a new terminal, then check it with `run rustc --version`.
+6. **Run a Rust project.** From anywhere in the repository, run `run cargo new hello`. Open `hello/src/main.rs` in `vim` and change the message so that it greets you by name. Then `cd hello` and run `run cargo run`.
+7. **Run a Python program.** Make `py/hello.py` and `py/total.py` in `vim`. Then `cd py` and run `run python3 hello.py` and `run python3 total.py`.
+8. **See what stays.** From `py/`, write a file into the repository and install a small package into the container, then look at both after the container exits. Delete the file you wrote.
+9. **Open a Codespace.** Open your repository in a GitHub Codespace built from `.devcontainer/Dockerfile`, so the tools are already there.
+10. **Commit.** Add the `.devcontainer` files, `run`, `hello/` and `py/`, then commit and push.
 
-If your laptop will not run Docker at all, the Codespace is the backup: it builds the same image and shares the same repository.
+If your laptop will not run Docker at all, a Codespace built from the course Dockerfile is the backup: it *is* the course container, so `run cargo run` runs the command directly.
 
 ## What to Turn In
 
 Push your work, then submit the address of your repository (it looks like `https://github.com/your-username/cs173-labs`). Your repository must contain:
 
 - `.devcontainer/Dockerfile` and `.devcontainer/devcontainer.json`
-- `run` and `run.ps1`
+- `run`
 - `hello/`, the Rust project (with its `Cargo.toml` and `src/main.rs`, and without `target/`)
 - `py/hello.py` and `py/total.py`
-- `README.md`, with your answers to the questions below
+- `README.md`, with a **Container proof** section and your answers to the questions below
+
+The **Container proof** section is what the rubric grades. Paste, with each command shown above its output:
+
+- `docker --version`
+- the `docker run --rm hello-world` greeting
+- the tool versions from the image: `rustc`, `cargo`, `python3`, `pytest`, `ruff`, `numpy`, `matplotlib`, `rustfmt`, `clippy`, `gdb` and `vim`
+- the same tool versions from inside the Codespace
 
 Answer these questions in your `README.md`:
 
 - What is the difference between an image and a container?
 - Why do we pass `--rm`, and what would happen without it?
 - Which of your files survive the container, and which do not?
-- What do `-v "$PWD":/work` and `-w /work` do?
+- What do the run script's `-v` and `-w` flags share and change?
 - Why do we run the container as your own user on Linux?
 
 ## How It Is Graded
 
-The rubric counts your Docker install, the course image, your Rust and Python runs, your explanation of what persists, and your submission. Labs may be revised until the Friday of the week they are due.
+The rubric counts your Docker install, the course image, your Rust and Python runs, your explanation of what persists, your `run` script, and your submission. Labs may be revised until the Friday of the week they are due.
 
 ## Self-Check
 
 - [ ] `docker run --rm hello-world` prints `Hello from Docker!`.
 - [ ] `docker images` lists `cs173`.
-- [ ] `cargo run` inside the container greets you by name.
-- [ ] `python3 py/total.py` inside the container prints `5050`.
-- [ ] A file you wrote in a project folder is still there after the container exits, and a package you installed is not.
-- [ ] The Codespace opens the same image and has `rustc`, `cargo`, `python3`, `pytest`, `rustfmt`, `clippy`, `gdb` and `vim`.
+- [ ] `run` works from the repository root and from a project folder, and says so outside the repository.
+- [ ] `run cargo run` inside the container greets you by name.
+- [ ] `run python3 py/total.py` inside the container prints `5050`.
+- [ ] A file you wrote in the repository is still there after the container exits, and a package you installed is not.
+- [ ] The Codespace opens the same image and has `rustc`, `cargo`, `python3`, `pytest`, `ruff`, `numpy`, `matplotlib`, `rustfmt`, `clippy`, `gdb` and `vim`.
 - [ ] `git status` says there is nothing to commit, and no `target/` or `__pycache__/` folder is committed.

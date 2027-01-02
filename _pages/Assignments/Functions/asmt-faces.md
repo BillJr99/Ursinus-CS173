@@ -160,7 +160,9 @@ You need no drawing library. *SVG* is a text format that browsers draw: a circle
 
 ## What to Do
 
-In your `cs173-labs` repository, make `cargo new faces` inside a folder `functions`.
+Run every `cargo` command in the course container from [Lab 2](Containers): from a project folder use `run cargo run`.
+
+In your `cs173-labs` repository, make `run cargo new faces` inside a folder `functions`.
 
 ### Step 1: A circle (given in full)
 
@@ -213,5 +215,5 @@ The rubric counts each function, your use of color, the file, and your extension
 - [ ] `faces.svg` opens in a browser, and shows at least three faces.
 - [ ] Changing `radius` in one call changes the whole face.
 - [ ] `face` is built from calls to `circle`, with no repeated code.
-- [ ] `cargo test` passes.
+- [ ] `run cargo test` passes.
 - [ ] `git status` is clean, and no `target/` is committed.

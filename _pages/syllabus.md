@@ -296,6 +296,15 @@ schedule:
     rlink: false
   - rtitle: "Rust std: f64 methods"
     rlink: "https://doc.rust-lang.org/std/primitive.f64.html"
+  deliverables:
+  - dtitle: "Lab: Running Your Projects in a Container Due"
+    dlink: "Labs/Containers"
+    points: 100
+    rubricpath: "_pages/Labs/Setup/lab-containers.md"
+  - dtitle: "Lab: Kepler's Third Law Handed Out"    
+    dlink: "Labs/Kepler"
+    points: 100
+    rubricpath: "_pages/Labs/Arithmetic/lab-kepler.md" 
 - week: "2"
   date: "2"
   title: "Ranges and Quantization of Data Types" 
@@ -307,15 +316,6 @@ schedule:
     rlink: "https://web.archive.org/web/20190614234826/http://www.geek.com/games/why-gandhi-is-always-a-warmongering-jerk-in-civilization-1608515/"
   - rtitle: "Pac-Man Map 256 Glitch"
     rlink: "https://pacman.fandom.com/wiki/Map_256_Glitch"  
-  deliverables:
-  - dtitle: "Lab: Running Your Projects in a Container Due"
-    dlink: "Labs/Containers"
-    points: 100
-    rubricpath: "_pages/Labs/Setup/lab-containers.md"
-  - dtitle: "Lab: Kepler's Third Law Handed Out"    
-    dlink: "Labs/Kepler"
-    points: 100
-    rubricpath: "_pages/Labs/Arithmetic/lab-kepler.md" 
 - week: "2"
   date: "3"
   title: "Number Systems and Encodings: RGB Color and ASCII Text"      
