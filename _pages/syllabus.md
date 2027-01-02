@@ -436,6 +436,10 @@ schedule:
   readings:
   - rtitle: "The Rust Book: Functions with Return Values"
     rlink: "https://doc.rust-lang.org/book/ch03-03-how-functions-work.html#functions-with-return-values"
+  deliverables:
+  - dtitle: "Quiz: Conditionals"
+    dlink: false
+    points: 40
 - week: "5"
   date: "3"
   title: "Testing" 
@@ -479,10 +483,6 @@ schedule:
   readings:
   - rtitle: "Rust std: str methods"
     rlink: "https://doc.rust-lang.org/std/primitive.str.html"
-  deliverables:
-  - dtitle: "Quiz: Conditionals"
-    dlink: false
-    points: 40    
 - week: "6"
   date: "3"
   title: "Strings"  
@@ -538,10 +538,6 @@ schedule:
   title: "Applications of Iteration: Introduction to Cryptography"
   link: "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS173/gh-pages/_pages/Activities/liascript-rust-iteration.md"
   deliverables:
-  - dtitle: "Lab: Testing in a Container Due"
-    dlink: "Labs/DockerTesting"
-    points: 100
-    rubricpath: "_pages/Labs/Testing/lab-dockertesting.md"
   - dtitle: "Quiz: Functions and Testing"
     dlink: false
     points: 40    
@@ -560,10 +556,10 @@ schedule:
   - rtitle: "The Rust Book: Conditional Loops with while"
     rlink: "https://doc.rust-lang.org/book/ch03-05-control-flow.html#conditional-loops-with-while"
   deliverables:
-  - dtitle: "Lab: Financial Aid Calculator Due"
-    dlink: "Labs/FinancialAidCalculator"  
-    points: 100   
-    rubricpath: "_pages/Labs/Testing/lab-financialaidcalculator.md"    
+  - dtitle: "Lab: Testing in a Container Due"
+    dlink: "Labs/DockerTesting"
+    points: 100
+    rubricpath: "_pages/Labs/Testing/lab-dockertesting.md"
   - dtitle: "Programming Assignment: Public-Key Cryptography First Draft Due"
     dlink: "Assignments/MiniCrypto"
     points: 21
@@ -572,7 +568,11 @@ schedule:
 - week: "9"
   date: "1"
   title: "Lab: Iteration" 
-  deliverables:  
+  deliverables:
+  - dtitle: "Lab: Financial Aid Calculator Due"
+    dlink: "Labs/FinancialAidCalculator"
+    points: 100
+    rubricpath: "_pages/Labs/Testing/lab-financialaidcalculator.md"
   - dtitle: "Lab: Estimating Pi with Monte Carlo Simulation Handed Out"
     dlink: "Labs/MonteCarloPi"  
     points: 100
@@ -707,6 +707,10 @@ schedule:
     dlink: "Assignments/DNAMutations"
     points: 100
     rubricpath: "_pages/Assignments/Strings/asmt-dnamutations.md"
+  - dtitle: "Lab: Words with Classmates Due"
+    dlink: "Labs/Words"
+    points: 100
+    rubricpath: "_pages/Labs/Strings/lab-words.md"
 - week: "12"
   date: "1"
   title: "Lab: Words with Classmates Continued"
@@ -749,10 +753,6 @@ schedule:
   date: "1"
   title: "Workshop: ASCII Art Assignment"
   deliverables:
-  - dtitle: "Lab: Words with Classmates Due"
-    dlink: "Labs/Words"  
-    points: 100
-    rubricpath: "_pages/Labs/Strings/lab-words.md" 
   - dtitle: "Lab: Iteration in Python (3x+1 Exercise)"
     dlink: "Modules/Python/Iteration/Exercise"
     points: 3    
