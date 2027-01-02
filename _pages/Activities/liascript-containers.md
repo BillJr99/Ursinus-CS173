@@ -42,7 +42,7 @@ Start Docker and check it:
 
 ```bash
 $ docker --version
-Docker version 24.0.7, build afdd53b
+Docker version 29.1.3, build 29.1.3-0ubuntu4.1
 ```
 
 The version number will differ. What matters is that the command prints a version instead of `command not found`.
@@ -103,8 +103,8 @@ List your images:
 
 ```bash
 $ docker images
-REPOSITORY   TAG       IMAGE ID       CREATED        SIZE
-hello-world  latest    d2c94e258d3c   3 months ago   13.3kB
+cs173:latest         70e0df6f6775   2.39GB   620MB
+hello-world:latest   8c1bdbe92e92   25.9kB   9.49kB
 ```
 
 List your containers, including stopped ones:
@@ -215,7 +215,21 @@ Now check the tools inside it. Run a container from the image and ask each tool 
 ```bash
 $ cd ~/cs173-labs
 $ docker run --rm -v "$PWD":/work -w /work cs173 rustc --version
-rustc 1.85.0 (4d91de4e4 2025-02-17)
+rustc 1.101.0 (4fe83d837 2026-12-22)
+```
+
+Ask every tool for its version, so you know they are all there:
+
+```bash
+$ docker run --rm -v "$PWD":/work -w /work cs173 sh -c 'rustc --version; cargo --version; python3 --version; pytest --version; rustfmt --version; cargo clippy --version; gdb --version | head -1; vim --version | head -1'
+rustc 1.101.0 (4fe83d837 2026-12-22)
+cargo 1.101.0 (6b5fa4792 2026-12-16)
+Python 3.11.2
+pytest 7.2.1
+rustfmt 1.12.0-stable (4fe83d837d 2026-12-22)
+clippy 0.1.101 (4fe83d837d 2026-12-22)
+GNU gdb (Debian 13.1-3) 13.1
+VIM - Vi IMproved 9.0 (2022 Jun 28, compiled Feb 16 2025 05:23:41)
 ```
 
 The versions will differ from the ones above. What matters is that every command prints a version and none says `command not found`.
@@ -367,7 +381,7 @@ Now run it from a project folder. The script shares whatever folder you are in, 
 ```bash
 $ cd ~/cs173-labs/hello
 $ ../run cargo run
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.01s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.02s
      Running `target/debug/hello`
 Hello, Ada!
 ```
