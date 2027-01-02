@@ -50,6 +50,12 @@ jobs:
       - name: Audit pages
         run: python3 .github/scripts/audit_pages.py
 
+      # Liquid in a deck is never filled in (decks are read raw), and quiz markup
+      # on a page Jekyll renders prints as text and shows the answer. The built
+      # site cannot show either fault, so this checks the _pages source.
+      - name: Check the page source for raw markup faults
+        run: python3 code/course/a11y_check.py --pages
+
       # STYLE.md rules (Ursinus-Boilerplate-Layouts). --warn-only until this course's pages are
       # converted; remove the flag when the check is clean.
       - name: Check page format
