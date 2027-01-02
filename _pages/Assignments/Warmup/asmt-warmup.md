@@ -74,10 +74,10 @@ info:
       proficient: "The Syllabus Quiz was taken in Canvas with every answer correct."
     - weight: 5
       description: "Submitted on time"
-      preemerging: "Submitted more than 5 days after the due date, so most of the late penalty applies, or the deliverable had already closed."
-      beginning: "Submitted 3 to 5 days after the due date (30 to 50 percent late penalty)."
-      progressing: "Submitted 1 to 2 days after the due date (10 or 20 percent late penalty)."
-      proficient: "Submitted by the due date, with the final version you meant to hand in."
+      preemerging: "Not submitted before it closes, 10 days after the due date."
+      beginning: "Submitted two or more days late, before it closes. The 10% per day late penalty also applies."
+      progressing: "Submitted up to one day late. The 10% late penalty also applies."
+      proficient: "Submitted on or before the due date and time."
     - weight: 5
       description: "Submission logistics"
       preemerging: "You submitted by email or elsewhere instead of Canvas, or nothing opens"

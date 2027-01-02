@@ -26,6 +26,22 @@ info:
         one: "No questions or notes."
         two: "A question or a blocker is described, but not what you tried."
         three: "Specific questions about what is hard, with what you already tried."
+      - description: "Submitted on time"
+        one: "Submitted two or more days late, or not at all."
+        two: "Submitted up to one day late."
+        three: "Submitted on or before the due date and time."
+      - description: "Documentation"
+        one: "No comments and no README or notes."
+        two: "Some comments or a short README, but not both, or they do not say how to run it."
+        three: "Functions have doc comments and a short README says what works so far and how to run it."
+      - description: "Files and organization"
+        one: "Most of what the directions ask for is missing (the source code and a short README)."
+        two: "Most files are present but the layout is messy, or there is build output or an old copy mixed in."
+        three: "The files the directions ask for are present (the source code and a short README), neatly laid out, with nothing extra."
+      - description: "Naming"
+        one: "Your names ignore what the assignment specifies or are mostly single letters."
+        two: "Some of your required names are right, but your other names are unclear or inconsistent."
+        three: "Your required names (the functions and files the directions name) are right, and your other names are meaningful and follow one consistent convention."
   rubric:
     - weight: 5
       description: midi_to_frequency
@@ -76,11 +92,11 @@ info:
       progressing: Tests pass for some functions
       proficient: Every function except write_wav and tone has a passing test, with decimals compared by a tolerance
     - weight: 5
-      description: Submitted On Time
-      preemerging: The work was submitted after the deliverable closed
-      beginning: The work was submitted more than a few days late
-      progressing: The work was submitted late, within the grace period
-      proficient: The work was pushed and submitted by the due date, with the commit time before the deadline
+      description: Submitted on time
+      preemerging: Not submitted before it closes, 10 days after the due date.
+      beginning: Submitted two or more days late, before it closes. The 10% per day late penalty also applies.
+      progressing: Submitted up to one day late. The 10% late penalty also applies.
+      proficient: Submitted on or before the due date and time.
     - weight: 5
       description: "Submission Logistics: All Files Included"
       preemerging: "Several required files are missing, so your work cannot be run or graded"
