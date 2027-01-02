@@ -13,6 +13,8 @@ link:   https://cdn.jsdelivr.net/gh/BillJr99/Ursinus-Boilerplate-Assets@main/css
 
 Everything a computer stores is a number, and every number is bits. A letter is a number. A color is three numbers. This walk-through shows how to write numbers in binary and hexadecimal, and how text and color become numbers.
 
+A fully worked example, with one number and one word checked by hand and then in Python, is in the [Worked Encodings Tutorial](https://www.billmongan.com/Ursinus-CS173/Tutorials/EncodingsWorked).
+
 **What you will be able to do**
 
 - Write a number in decimal, binary, and hexadecimal, and convert between them.
